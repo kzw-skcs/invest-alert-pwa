@@ -1,7 +1,7 @@
 {
  "version": 2,
- "updated": "2026-11-29T01:59:29.333840+00:00",
- "updatedJST": "2026-11-29 10:59 JST",
+ "updated": "2026-11-30T02:40:02.446759+00:00",
+ "updatedJST": "2026-11-30 11:40 JST",
  "settings": {
   "lookbackDays": 252,
   "lookbackLongDays": 1260,
@@ -113,20 +113,20 @@
   "reason": null
  },
  "fx": {
-  "usdjpy": 159.514999
+  "usdjpy": 159.410004
  },
  "metalJpy": {
   "gold": {
-   "sell": 20857.0,
-   "buy": 20308.0
+   "sell": 20979.0,
+   "buy": 20622.0
   },
   "silver": {
-   "sell": 264.88,
-   "buy": 231.88
+   "sell": 260.48,
+   "buy": 243.43
   },
   "source": "田中貴金属",
   "url": "https://gold.tanaka.co.jp/commodity/souba/index.php",
-  "fetchedAt": "2026-11-29 10:59 JST"
+  "fetchedAt": "2026-11-30 11:40 JST"
  },
  "instruments": [
   {
@@ -142347,7 +142347,7 @@
      "ok": true,
      "note": "🟢 底確認(20日線上・上向き)"
     },
-    "scorePrev": 52,
+    "scorePrev": 42,
     "streaks": {
      "65": 0,
      "80": 0,
@@ -144246,7 +144246,7 @@
      "ok": true,
      "note": "🟢 底確認(20日線上・上向き)"
     },
-    "scorePrev": 40,
+    "scorePrev": 30,
     "streaks": {
      "65": 0,
      "80": 0,
@@ -180258,7 +180258,7 @@
      "ok": false,
      "note": "🩸 底未確認(20日線下または下向き=下落継続の可能性)"
     },
-    "scorePrev": 31,
+    "scorePrev": 21,
     "streaks": {
      "65": 0,
      "80": 0,
@@ -181460,10 +181460,6 @@
    "noAlloc": false,
    "history": [
     {
-     "d": "2026-06-22",
-     "c": 63952.105469
-    },
-    {
      "d": "2026-06-23",
      "c": 62668.019531
     },
@@ -182096,37 +182092,41 @@
      "c": 59866.371094
     },
     {
-     "d": "2026-11-29",
-     "c": 59181.878906
+     "d": "2026-11-28",
+     "c": 59321.421875
+    },
+    {
+     "d": "2026-11-30",
+     "c": 60322.339844
     }
    ],
    "state": "BUY",
-   "price": 59181.8789,
-   "top": 83109.8461,
-   "bottom": 71301.9617,
-   "band": 354.2365,
-   "pctInRange": -102.6,
-   "distToBottomPct": -17.0,
-   "distToTopPct": 40.43,
-   "smaShort": 64375.3428,
-   "smaLong": 73775.0587,
-   "smaTrend": 71704.4502,
+   "price": 60322.3398,
+   "top": 83166.3106,
+   "bottom": 71316.7372,
+   "band": 355.4872,
+   "pctInRange": -92.8,
+   "distToBottomPct": -15.42,
+   "distToTopPct": 37.87,
+   "smaShort": 63637.2795,
+   "smaLong": 73326.0518,
+   "smaTrend": 71610.374,
    "trend": "down",
-   "trend200DownDays": 20,
+   "trend200DownDays": 21,
    "cross": null,
    "brokeAboveRecently": true,
    "brokeBelowRecently": true,
    "trendMethod": "pivot",
    "cycleHalfDays": 7,
-   "rsi": 25.8,
-   "atr": 2793.752,
-   "atrPct": 4.72,
+   "rsi": 30.8,
+   "atr": 2700.8338,
+   "atrPct": 4.48,
    "high52w": 86602.9141,
-   "drawdownPct": 31.7,
+   "drawdownPct": 30.3,
    "macroDriven": false,
-   "topLong": 106613.2415,
-   "bottomLong": 93297.7838,
-   "pctInRangeLong": -256.2,
+   "topLong": 106316.6814,
+   "bottomLong": 93336.505,
+   "pctInRangeLong": -254.3,
    "trendLong": "up",
    "longRangeAvailable": true,
    "longTermLow": true,
@@ -182137,14 +182137,14 @@
    "side": "buy",
    "actionable": true,
    "value": {
-    "score": 81,
-    "tier": "strong",
-    "tierLabel": "🔥強い買い",
+    "score": 74,
+    "tier": "consider",
+    "tierLabel": "🟦購入検討",
     "factors": [
      "1年レンジ下限圏(0%位置) +25",
      "5年レンジ下段(0%位置) +20",
-     "高値-32%の暴落水準 +20",
-     "RSI26 売られ過ぎ +15",
+     "高値-30%の暴落水準 +20",
+     "RSI31 +8",
      "個別要因の下落の疑い(falling knife) -15",
      "5年トレンド上向き +6",
      "買い場帯 +5",
@@ -182156,11 +182156,11 @@
     },
     "scorePrev": 81,
     "streaks": {
-     "65": 24,
-     "80": 2,
+     "65": 25,
+     "80": 0,
      "90": 0
     },
-    "streakBar": "2026-11-29"
+    "streakBar": "2026-11-30"
    },
    "momentum": {
     "signal": "none",
@@ -182173,21 +182173,17 @@
     "note": "5年チャネル下抜け+200日線が下向き継続。前提(テーゼ)の再検証を推奨"
    },
    "rec": {
-    "score": 81,
-    "stars": 5,
-    "level": "A",
+    "score": 74,
+    "stars": 4,
+    "level": "B",
     "action": "buy",
-    "expReturnPct": 40.43,
+    "expReturnPct": 37.87,
     "expDays": 7,
     "expPeriodLabel": "約7営業日",
-    "annualizedPct": 1455.5,
+    "annualizedPct": 1363.3,
     "note": "🟦購入検討"
    },
    "histW": [
-    {
-     "d": "2021-10-03",
-     "c": 48199.9531
-    },
     {
      "d": "2021-10-10",
      "c": 54771.5781
@@ -183261,8 +183257,12 @@
      "c": 61161.9102
     },
     {
-     "d": "2026-11-29",
-     "c": 59181.8789
+     "d": "2026-11-28",
+     "c": 59321.4219
+    },
+    {
+     "d": "2026-11-30",
+     "c": 60322.3398
     }
    ]
   },
@@ -183278,10 +183278,6 @@
    "tradePolicy": "accumulate",
    "noAlloc": false,
    "history": [
-    {
-     "d": "2026-06-22",
-     "c": 1726.510864
-    },
     {
      "d": "2026-06-23",
      "c": 1665.436768
@@ -183915,37 +183911,41 @@
      "c": 1661.083252
     },
     {
-     "d": "2026-11-29",
-     "c": 1640.910034
+     "d": "2026-11-28",
+     "c": 1645.990967
+    },
+    {
+     "d": "2026-11-30",
+     "c": 1668.530029
     }
    ],
    "state": "BUY",
-   "price": 1640.91,
-   "top": 2557.9343,
-   "bottom": 1962.2093,
-   "band": 17.8717,
-   "pctInRange": -53.9,
-   "distToBottomPct": -16.37,
-   "distToTopPct": 55.89,
-   "smaShort": 1802.4264,
-   "smaLong": 2134.0683,
-   "smaTrend": 2103.0674,
+   "price": 1668.53,
+   "top": 2560.2123,
+   "bottom": 1962.2059,
+   "band": 17.9402,
+   "pctInRange": -49.1,
+   "distToBottomPct": -14.97,
+   "distToTopPct": 53.44,
+   "smaShort": 1779.5321,
+   "smaLong": 2117.46,
+   "smaTrend": 2100.1476,
    "trend": "down",
-   "trend200DownDays": 28,
+   "trend200DownDays": 29,
    "cross": null,
    "brokeAboveRecently": true,
    "brokeBelowRecently": true,
    "trendMethod": "pivot",
    "cycleHalfDays": 7,
-   "rsi": 27.1,
-   "atr": 98.2224,
-   "atrPct": 5.99,
+   "rsi": 30.3,
+   "atr": 93.873,
+   "atrPct": 5.63,
    "high52w": 2776.4683,
-   "drawdownPct": 40.9,
+   "drawdownPct": 39.9,
    "macroDriven": false,
-   "topLong": 2959.0366,
-   "bottomLong": 2530.942,
-   "pctInRangeLong": -207.9,
+   "topLong": 2959.1794,
+   "bottomLong": 2530.9805,
+   "pctInRangeLong": -201.4,
    "trendLong": "up",
    "longRangeAvailable": true,
    "longTermLow": true,
@@ -183956,14 +183956,14 @@
    "side": "buy",
    "actionable": true,
    "value": {
-    "score": 81,
-    "tier": "strong",
-    "tierLabel": "🔥強い買い",
+    "score": 74,
+    "tier": "consider",
+    "tierLabel": "🟦購入検討",
     "factors": [
      "1年レンジ下限圏(0%位置) +25",
      "5年レンジ下段(0%位置) +20",
-     "高値-41%の暴落水準 +20",
-     "RSI27 売られ過ぎ +15",
+     "高値-40%の暴落水準 +20",
+     "RSI30 +8",
      "個別要因の下落の疑い(falling knife) -15",
      "5年トレンド上向き +6",
      "買い場帯 +5",
@@ -183975,11 +183975,11 @@
     },
     "scorePrev": 81,
     "streaks": {
-     "65": 24,
-     "80": 2,
+     "65": 25,
+     "80": 0,
      "90": 0
     },
-    "streakBar": "2026-11-29"
+    "streakBar": "2026-11-30"
    },
    "momentum": {
     "signal": "none",
@@ -183992,21 +183992,17 @@
     "note": "5年チャネル下抜け+200日線が下向き継続。前提(テーゼ)の再検証を推奨"
    },
    "rec": {
-    "score": 81,
-    "stars": 5,
-    "level": "A",
+    "score": 74,
+    "stars": 4,
+    "level": "B",
     "action": "buy",
-    "expReturnPct": 55.89,
+    "expReturnPct": 53.44,
     "expDays": 7,
     "expPeriodLabel": "約7営業日",
-    "annualizedPct": 2012.0,
+    "annualizedPct": 1923.8,
     "note": "🟦購入検討"
    },
    "histW": [
-    {
-     "d": "2021-10-03",
-     "c": 3418.3586
-    },
     {
      "d": "2021-10-10",
      "c": 3425.8528
@@ -185080,8 +185076,12 @@
      "c": 1721.0757
     },
     {
-     "d": "2026-11-29",
-     "c": 1640.91
+     "d": "2026-11-28",
+     "c": 1645.991
+    },
+    {
+     "d": "2026-11-30",
+     "c": 1668.53
     }
    ]
   },
@@ -185097,10 +185097,6 @@
    "tradePolicy": "accumulate",
    "noAlloc": false,
    "history": [
-    {
-     "d": "2026-04-13",
-     "c": 4767.399902
-    },
     {
      "d": "2026-04-14",
      "c": 4850.100098
@@ -185736,35 +185732,39 @@
     {
      "d": "2026-11-27",
      "c": 3639.600098
+    },
+    {
+     "d": "2026-11-30",
+     "c": 3694.699951
     }
    ],
    "state": "BUY",
-   "price": 3639.6001,
-   "top": 4049.7564,
-   "bottom": 3998.6616,
-   "band": 1.5328,
-   "pctInRange": -702.7,
-   "distToBottomPct": -8.98,
-   "distToTopPct": 11.27,
-   "smaShort": 3851.79,
-   "smaLong": 4049.198,
-   "smaTrend": 4415.6805,
+   "price": 3694.7,
+   "top": 4044.9462,
+   "bottom": 3886.755,
+   "band": 4.7457,
+   "pctInRange": -121.4,
+   "distToBottomPct": -4.94,
+   "distToTopPct": 9.48,
+   "smaShort": 3841.58,
+   "smaLong": 4034.594,
+   "smaTrend": 4409.412,
    "trend": "down",
-   "trend200DownDays": 42,
+   "trend200DownDays": 43,
    "cross": null,
    "brokeAboveRecently": true,
    "brokeBelowRecently": true,
    "trendMethod": "pivot",
    "cycleHalfDays": 7,
-   "rsi": 37.0,
-   "atr": 114.7417,
-   "atrPct": 3.15,
+   "rsi": 40.7,
+   "atr": 113.0959,
+   "atrPct": 3.06,
    "high52w": 5318.3999,
-   "drawdownPct": 31.6,
-   "macroDriven": true,
-   "topLong": 4623.0213,
-   "bottomLong": 4286.8203,
-   "pctInRangeLong": -192.5,
+   "drawdownPct": 30.5,
+   "macroDriven": null,
+   "topLong": 4625.8331,
+   "bottomLong": 4265.3048,
+   "pctInRangeLong": -158.3,
    "trendLong": "up",
    "longRangeAvailable": true,
    "longTermLow": true,
@@ -185775,15 +185775,13 @@
    "side": "buy",
    "actionable": true,
    "value": {
-    "score": 94,
-    "tier": "absolute",
-    "tierLabel": "🚨絶対的買い場",
+    "score": 76,
+    "tier": "consider",
+    "tierLabel": "🟦購入検討",
     "factors": [
      "1年レンジ下限圏(0%位置) +25",
      "5年レンジ下段(0%位置) +20",
-     "高値-32%の暴落水準 +20",
-     "RSI37 +8",
-     "マクロ要因の下落(Value好機) +10",
+     "高値-30%の暴落水準 +20",
      "5年トレンド上向き +6",
      "買い場帯 +5"
     ],
@@ -185793,11 +185791,11 @@
     },
     "scorePrev": 94,
     "streaks": {
-     "65": 13,
-     "80": 6,
-     "90": 1
+     "65": 14,
+     "80": 0,
+     "90": 0
     },
-    "streakBar": "2026-11-27"
+    "streakBar": "2026-11-30"
    },
    "momentum": {
     "signal": "none",
@@ -185810,21 +185808,17 @@
     "note": "5年チャネル下抜け+200日線が下向き継続。前提(テーゼ)の再検証を推奨"
    },
    "rec": {
-    "score": 94,
-    "stars": 5,
-    "level": "S",
+    "score": 76,
+    "stars": 4,
+    "level": "B",
     "action": "buy",
-    "expReturnPct": 11.27,
+    "expReturnPct": 9.48,
     "expDays": 7,
     "expPeriodLabel": "約7営業日",
-    "annualizedPct": 405.7,
-    "note": "🚨絶対的買い場"
+    "annualizedPct": 341.3,
+    "note": "🟦購入検討"
    },
    "histW": [
-    {
-     "d": "2021-10-01",
-     "c": 1758.4
-    },
     {
      "d": "2021-10-08",
      "c": 1757.4
@@ -186900,6 +186894,10 @@
     {
      "d": "2026-11-27",
      "c": 3639.6001
+    },
+    {
+     "d": "2026-11-30",
+     "c": 3694.7
     }
    ]
   },
@@ -186915,10 +186913,6 @@
    "tradePolicy": "accumulate",
    "noAlloc": false,
    "history": [
-    {
-     "d": "2026-04-13",
-     "c": 75.523003
-    },
     {
      "d": "2026-04-14",
      "c": 79.390999
@@ -187554,35 +187548,39 @@
     {
      "d": "2026-11-27",
      "c": 43.167
+    },
+    {
+     "d": "2026-11-30",
+     "c": 44.279999
     }
    ],
    "state": "BUY",
-   "price": 43.167,
-   "top": 50.8769,
-   "bottom": 48.5614,
-   "band": 0.0695,
-   "pctInRange": -233.0,
-   "distToBottomPct": -11.11,
-   "distToTopPct": 17.86,
-   "smaShort": 47.583,
-   "smaLong": 54.5945,
-   "smaTrend": 66.7316,
+   "price": 44.28,
+   "top": 50.754,
+   "bottom": 48.3144,
+   "band": 0.0732,
+   "pctInRange": -165.4,
+   "distToBottomPct": -8.35,
+   "distToTopPct": 14.62,
+   "smaShort": 47.3421,
+   "smaLong": 54.149,
+   "smaTrend": 66.5753,
    "trend": "down",
-   "trend200DownDays": 40,
+   "trend200DownDays": 41,
    "cross": null,
    "brokeAboveRecently": true,
    "brokeBelowRecently": true,
    "trendMethod": "pivot",
    "cycleHalfDays": 7,
-   "rsi": 36.2,
-   "atr": 1.8486,
-   "atrPct": 4.28,
+   "rsi": 39.5,
+   "atr": 1.8639,
+   "atrPct": 4.21,
    "high52w": 115.08,
-   "drawdownPct": 62.5,
-   "macroDriven": true,
-   "topLong": 64.6963,
-   "bottomLong": 55.7934,
-   "pctInRangeLong": -141.8,
+   "drawdownPct": 61.5,
+   "macroDriven": null,
+   "topLong": 64.7411,
+   "bottomLong": 55.8297,
+   "pctInRangeLong": -129.6,
    "trendLong": "up",
    "longRangeAvailable": true,
    "longTermLow": true,
@@ -187593,15 +187591,14 @@
    "side": "buy",
    "actionable": true,
    "value": {
-    "score": 94,
-    "tier": "absolute",
-    "tierLabel": "🚨絶対的買い場",
+    "score": 84,
+    "tier": "strong",
+    "tierLabel": "🔥強い買い",
     "factors": [
      "1年レンジ下限圏(0%位置) +25",
      "5年レンジ下段(0%位置) +20",
      "高値-62%の暴落水準 +20",
-     "RSI36 +8",
-     "マクロ要因の下落(Value好機) +10",
+     "RSI40 +8",
      "5年トレンド上向き +6",
      "買い場帯 +5"
     ],
@@ -187611,11 +187608,11 @@
     },
     "scorePrev": 94,
     "streaks": {
-     "65": 13,
-     "80": 1,
-     "90": 1
+     "65": 14,
+     "80": 2,
+     "90": 0
     },
-    "streakBar": "2026-11-27"
+    "streakBar": "2026-11-30"
    },
    "momentum": {
     "signal": "none",
@@ -187628,21 +187625,17 @@
     "note": "5年チャネル下抜け+200日線が下向き継続。前提(テーゼ)の再検証を推奨"
    },
    "rec": {
-    "score": 94,
+    "score": 84,
     "stars": 5,
-    "level": "S",
+    "level": "A",
     "action": "buy",
-    "expReturnPct": 17.86,
+    "expReturnPct": 14.62,
     "expDays": 7,
     "expPeriodLabel": "約7営業日",
-    "annualizedPct": 643.0,
-    "note": "🚨絶対的買い場"
+    "annualizedPct": 526.3,
+    "note": "🔥強い買い"
    },
    "histW": [
-    {
-     "d": "2021-10-01",
-     "c": 22.51
-    },
     {
      "d": "2021-10-08",
      "c": 22.679
@@ -188718,6 +188711,10 @@
     {
      "d": "2026-11-27",
      "c": 43.167
+    },
+    {
+     "d": "2026-11-30",
+     "c": 44.28
     }
    ]
   }
@@ -188750,7 +188747,7 @@
    },
    "lockupDays": 180,
    "phaseLabel": "S-1機密提出済",
-   "daysToListing": -45,
+   "daysToListing": -46,
    "beneficiaries": [
     {
      "ticker": "GOOGL",
@@ -188873,7 +188870,7 @@
    },
    "lockupDays": 180,
    "phaseLabel": "S-1機密提出済",
-   "daysToListing": 122,
+   "daysToListing": 121,
    "beneficiaries": [
     {
      "ticker": "MSFT",
@@ -189059,6 +189056,13 @@
    "detail": "🩸 底未確認(20日線下または下向き=下落継続の可能性) / 1年レンジ下限圏(0%位置) +25 / 5年レンジ下段(0%位置) +20 / 高値-36%の暴落水準 +20"
   },
   {
+   "type": "THESIS_REVIEW",
+   "ticker": "GOOGL",
+   "priority": 2,
+   "title": "🧐 GOOGL テーゼ見直し(継続中・週次リマインド)",
+   "detail": "5年チャネル下抜け+200日線が下向き継続。前提(テーゼ)の再検証を推奨"
+  },
+  {
    "type": "BUY_STRONG",
    "ticker": "AVGO",
    "priority": 2,
@@ -189073,6 +189077,13 @@
    "detail": "🩸 底未確認(20日線下または下向き=下落継続の可能性) / 1年レンジ下限圏(0%位置) +25 / 5年レンジ下段(0%位置) +20"
   },
   {
+   "type": "THESIS_REVIEW",
+   "ticker": "RKLB",
+   "priority": 2,
+   "title": "🧐 RKLB テーゼ見直し(継続中・週次リマインド)",
+   "detail": "5年チャネル下抜け+200日線が下向き継続。前提(テーゼ)の再検証を推奨 / 財務面の警告: FCF赤字・重警告: インタレストカバレッジ-8.6倍・FCF赤字が常態(生存力に疑問)"
+  },
+  {
    "type": "BUY_STRONG",
    "ticker": "TSM",
    "priority": 2,
@@ -189080,11 +189091,123 @@
    "detail": "🩸 底未確認(20日線下または下向き=下落継続の可能性) / 1年レンジ下限圏(0%位置) +25 / 5年レンジ下段(0%位置) +20"
   },
   {
+   "type": "THESIS_REVIEW",
+   "ticker": "ADBE",
+   "priority": 2,
+   "title": "🧐 ADBE テーゼ見直し(継続中・週次リマインド)",
+   "detail": "5年チャネル下抜け+200日線が下向き継続。前提(テーゼ)の再検証を推奨"
+  },
+  {
+   "type": "THESIS_REVIEW",
+   "ticker": "FTAI",
+   "priority": 2,
+   "title": "🧐 FTAI テーゼ見直し(継続中・週次リマインド)",
+   "detail": "5年チャネル下抜け+200日線が下向き継続。前提(テーゼ)の再検証を推奨 / 財務面の警告: FCF赤字・FCF赤字が常態(生存力に疑問)"
+  },
+  {
+   "type": "THESIS_REVIEW",
+   "ticker": "BUR",
+   "priority": 2,
+   "title": "🧐 BUR テーゼ見直し(継続中・週次リマインド)",
+   "detail": "5年チャネル下抜け+200日線が下向き継続。前提(テーゼ)の再検証を推奨 / 財務面の警告: 売上成長マイナス・FCF赤字・金融業: 簡易モデル(負債指標は業種特性上評価対象外)"
+  },
+  {
+   "type": "THESIS_REVIEW",
+   "ticker": "ISRG",
+   "priority": 2,
+   "title": "🧐 ISRG テーゼ見直し(継続中・週次リマインド)",
+   "detail": "5年チャネル下抜け+200日線が下向き継続。前提(テーゼ)の再検証を推奨"
+  },
+  {
+   "type": "THESIS_REVIEW",
+   "ticker": "CEG",
+   "priority": 2,
+   "title": "🧐 CEG テーゼ見直し(継続中・週次リマインド)",
+   "detail": "5年チャネル下抜け+200日線が下向き継続。前提(テーゼ)の再検証を推奨 / 財務面の警告: FCF赤字が常態(生存力に疑問)"
+  },
+  {
+   "type": "THESIS_REVIEW",
+   "ticker": "IONQ",
+   "priority": 2,
+   "title": "🧐 IONQ テーゼ見直し(継続中・週次リマインド)",
+   "detail": "5年チャネル下抜け+200日線が下向き継続。前提(テーゼ)の再検証を推奨 / 財務面の警告: FCF赤字・FCF赤字が常態(生存力に疑問)"
+  },
+  {
+   "type": "THESIS_REVIEW",
+   "ticker": "CCJ",
+   "priority": 2,
+   "title": "🧐 CCJ テーゼ見直し(継続中・週次リマインド)",
+   "detail": "5年チャネル下抜け+200日線が下向き継続。前提(テーゼ)の再検証を推奨"
+  },
+  {
+   "type": "THESIS_REVIEW",
+   "ticker": "BSX",
+   "priority": 2,
+   "title": "🧐 BSX テーゼ見直し(継続中・週次リマインド)",
+   "detail": "5年チャネル下抜け+200日線が下向き継続。前提(テーゼ)の再検証を推奨"
+  },
+  {
+   "type": "THESIS_REVIEW",
+   "ticker": "HOOD",
+   "priority": 2,
+   "title": "🧐 HOOD テーゼ見直し(継続中・週次リマインド)",
+   "detail": "5年チャネル下抜け+200日線が下向き継続。前提(テーゼ)の再検証を推奨 / 財務面の警告: FCF赤字が常態(生存力に疑問)"
+  },
+  {
+   "type": "THESIS_REVIEW",
+   "ticker": "VST",
+   "priority": 2,
+   "title": "🧐 VST テーゼ見直し(継続中・週次リマインド)",
+   "detail": "5年チャネル下抜け+200日線が下向き継続。前提(テーゼ)の再検証を推奨 / 財務面の警告: 重警告: 純負債/EBITDA 4.2倍(過大な負債)・重警告: インタレストカバレッジ1.6倍"
+  },
+  {
    "type": "BUY_STRONG",
    "ticker": "IBKR",
    "priority": 2,
    "title": "🔥 IBKR 強い買い (スコア80) ✅確定(9日連続) 🩸",
    "detail": "🩸 底未確認(20日線下または下向き=下落継続の可能性) / 1年レンジ下限圏(0%位置) +25 / 5年レンジ下段(0%位置) +20"
+  },
+  {
+   "type": "THESIS_REVIEW",
+   "ticker": "UBER",
+   "priority": 2,
+   "title": "🧐 UBER テーゼ見直し(継続中・週次リマインド)",
+   "detail": "5年チャネル下抜け+200日線が下向き継続。前提(テーゼ)の再検証を推奨"
+  },
+  {
+   "type": "THESIS_REVIEW",
+   "ticker": "KKR",
+   "priority": 2,
+   "title": "🧐 KKR テーゼ見直し(継続中・週次リマインド)",
+   "detail": "5年チャネル下抜け+200日線が下向き継続。前提(テーゼ)の再検証を推奨 / 財務面の警告: 売上成長マイナス・金融業: 簡易モデル(負債指標は業種特性上評価対象外)"
+  },
+  {
+   "type": "THESIS_REVIEW",
+   "ticker": "BLDR",
+   "priority": 2,
+   "title": "🧐 BLDR テーゼ見直し(継続中・週次リマインド)",
+   "detail": "5年チャネル下抜け+200日線が下向き継続。前提(テーゼ)の再検証を推奨 / 財務面の警告: 売上成長マイナス"
+  },
+  {
+   "type": "THESIS_REVIEW",
+   "ticker": "TSCO",
+   "priority": 2,
+   "title": "🧐 TSCO テーゼ見直し(継続中・週次リマインド)",
+   "detail": "5年チャネル下抜け+200日線が下向き継続。前提(テーゼ)の再検証を推奨"
+  },
+  {
+   "type": "THESIS_REVIEW",
+   "ticker": "BKTI",
+   "priority": 2,
+   "title": "🧐 BKTI テーゼ見直し(継続中・週次リマインド)",
+   "detail": "5年チャネル下抜け+200日線が下向き継続。前提(テーゼ)の再検証を推奨 / 財務面の警告: FCF赤字が常態(生存力に疑問)"
+  },
+  {
+   "type": "THESIS_REVIEW",
+   "ticker": "AXON",
+   "priority": 2,
+   "title": "🧐 AXON テーゼ見直し(継続中・週次リマインド)",
+   "detail": "5年チャネル下抜け+200日線が下向き継続。前提(テーゼ)の再検証を推奨 / 財務面の警告: 重警告: 純負債/EBITDA 25.1倍(過大な負債)・重警告: インタレストカバレッジ-0.7倍"
   },
   {
    "type": "BUY_STRONG",
@@ -189095,24 +189218,38 @@
   },
   {
    "type": "THESIS_REVIEW",
+   "ticker": "KTOS",
+   "priority": 2,
+   "title": "🧐 KTOS テーゼ見直し(継続中・週次リマインド)",
+   "detail": "5年チャネル下抜け+200日線が下向き継続。前提(テーゼ)の再検証を推奨 / 財務面の警告: FCF赤字・FCF赤字が常態(生存力に疑問)"
+  },
+  {
+   "type": "THESIS_REVIEW",
    "ticker": "btc",
    "priority": 2,
-   "title": "🧐 btc テーゼ見直し(新規)",
+   "title": "🧐 btc テーゼ見直し(継続中・週次リマインド)",
    "detail": "5年チャネル下抜け+200日線が下向き継続。前提(テーゼ)の再検証を推奨"
   },
   {
-   "type": "BUY_ABSOLUTE",
-   "ticker": "gold",
+   "type": "THESIS_REVIEW",
+   "ticker": "eth",
    "priority": 2,
-   "title": "🚨 gold 絶対的買い場 (スコア94) ⏳速報(1/3日) 🩸",
-   "detail": "🩸 底未確認(20日線下または下向き=下落継続の可能性) / 1年レンジ下限圏(0%位置) +25 / 5年レンジ下段(0%位置) +20 / 高値-32%の暴落水準 +20"
+   "title": "🧐 eth テーゼ見直し(継続中・週次リマインド)",
+   "detail": "5年チャネル下抜け+200日線が下向き継続。前提(テーゼ)の再検証を推奨"
   },
   {
-   "type": "BUY_ABSOLUTE",
+   "type": "THESIS_REVIEW",
+   "ticker": "gold",
+   "priority": 2,
+   "title": "🧐 gold テーゼ見直し(継続中・週次リマインド)",
+   "detail": "5年チャネル下抜け+200日線が下向き継続。前提(テーゼ)の再検証を推奨"
+  },
+  {
+   "type": "THESIS_REVIEW",
    "ticker": "silver",
    "priority": 2,
-   "title": "🚨 silver 絶対的買い場 (スコア94) ⏳速報(1/3日) 🩸",
-   "detail": "🩸 底未確認(20日線下または下向き=下落継続の可能性) / 1年レンジ下限圏(0%位置) +25 / 5年レンジ下段(0%位置) +20 / 高値-62%の暴落水準 +20"
+   "title": "🧐 silver テーゼ見直し(継続中・週次リマインド)",
+   "detail": "5年チャネル下抜け+200日線が下向き継続。前提(テーゼ)の再検証を推奨"
   },
   {
    "type": "IPO_EVENT",
@@ -189255,17 +189392,31 @@
    "detail": "5年レンジ下段(0%位置) +20 / 高値-28% +14 / 5年トレンド上向き +6"
   },
   {
-   "type": "BUY_STRONG",
+   "type": "BUY_CONSIDER",
    "ticker": "btc",
    "priority": 3,
-   "title": "🔥 btc 強い買い (スコア81) ⏳速報(2/3日) 🩸",
-   "detail": "🩸 底未確認(20日線下または下向き=下落継続の可能性) / 1年レンジ下限圏(0%位置) +25 / 5年レンジ下段(0%位置) +20"
+   "title": "🟦 btc 購入検討 (スコア74)",
+   "detail": "1年レンジ下限圏(0%位置) +25 / 5年レンジ下段(0%位置) +20 / 高値-30%の暴落水準 +20"
+  },
+  {
+   "type": "BUY_CONSIDER",
+   "ticker": "eth",
+   "priority": 3,
+   "title": "🟦 eth 購入検討 (スコア74)",
+   "detail": "1年レンジ下限圏(0%位置) +25 / 5年レンジ下段(0%位置) +20 / 高値-40%の暴落水準 +20"
+  },
+  {
+   "type": "BUY_CONSIDER",
+   "ticker": "gold",
+   "priority": 3,
+   "title": "🟦 gold 購入検討 (スコア76)",
+   "detail": "1年レンジ下限圏(0%位置) +25 / 5年レンジ下段(0%位置) +20 / 高値-30%の暴落水準 +20"
   },
   {
    "type": "BUY_STRONG",
-   "ticker": "eth",
+   "ticker": "silver",
    "priority": 3,
-   "title": "🔥 eth 強い買い (スコア81) ⏳速報(2/3日) 🩸",
+   "title": "🔥 silver 強い買い (スコア84) ⏳速報(2/3日) 🩸",
    "detail": "🩸 底未確認(20日線下または下向き=下落継続の可能性) / 1年レンジ下限圏(0%位置) +25 / 5年レンジ下段(0%位置) +20"
   }
  ],
@@ -189484,7 +189635,7 @@
   },
   "btcHalving": {
    "lastHalving": "2024-04-19",
-   "monthsSince": 31.3,
+   "monthsSince": 31.4,
    "phase": "bottom",
    "phaseLabel": "⛏️ 底形成・仕込みウィンドウ",
    "note": "過去3サイクルの底はすべて半減期+26〜30ヶ月に出現。歴史的にはこの時間帯の分割買いが次サイクルの主リターン源",
@@ -189517,17 +189668,17 @@
     "peakPrice": 124753,
     "peakDate": "2025-10-06",
     "peakMonths": 17.6,
-    "currentPrice": 59182,
-    "ddFromPeakPct": -52.6
+    "currentPrice": 60322,
+    "ddFromPeakPct": -51.6
    },
-   "action": "現在は半減期+31.3ヶ月。過去3サイクル中3回、底はこの時間帯(+26〜30ヶ月)に出現し、底値から次サイクル天井までの上昇は最小でも約8倍だった(逓減傾向あり: 95→30→7.9倍)。次の天井が過去パターン通りなら推定2029年後半(次半減期+12〜18ヶ月)。→ 段階買い(40/30/30)の実行を検討する歴史的ウィンドウ。ただし標本3回の傾向であり保証ではない"
+   "action": "現在は半減期+31.4ヶ月。過去3サイクル中3回、底はこの時間帯(+26〜30ヶ月)に出現し、底値から次サイクル天井までの上昇は最小でも約8倍だった(逓減傾向あり: 95→30→7.9倍)。次の天井が過去パターン通りなら推定2029年後半(次半減期+12〜18ヶ月)。→ 段階買い(40/30/30)の実行を検討する歴史的ウィンドウ。ただし標本3回の傾向であり保証ではない"
   },
   "macro": [
    {
     "type": "雇用統計",
     "icon": "👷",
     "date": "2026-12-04",
-    "daysTo": 5,
+    "daysTo": 4,
     "phase": "upcoming",
     "guide": "毎月第1金曜(米東部8:30)。強すぎる雇用=利下げ観測後退=グロース逆風、弱すぎ=景気後退懸念。どちらに転んでもボラが出るため、前日までにtrade銘柄の損切りラインを確認",
     "approx": false
@@ -189536,7 +189687,7 @@
     "type": "FOMC",
     "icon": "🏛️",
     "date": "2026-12-09",
-    "daysTo": 10,
+    "daysTo": 9,
     "phase": "upcoming",
     "guide": "政策金利決定+会見。金・BTC・グロース株が最も動くイベント。発表2日前〜当日は新規の大口買いを控える。発表直後30分の値動きはダマシが多く、追いかけない。ドットチャート(金利見通し)が想定よりタカ派ならグロース逆風/ハト派なら追い風",
     "approx": false
@@ -189545,7 +189696,7 @@
     "type": "CPI",
     "icon": "📊",
     "date": "2026-12-13",
-    "daysTo": 14,
+    "daysTo": 13,
     "phase": "upcoming",
     "guide": "消費者物価(月中旬・目安)。インフレ再加速→金利高止まり→ハイテクPER圧縮の経路に注意。発表前の新規買いは控えめに、Valueの押し目リストを準備(下振れ時は好機になりやすい)",
     "approx": true
@@ -189554,7 +189705,7 @@
     "type": "FOMC",
     "icon": "🏛️",
     "date": "2027-01-27",
-    "daysTo": 59,
+    "daysTo": 58,
     "phase": "upcoming",
     "guide": "政策金利決定+会見。金・BTC・グロース株が最も動くイベント。発表2日前〜当日は新規の大口買いを控える。発表直後30分の値動きはダマシが多く、追いかけない。ドットチャート(金利見通し)が想定よりタカ派ならグロース逆風/ハト派なら追い風",
     "approx": false
@@ -189562,7 +189713,7 @@
   ]
  },
  "modelPortfolio": {
-  "generatedAt": "2026-11-29",
+  "generatedAt": "2026-11-30",
   "assets": {
    "stocks": 55,
    "btc": 12,
@@ -189903,10 +190054,6 @@
   "note": "実測ボラ・相関・DDは直近約3年の共通営業日窓。将来のDDはこれより深くなり得る。CAGRは過去実測=参考値(リターン予測には使わない)。現金はリスク0と仮定"
  },
  "fxHistW": [
-  {
-   "d": "2021-10-03",
-   "c": 110.947
-  },
   {
    "d": "2021-10-10",
    "c": 112.27
@@ -190980,8 +191127,12 @@
    "c": 159.707
   },
   {
-   "d": "2026-11-28",
-   "c": 159.515
+   "d": "2026-11-27",
+   "c": 159.281
+  },
+  {
+   "d": "2026-11-30",
+   "c": 159.41
   }
  ],
  "discovery": [
