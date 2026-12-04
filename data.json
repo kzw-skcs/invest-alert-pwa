@@ -1,7 +1,7 @@
 {
  "version": 2,
- "updated": "2026-12-03T20:59:04.035561+00:00",
- "updatedJST": "2026-12-04 05:59 JST",
+ "updated": "2026-12-04T10:37:47.570920+00:00",
+ "updatedJST": "2026-12-04 19:37 JST",
  "settings": {
   "lookbackDays": 252,
   "lookbackLongDays": 1260,
@@ -107,26 +107,26 @@
   "silver": 1
  },
  "vix": {
-  "value": 18.610001,
-  "changePct": 1.25,
+  "value": 20.639999,
+  "changePct": 11.81,
   "level": null,
   "reason": null
  },
  "fx": {
-  "usdjpy": 160.845993
+  "usdjpy": 160.983994
  },
  "metalJpy": {
   "gold": {
-   "sell": 21115.0,
-   "buy": 20566.0
+   "sell": 20982.0,
+   "buy": 20433.0
   },
   "silver": {
-   "sell": 277.53,
-   "buy": 244.53
+   "sell": 262.79,
+   "buy": 229.79
   },
   "source": "田中貴金属",
   "url": "https://gold.tanaka.co.jp/commodity/souba/index.php",
-  "fetchedAt": "2026-12-04 05:59 JST"
+  "fetchedAt": "2026-12-04 19:37 JST"
  },
  "instruments": [
   {
@@ -779,20 +779,20 @@
     },
     {
      "d": "2026-12-03",
-     "c": 346.630005
+     "c": 346.850006
     }
    ],
    "state": "UP",
-   "price": 346.63,
+   "price": 346.85,
    "top": 358.007,
    "bottom": 342.8596,
    "band": 0.4544,
-   "pctInRange": 24.9,
-   "distToBottomPct": 1.1,
-   "distToTopPct": 3.28,
-   "smaShort": 351.0735,
-   "smaLong": 344.4938,
-   "smaTrend": 306.6025,
+   "pctInRange": 26.3,
+   "distToBottomPct": 1.16,
+   "distToTopPct": 3.22,
+   "smaShort": 351.0845,
+   "smaLong": 344.4982,
+   "smaTrend": 306.6036,
    "trend": "up",
    "trend200DownDays": 0,
    "cross": null,
@@ -800,7 +800,7 @@
    "brokeBelowRecently": true,
    "trendMethod": "pivot",
    "cycleHalfDays": 6,
-   "rsi": 47.6,
+   "rsi": 47.8,
    "atr": 7.5866,
    "atrPct": 2.19,
    "high52w": 358.54,
@@ -808,7 +808,7 @@
    "macroDriven": null,
    "topLong": 302.4814,
    "bottomLong": 290.3491,
-   "pctInRangeLong": 463.9,
+   "pctInRangeLong": 465.7,
    "trendLong": "up",
    "longRangeAvailable": true,
    "longTermLow": false,
@@ -819,7 +819,7 @@
    "side": "none",
    "actionable": false,
    "value": {
-    "score": 31,
+    "score": 30,
     "tier": "none",
     "tierLabel": "-",
     "factors": [
@@ -832,7 +832,7 @@
      "ok": false,
      "note": "🩸 底未確認(20日線下または下向き=下落継続の可能性)"
     },
-    "scorePrev": 23,
+    "scorePrev": 31,
     "streaks": {
      "65": 0,
      "80": 0,
@@ -843,10 +843,10 @@
    "momentum": {
     "signal": "none",
     "note": " [hold銘柄: 短期動向の参考表示のみ]",
-    "relStrength3m": 12.4,
+    "relStrength3m": 12.5,
     "breakoutHigh": 358.54,
     "volConfirmed": false,
-    "trailStop": 327.6635,
+    "trailStop": 327.8835,
     "atrPct": 2.19,
     "momState": "HOLD",
     "momStateLabel": "🟡 保有継続(新規は押し目待ち)",
@@ -870,7 +870,7 @@
     "note": ""
    },
    "rec": {
-    "score": 31,
+    "score": 30,
     "stars": 2,
     "level": "-",
     "action": "hold",
@@ -1959,7 +1959,7 @@
     },
     {
      "d": "2026-12-03",
-     "c": 346.63
+     "c": 346.85
     }
    ],
    "quality": {
@@ -2674,20 +2674,20 @@
     },
     {
      "d": "2026-12-03",
-     "c": 467.0
+     "c": 467.109985
     }
    ],
    "state": "SUPER_SELL",
-   "price": 467.0,
+   "price": 467.11,
    "top": 515.1211,
    "bottom": 474.4621,
    "band": 1.2198,
-   "pctInRange": -18.4,
-   "distToBottomPct": -1.57,
-   "distToTopPct": 10.3,
-   "smaShort": 505.292,
-   "smaLong": 517.6976,
-   "smaTrend": 446.8605,
+   "pctInRange": -18.1,
+   "distToBottomPct": -1.55,
+   "distToTopPct": 10.28,
+   "smaShort": 505.2975,
+   "smaLong": 517.6998,
+   "smaTrend": 446.861,
    "trend": "up",
    "trend200DownDays": 0,
    "cross": "dead",
@@ -2695,15 +2695,15 @@
    "brokeBelowRecently": true,
    "trendMethod": "pivot",
    "cycleHalfDays": 7,
-   "rsi": 31.7,
+   "rsi": 31.8,
    "atr": 15.2493,
-   "atrPct": 3.27,
+   "atrPct": 3.26,
    "high52w": 555.8,
    "drawdownPct": 16.0,
    "macroDriven": true,
    "topLong": 523.4504,
    "bottomLong": 490.7476,
-   "pctInRangeLong": -72.6,
+   "pctInRangeLong": -72.3,
    "trendLong": "up",
    "longRangeAvailable": true,
    "longTermLow": true,
@@ -2732,7 +2732,7 @@
      "ok": false,
      "note": "🩸 底未確認(20日線下または下向き=下落継続の可能性)"
     },
-    "scorePrev": 73,
+    "scorePrev": 83,
     "streaks": {
      "65": 3,
      "80": 1,
@@ -2746,8 +2746,8 @@
     "relStrength3m": -2.5,
     "breakoutHigh": 555.8,
     "volConfirmed": false,
-    "trailStop": 428.8768,
-    "atrPct": 3.27,
+    "trailStop": 428.9867,
+    "atrPct": 3.26,
     "momState": "EXIT",
     "momStateLabel": "🔴 売り場(手仕舞い検討)",
     "momEmoji": "🔴",
@@ -2774,10 +2774,10 @@
     "stars": 5,
     "level": "A",
     "action": "buy",
-    "expReturnPct": 10.3,
+    "expReturnPct": 10.28,
     "expDays": 7,
     "expPeriodLabel": "約7営業日",
-    "annualizedPct": 370.8,
+    "annualizedPct": 370.1,
     "note": "🔥強い買い"
    },
    "histW": [
@@ -3859,7 +3859,7 @@
     },
     {
      "d": "2026-12-03",
-     "c": 467.0
+     "c": 467.11
     }
    ],
    "quality": {
@@ -4574,20 +4574,20 @@
     },
     {
      "d": "2026-12-03",
-     "c": 291.549988
+     "c": 291.709991
     }
    ],
    "state": "BUY",
-   "price": 291.55,
+   "price": 291.71,
    "top": 362.5854,
    "bottom": 320.6835,
    "band": 1.2571,
-   "pctInRange": -69.5,
-   "distToBottomPct": -9.08,
-   "distToTopPct": 24.36,
-   "smaShort": 285.132,
-   "smaLong": 312.4898,
-   "smaTrend": 335.9271,
+   "pctInRange": -69.1,
+   "distToBottomPct": -9.03,
+   "distToTopPct": 24.3,
+   "smaShort": 285.14,
+   "smaLong": 312.493,
+   "smaTrend": 335.9279,
    "trend": "down",
    "trend200DownDays": 26,
    "cross": null,
@@ -4595,15 +4595,15 @@
    "brokeBelowRecently": true,
    "trendMethod": "pivot",
    "cycleHalfDays": 8,
-   "rsi": 48.9,
-   "atr": 11.1806,
+   "rsi": 49.0,
+   "atr": 11.1808,
    "atrPct": 3.83,
    "high52w": 402.62,
-   "drawdownPct": 27.6,
+   "drawdownPct": 27.5,
    "macroDriven": null,
    "topLong": 328.6323,
    "bottomLong": 300.6644,
-   "pctInRangeLong": -32.6,
+   "pctInRangeLong": -32.0,
    "trendLong": "up",
    "longRangeAvailable": true,
    "longTermLow": true,
@@ -4644,7 +4644,7 @@
     "relStrength3m": -9.8,
     "breakoutHigh": 353.78,
     "volConfirmed": false,
-    "trailStop": 263.5985,
+    "trailStop": 263.758,
     "atrPct": 3.83,
     "momState": "WAIT",
     "momStateLabel": "⚪ 待機(モメンタム対象外)",
@@ -4663,19 +4663,19 @@
     "isTradePolicy": false
    },
    "holdMgmt": {
-    "thesisBreak": true,
+    "thesisBreak": false,
     "trim": false,
-    "note": "5年チャネル下抜け+200日線が下向き継続。前提(テーゼ)の再検証を推奨"
+    "note": ""
    },
    "rec": {
     "score": 78,
     "stars": 4,
     "level": "B",
     "action": "buy",
-    "expReturnPct": 24.36,
+    "expReturnPct": 24.3,
     "expDays": 8,
     "expPeriodLabel": "約8営業日",
-    "annualizedPct": 767.3,
+    "annualizedPct": 765.5,
     "note": "🟦購入検討"
    },
    "histW": [
@@ -5757,7 +5757,7 @@
     },
     {
      "d": "2026-12-03",
-     "c": 291.55
+     "c": 291.71
     }
    ],
    "quality": {
@@ -6461,20 +6461,20 @@
     },
     {
      "d": "2026-12-03",
-     "c": 258.660004
+     "c": 258.779999
     }
    ],
    "state": "UP",
-   "price": 258.66,
+   "price": 258.78,
    "top": 274.7464,
    "bottom": 246.443,
    "band": 0.8491,
-   "pctInRange": 43.2,
-   "distToBottomPct": 4.96,
-   "distToTopPct": 6.22,
-   "smaShort": 259.6865,
-   "smaLong": 255.6932,
-   "smaTrend": 247.2214,
+   "pctInRange": 43.6,
+   "distToBottomPct": 5.01,
+   "distToTopPct": 6.17,
+   "smaShort": 259.6925,
+   "smaLong": 255.6956,
+   "smaTrend": 247.222,
    "trend": "up",
    "trend200DownDays": 0,
    "cross": null,
@@ -6483,14 +6483,14 @@
    "trendMethod": "pivot",
    "cycleHalfDays": 7,
    "rsi": 51.0,
-   "atr": 9.8483,
+   "atr": 9.848,
    "atrPct": 3.81,
    "high52w": 284.02,
    "drawdownPct": 8.9,
    "macroDriven": null,
    "topLong": 267.8934,
    "bottomLong": 245.5814,
-   "pctInRangeLong": 58.6,
+   "pctInRangeLong": 59.2,
    "trendLong": "up",
    "longRangeAvailable": true,
    "longTermLow": false,
@@ -6513,7 +6513,7 @@
      "ok": false,
      "note": "🩸 底未確認(20日線下または下向き=下落継続の可能性)"
     },
-    "scorePrev": 28,
+    "scorePrev": 35,
     "streaks": {
      "65": 0,
      "80": 0,
@@ -6524,10 +6524,10 @@
    "momentum": {
     "signal": "none",
     "note": " [hold銘柄: 短期動向の参考表示のみ]",
-    "relStrength3m": 4.1,
+    "relStrength3m": 4.2,
     "breakoutHigh": 270.87,
     "volConfirmed": false,
-    "trailStop": 234.0393,
+    "trailStop": 234.16,
     "atrPct": 3.81,
     "momState": "HOLD",
     "momStateLabel": "🟡 保有継続(新規は押し目待ち)",
@@ -7640,7 +7640,7 @@
     },
     {
      "d": "2026-12-03",
-     "c": 258.66
+     "c": 258.78
     }
    ],
    "quality": {
@@ -8355,20 +8355,20 @@
     },
     {
      "d": "2026-12-03",
-     "c": 343.459991
+     "c": 344.079987
     }
    ],
    "state": "BUY",
-   "price": 343.46,
+   "price": 344.08,
    "top": 393.8016,
    "bottom": 345.1121,
    "band": 1.4607,
-   "pctInRange": -3.4,
-   "distToBottomPct": -0.48,
-   "distToTopPct": 14.66,
-   "smaShort": 327.5595,
-   "smaLong": 338.0558,
-   "smaTrend": 367.2945,
+   "pctInRange": -2.1,
+   "distToBottomPct": -0.3,
+   "distToTopPct": 14.45,
+   "smaShort": 327.5905,
+   "smaLong": 338.0682,
+   "smaTrend": 367.2976,
    "trend": "down",
    "trend200DownDays": 6,
    "cross": null,
@@ -8376,15 +8376,15 @@
    "brokeBelowRecently": true,
    "trendMethod": "pivot",
    "cycleHalfDays": 6,
-   "rsi": 54.2,
-   "atr": 17.9327,
-   "atrPct": 5.22,
+   "rsi": 54.4,
+   "atr": 17.9328,
+   "atrPct": 5.21,
    "high52w": 481.57,
-   "drawdownPct": 28.7,
+   "drawdownPct": 28.6,
    "macroDriven": null,
    "topLong": 411.6692,
    "bottomLong": 369.0903,
-   "pctInRangeLong": -60.2,
+   "pctInRangeLong": -58.7,
    "trendLong": "up",
    "longRangeAvailable": true,
    "longTermLow": true,
@@ -8421,11 +8421,11 @@
    "momentum": {
     "signal": "none",
     "note": " [hold銘柄: 短期動向の参考表示のみ]",
-    "relStrength3m": 0.0,
+    "relStrength3m": 0.2,
     "breakoutHigh": 376.51,
     "volConfirmed": false,
-    "trailStop": 298.6282,
-    "atrPct": 5.22,
+    "trailStop": 299.248,
+    "atrPct": 5.21,
     "momState": "WAIT",
     "momStateLabel": "⚪ 待機(モメンタム対象外)",
     "momEmoji": "⚪",
@@ -8452,10 +8452,10 @@
     "stars": 4,
     "level": "B",
     "action": "buy",
-    "expReturnPct": 14.66,
+    "expReturnPct": 14.45,
     "expDays": 6,
     "expPeriodLabel": "約6営業日",
-    "annualizedPct": 615.7,
+    "annualizedPct": 606.9,
     "note": "🟦購入検討"
    },
    "histW": [
@@ -9537,7 +9537,7 @@
     },
     {
      "d": "2026-12-03",
-     "c": 343.46
+     "c": 344.08
     }
    ],
    "quality": {
@@ -10252,20 +10252,20 @@
     },
     {
      "d": "2026-12-03",
-     "c": 150.475006
+     "c": 150.570007
     }
    ],
    "state": "BUY",
-   "price": 150.475,
+   "price": 150.57,
    "top": 224.9962,
    "bottom": 186.9382,
    "band": 1.1417,
-   "pctInRange": -95.8,
-   "distToBottomPct": -19.51,
-   "distToTopPct": 49.52,
-   "smaShort": 159.2138,
-   "smaLong": 196.4251,
-   "smaTrend": 202.0199,
+   "pctInRange": -95.6,
+   "distToBottomPct": -19.45,
+   "distToTopPct": 49.43,
+   "smaShort": 159.2185,
+   "smaLong": 196.427,
+   "smaTrend": 202.0204,
    "trend": "down",
    "trend200DownDays": 17,
    "cross": null,
@@ -10281,7 +10281,7 @@
    "macroDriven": true,
    "topLong": 232.3944,
    "bottomLong": 206.8497,
-   "pctInRangeLong": -220.7,
+   "pctInRangeLong": -220.3,
    "trendLong": "up",
    "longRangeAvailable": true,
    "longTermLow": true,
@@ -10310,7 +10310,7 @@
      "ok": false,
      "note": "🩸 底未確認(20日線下または下向き=下落継続の可能性)"
     },
-    "scorePrev": 71,
+    "scorePrev": 96,
     "streaks": {
      "65": 18,
      "80": 1,
@@ -10324,7 +10324,7 @@
     "relStrength3m": -30.6,
     "breakoutHigh": 239.24,
     "volConfirmed": false,
-    "trailStop": 122.0683,
+    "trailStop": 122.1633,
     "atrPct": 7.55,
     "momState": "WAIT",
     "momStateLabel": "⚪ 待機(モメンタム対象外)",
@@ -10352,10 +10352,10 @@
     "stars": 5,
     "level": "S",
     "action": "buy",
-    "expReturnPct": 49.52,
+    "expReturnPct": 49.43,
     "expDays": 7,
     "expPeriodLabel": "約7営業日",
-    "annualizedPct": 1782.7,
+    "annualizedPct": 1779.5,
     "note": "🚨絶対的買い場"
    },
    "histW": [
@@ -11437,7 +11437,7 @@
     },
     {
      "d": "2026-12-03",
-     "c": 150.475
+     "c": 150.57
     }
    ],
    "quality": {
@@ -12152,20 +12152,20 @@
     },
     {
      "d": "2026-12-03",
-     "c": 627.26001
+     "c": 627.51001
     }
    ],
    "state": "DOWN",
-   "price": 627.26,
+   "price": 627.51,
    "top": 683.3466,
    "bottom": 583.4072,
    "band": 2.9982,
-   "pctInRange": 43.9,
-   "distToBottomPct": 7.52,
-   "distToTopPct": 8.94,
-   "smaShort": 619.6025,
-   "smaLong": 664.6958,
-   "smaTrend": 627.2474,
+   "pctInRange": 44.1,
+   "distToBottomPct": 7.56,
+   "distToTopPct": 8.9,
+   "smaShort": 619.615,
+   "smaLong": 664.7008,
+   "smaTrend": 627.2486,
    "trend": "down",
    "trend200DownDays": 19,
    "cross": null,
@@ -12181,7 +12181,7 @@
    "macroDriven": null,
    "topLong": 813.1169,
    "bottomLong": 721.6059,
-   "pctInRangeLong": -103.1,
+   "pctInRangeLong": -102.8,
    "trendLong": "up",
    "longRangeAvailable": true,
    "longTermLow": true,
@@ -12206,7 +12206,7 @@
      "ok": true,
      "note": "🟢 底確認(20日線上・上向き)"
     },
-    "scorePrev": 52,
+    "scorePrev": 56,
     "streaks": {
      "65": 0,
      "80": 0,
@@ -12220,7 +12220,7 @@
     "relStrength3m": 5.8,
     "breakoutHigh": 777.59,
     "volConfirmed": false,
-    "trailStop": 567.093,
+    "trailStop": 567.343,
     "atrPct": 3.84,
     "momState": "WAIT",
     "momStateLabel": "⚪ 待機(モメンタム対象外)",
@@ -13333,7 +13333,7 @@
     },
     {
      "d": "2026-12-03",
-     "c": 627.26
+     "c": 627.51
     }
    ],
    "quality": {
@@ -14037,20 +14037,20 @@
     },
     {
      "d": "2026-12-03",
-     "c": 424.619995
+     "c": 424.76001
     }
    ],
    "state": "SELL",
-   "price": 424.62,
+   "price": 424.76,
    "top": 374.4737,
    "bottom": 331.7842,
    "band": 1.2807,
-   "pctInRange": 217.5,
-   "distToBottomPct": 27.98,
-   "distToTopPct": -11.81,
-   "smaShort": 386.9865,
-   "smaLong": 381.6208,
-   "smaTrend": 381.1594,
+   "pctInRange": 217.8,
+   "distToBottomPct": 28.02,
+   "distToTopPct": -11.84,
+   "smaShort": 386.9935,
+   "smaLong": 381.6236,
+   "smaTrend": 381.1601,
    "trend": "down",
    "trend200DownDays": 0,
    "cross": null,
@@ -14059,14 +14059,14 @@
    "trendMethod": "pivot",
    "cycleHalfDays": 7,
    "rsi": 62.7,
-   "atr": 18.0895,
+   "atr": 18.0898,
    "atrPct": 4.26,
    "high52w": 489.88,
    "drawdownPct": 13.3,
    "macroDriven": null,
    "topLong": 394.4124,
    "bottomLong": 354.3251,
-   "pctInRangeLong": 175.4,
+   "pctInRangeLong": 175.7,
    "trendLong": "up",
    "longRangeAvailable": true,
    "longTermLow": false,
@@ -14104,7 +14104,7 @@
     "relStrength3m": 24.0,
     "breakoutHigh": 424.59,
     "volConfirmed": false,
-    "trailStop": 379.3962,
+    "trailStop": 379.5355,
     "atrPct": 4.26,
     "momState": "HOLD",
     "momStateLabel": "🟡 保有継続(新規は押し目待ち)",
@@ -15217,7 +15217,7 @@
     },
     {
      "d": "2026-12-03",
-     "c": 424.62
+     "c": 424.76
     }
    ],
    "quality": {
@@ -15933,20 +15933,20 @@
     },
     {
      "d": "2026-12-03",
-     "c": 490.079498
+     "c": 490.429993
     }
    ],
    "state": "BUY",
-   "price": 490.0795,
+   "price": 490.43,
    "top": 693.8245,
    "bottom": 559.0748,
    "band": 4.0425,
-   "pctInRange": -51.2,
-   "distToBottomPct": -12.34,
-   "distToTopPct": 41.57,
-   "smaShort": 476.8755,
-   "smaLong": 534.4514,
-   "smaTrend": 439.1289,
+   "pctInRange": -50.9,
+   "distToBottomPct": -12.28,
+   "distToTopPct": 41.47,
+   "smaShort": 476.893,
+   "smaLong": 534.4584,
+   "smaTrend": 439.1307,
    "trend": "up",
    "trend200DownDays": 0,
    "cross": null,
@@ -15955,14 +15955,14 @@
    "trendMethod": "pivot",
    "cycleHalfDays": 5,
    "rsi": 50.7,
-   "atr": 40.461,
-   "atrPct": 8.26,
+   "atr": 40.4675,
+   "atrPct": 8.25,
    "high52w": 649.42,
    "drawdownPct": 24.5,
    "macroDriven": null,
    "topLong": 399.0566,
    "bottomLong": 331.5579,
-   "pctInRangeLong": 234.9,
+   "pctInRangeLong": 235.4,
    "trendLong": "up",
    "longRangeAvailable": true,
    "longTermLow": false,
@@ -16002,8 +16002,8 @@
     "relStrength3m": 6.7,
     "breakoutHigh": 649.42,
     "volConfirmed": false,
-    "trailStop": 388.927,
-    "atrPct": 8.26,
+    "trailStop": 389.2612,
+    "atrPct": 8.25,
     "momState": "WAIT",
     "momStateLabel": "⚪ 待機(モメンタム対象外)",
     "momEmoji": "⚪",
@@ -17115,7 +17115,7 @@
     },
     {
      "d": "2026-12-03",
-     "c": 490.0795
+     "c": 490.43
     }
    ],
    "quality": {
@@ -17830,20 +17830,20 @@
     },
     {
      "d": "2026-12-03",
-     "c": 181.845001
+     "c": 181.770004
     }
    ],
    "state": "SELL",
-   "price": 181.845,
+   "price": 181.77,
    "top": 178.1752,
    "bottom": 145.3538,
    "band": 0.9846,
-   "pctInRange": 111.2,
-   "distToBottomPct": 25.11,
-   "distToTopPct": -2.02,
-   "smaShort": 165.3537,
-   "smaLong": 181.9995,
-   "smaTrend": 155.4078,
+   "pctInRange": 111.0,
+   "distToBottomPct": 25.05,
+   "distToTopPct": -1.98,
+   "smaShort": 165.35,
+   "smaLong": 181.998,
+   "smaTrend": 155.4074,
    "trend": "up",
    "trend200DownDays": 0,
    "cross": null,
@@ -17851,7 +17851,7 @@
    "brokeBelowRecently": true,
    "trendMethod": "pivot",
    "cycleHalfDays": 7,
-   "rsi": 57.0,
+   "rsi": 56.9,
    "atr": 8.9861,
    "atrPct": 4.94,
    "high52w": 209.05,
@@ -17859,7 +17859,7 @@
    "macroDriven": null,
    "topLong": 181.1086,
    "bottomLong": 156.7629,
-   "pctInRangeLong": 103.0,
+   "pctInRangeLong": 102.7,
    "trendLong": "up",
    "longRangeAvailable": true,
    "longTermLow": false,
@@ -17895,10 +17895,10 @@
    "momentum": {
     "signal": "exit_warning",
     "note": "50日線割れ [hold銘柄: 短期動向の参考表示のみ]",
-    "relStrength3m": 8.4,
+    "relStrength3m": 8.3,
     "breakoutHigh": 209.05,
     "volConfirmed": false,
-    "trailStop": 159.3798,
+    "trailStop": 159.3048,
     "atrPct": 4.94,
     "momState": "EXIT",
     "momStateLabel": "🔴 売り場(手仕舞い検討)",
@@ -19011,7 +19011,7 @@
     },
     {
      "d": "2026-12-03",
-     "c": 181.845
+     "c": 181.77
     }
    ],
    "quality": {
@@ -19715,20 +19715,20 @@
     },
     {
      "d": "2026-12-03",
-     "c": 161.360001
+     "c": 161.369995
     }
    ],
    "state": "SUPER_SELL",
-   "price": 161.36,
+   "price": 161.37,
    "top": 183.1613,
    "bottom": 164.8405,
    "band": 0.5496,
-   "pctInRange": -19.0,
+   "pctInRange": -18.9,
    "distToBottomPct": -2.11,
-   "distToTopPct": 13.51,
-   "smaShort": 163.1225,
-   "smaLong": 168.9116,
-   "smaTrend": 157.2366,
+   "distToTopPct": 13.5,
+   "smaShort": 163.123,
+   "smaLong": 168.9118,
+   "smaTrend": 157.2367,
    "trend": "up",
    "trend200DownDays": 0,
    "cross": "dead",
@@ -19737,14 +19737,14 @@
    "trendMethod": "pivot",
    "cycleHalfDays": 7,
    "rsi": 42.7,
-   "atr": 3.7454,
+   "atr": 3.7475,
    "atrPct": 2.32,
    "high52w": 187.25,
    "drawdownPct": 13.8,
    "macroDriven": null,
    "topLong": 149.4579,
    "bottomLong": 139.7519,
-   "pctInRangeLong": 222.6,
+   "pctInRangeLong": 222.7,
    "trendLong": "up",
    "longRangeAvailable": true,
    "longTermLow": false,
@@ -19783,7 +19783,7 @@
     "relStrength3m": 5.2,
     "breakoutHigh": 187.25,
     "volConfirmed": false,
-    "trailStop": 151.9965,
+    "trailStop": 152.0012,
     "atrPct": 2.32,
     "momState": "EXIT",
     "momStateLabel": "🔴 売り場(手仕舞い検討)",
@@ -20896,7 +20896,7 @@
     },
     {
      "d": "2026-12-03",
-     "c": 161.36
+     "c": 161.37
     }
    ],
    "alphas": {
@@ -21569,20 +21569,20 @@
     },
     {
      "d": "2026-12-03",
-     "c": 619.359985
+     "c": 618.280029
     }
    ],
    "state": "SELL",
-   "price": 619.36,
+   "price": 618.28,
    "top": 595.3493,
    "bottom": 534.0868,
    "band": 1.8379,
-   "pctInRange": 139.2,
-   "distToBottomPct": 15.97,
-   "distToTopPct": -3.88,
-   "smaShort": 591.7575,
-   "smaLong": 569.468,
-   "smaTrend": 566.3531,
+   "pctInRange": 137.4,
+   "distToBottomPct": 15.76,
+   "distToTopPct": -3.71,
+   "smaShort": 591.7035,
+   "smaLong": 569.4464,
+   "smaTrend": 566.3477,
    "trend": "down",
    "trend200DownDays": 13,
    "cross": null,
@@ -21590,15 +21590,15 @@
    "brokeBelowRecently": true,
    "trendMethod": "pivot",
    "cycleHalfDays": 7,
-   "rsi": 60.6,
+   "rsi": 60.3,
    "atr": 16.5442,
-   "atrPct": 2.67,
+   "atrPct": 2.68,
    "high52w": 676.7,
-   "drawdownPct": 8.5,
+   "drawdownPct": 8.6,
    "macroDriven": null,
    "topLong": 572.1342,
    "bottomLong": 523.4403,
-   "pctInRangeLong": 197.0,
+   "pctInRangeLong": 194.8,
    "trendLong": "up",
    "longRangeAvailable": true,
    "longTermLow": false,
@@ -21631,11 +21631,11 @@
    "momentum": {
     "signal": "none",
     "note": " [hold銘柄: 短期動向の参考表示のみ]",
-    "relStrength3m": 22.0,
+    "relStrength3m": 21.8,
     "breakoutHigh": 643.59,
     "volConfirmed": false,
-    "trailStop": 577.9995,
-    "atrPct": 2.67,
+    "trailStop": 576.9195,
+    "atrPct": 2.68,
     "momState": "HOLD",
     "momStateLabel": "🟡 保有継続(新規は押し目待ち)",
     "momEmoji": "🟡",
@@ -22747,7 +22747,7 @@
     },
     {
      "d": "2026-12-03",
-     "c": 619.36
+     "c": 618.28
     }
    ],
    "quality": {
@@ -23462,20 +23462,20 @@
     },
     {
      "d": "2026-12-03",
-     "c": 60.150002
+     "c": 60.130001
     }
    ],
    "state": "DOWN",
-   "price": 60.15,
+   "price": 60.13,
    "top": 75.1968,
    "bottom": 56.0977,
    "band": 0.573,
-   "pctInRange": 21.2,
-   "distToBottomPct": 7.22,
-   "distToTopPct": 25.02,
-   "smaShort": 54.948,
-   "smaLong": 59.1492,
-   "smaTrend": 77.0018,
+   "pctInRange": 21.1,
+   "distToBottomPct": 7.19,
+   "distToTopPct": 25.06,
+   "smaShort": 54.947,
+   "smaLong": 59.1488,
+   "smaTrend": 77.0017,
    "trend": "down",
    "trend200DownDays": 37,
    "cross": null,
@@ -23483,15 +23483,15 @@
    "brokeBelowRecently": true,
    "trendMethod": "pivot",
    "cycleHalfDays": 6,
-   "rsi": 56.1,
+   "rsi": 56.0,
    "atr": 4.6996,
-   "atrPct": 7.81,
+   "atrPct": 7.82,
    "high52w": 150.23,
    "drawdownPct": 60.0,
    "macroDriven": null,
    "topLong": 74.7689,
    "bottomLong": 57.3876,
-   "pctInRangeLong": 15.9,
+   "pctInRangeLong": 15.8,
    "trendLong": "up",
    "longRangeAvailable": true,
    "longTermLow": true,
@@ -23516,7 +23516,7 @@
      "ok": true,
      "note": "🟢 底確認(20日線上・上向き)"
     },
-    "scorePrev": 61,
+    "scorePrev": 56,
     "streaks": {
      "65": 0,
      "80": 0,
@@ -23527,11 +23527,11 @@
    "momentum": {
     "signal": "none",
     "note": " [hold銘柄: 短期動向の参考表示のみ]",
-    "relStrength3m": -2.3,
+    "relStrength3m": -2.4,
     "breakoutHigh": 75.06,
     "volConfirmed": false,
-    "trailStop": 48.401,
-    "atrPct": 7.81,
+    "trailStop": 48.381,
+    "atrPct": 7.82,
     "momState": "WAIT",
     "momStateLabel": "⚪ 待機(モメンタム対象外)",
     "momEmoji": "⚪",
@@ -24643,7 +24643,7 @@
     },
     {
      "d": "2026-12-03",
-     "c": 60.15
+     "c": 60.13
     }
    ],
    "quality": {
@@ -25349,20 +25349,20 @@
     },
     {
      "d": "2026-12-03",
-     "c": 275.424988
+     "c": 274.670013
     }
    ],
    "state": "SELL",
-   "price": 275.425,
+   "price": 274.67,
    "top": 235.3383,
    "bottom": 200.6526,
    "band": 1.0406,
-   "pctInRange": 215.6,
-   "distToBottomPct": 37.26,
-   "distToTopPct": -14.55,
-   "smaShort": 242.6627,
-   "smaLong": 238.9809,
-   "smaTrend": 243.8689,
+   "pctInRange": 213.4,
+   "distToBottomPct": 36.89,
+   "distToTopPct": -14.32,
+   "smaShort": 242.625,
+   "smaLong": 238.9658,
+   "smaTrend": 243.8651,
    "trend": "down",
    "trend200DownDays": 60,
    "cross": null,
@@ -25370,15 +25370,15 @@
    "brokeBelowRecently": false,
    "trendMethod": "pivot",
    "cycleHalfDays": 8,
-   "rsi": 72.4,
-   "atr": 8.2417,
-   "atrPct": 2.99,
+   "rsi": 72.2,
+   "atr": 8.2431,
+   "atrPct": 3.0,
    "high52w": 329.23,
-   "drawdownPct": 16.3,
+   "drawdownPct": 16.6,
    "macroDriven": null,
    "topLong": 305.0232,
    "bottomLong": 275.6549,
-   "pctInRangeLong": -0.8,
+   "pctInRangeLong": -3.4,
    "trendLong": "up",
    "longRangeAvailable": true,
    "longTermLow": true,
@@ -25394,7 +25394,7 @@
     "tierLabel": "-",
     "factors": [
      "5年レンジ下段(0%位置) +20",
-     "高値-16% +8",
+     "高値-17% +8",
      "5年トレンド上向き +6",
      "品質スコア77(高) +5",
      "セクター資金流出 -3"
@@ -25403,7 +25403,7 @@
      "ok": false,
      "note": "🩸 底未確認(20日線下または下向き=下落継続の可能性)"
     },
-    "scorePrev": 42,
+    "scorePrev": 36,
     "streaks": {
      "65": 0,
      "80": 0,
@@ -25414,11 +25414,11 @@
    "momentum": {
     "signal": "none",
     "note": " [hold銘柄: 短期動向の参考表示のみ]",
-    "relStrength3m": 21.3,
+    "relStrength3m": 21.0,
     "breakoutHigh": 258.28,
     "volConfirmed": true,
-    "trailStop": 254.8207,
-    "atrPct": 2.99,
+    "trailStop": 254.0623,
+    "atrPct": 3.0,
     "momState": "HOLD",
     "momStateLabel": "🟡 保有継続(新規は押し目待ち)",
     "momEmoji": "🟡",
@@ -26530,7 +26530,7 @@
     },
     {
      "d": "2026-12-03",
-     "c": 275.425
+     "c": 274.67
     }
    ],
    "quality": {
@@ -27241,20 +27241,20 @@
     },
     {
      "d": "2026-12-03",
-     "c": 1366.689941
+     "c": 1368.219971
     }
    ],
    "state": "BUY",
-   "price": 1366.6899,
+   "price": 1368.22,
    "top": 1886.8068,
    "bottom": 1590.9186,
    "band": 8.8766,
-   "pctInRange": -75.8,
-   "distToBottomPct": -14.09,
-   "distToTopPct": 38.06,
-   "smaShort": 1390.615,
-   "smaLong": 1572.6102,
-   "smaTrend": 1597.9127,
+   "pctInRange": -75.3,
+   "distToBottomPct": -14.0,
+   "distToTopPct": 37.9,
+   "smaShort": 1390.6915,
+   "smaLong": 1572.6408,
+   "smaTrend": 1597.9203,
    "trend": "down",
    "trend200DownDays": 10,
    "cross": null,
@@ -27262,15 +27262,15 @@
    "brokeBelowRecently": true,
    "trendMethod": "pivot",
    "cycleHalfDays": 7,
-   "rsi": 44.0,
-   "atr": 66.8746,
+   "rsi": 44.1,
+   "atr": 66.8747,
    "atrPct": 4.89,
    "high52w": 1989.4399,
-   "drawdownPct": 31.3,
+   "drawdownPct": 31.2,
    "macroDriven": true,
    "topLong": 1474.1784,
    "bottomLong": 1273.0983,
-   "pctInRangeLong": 46.5,
+   "pctInRangeLong": 47.3,
    "trendLong": "up",
    "longRangeAvailable": true,
    "longTermLow": true,
@@ -27297,7 +27297,7 @@
      "ok": false,
      "note": "🩸 底未確認(20日線下または下向き=下落継続の可能性)"
     },
-    "scorePrev": 67,
+    "scorePrev": 79,
     "streaks": {
      "65": 9,
      "80": 0,
@@ -27311,7 +27311,7 @@
     "relStrength3m": -16.2,
     "breakoutHigh": 1867.3101,
     "volConfirmed": false,
-    "trailStop": 1199.5034,
+    "trailStop": 1201.0332,
     "atrPct": 4.89,
     "momState": "WAIT",
     "momStateLabel": "⚪ 待機(モメンタム対象外)",
@@ -27339,10 +27339,10 @@
     "stars": 4,
     "level": "B",
     "action": "buy",
-    "expReturnPct": 38.06,
+    "expReturnPct": 37.9,
     "expDays": 7,
     "expPeriodLabel": "約7営業日",
-    "annualizedPct": 1370.2,
+    "annualizedPct": 1364.4,
     "note": "🟦購入検討"
    },
    "histW": [
@@ -28424,7 +28424,7 @@
     },
     {
      "d": "2026-12-03",
-     "c": 1366.6899
+     "c": 1368.22
     }
    ],
    "quality": {
@@ -29139,20 +29139,20 @@
     },
     {
      "d": "2026-12-03",
-     "c": 375.089996
+     "c": 376.049988
     }
    ],
    "state": "BUY",
-   "price": 375.09,
+   "price": 376.05,
    "top": 480.3348,
    "bottom": 409.286,
    "band": 2.1315,
-   "pctInRange": -48.1,
-   "distToBottomPct": -8.36,
-   "distToTopPct": 28.06,
-   "smaShort": 369.782,
-   "smaLong": 410.9448,
-   "smaTrend": 403.5476,
+   "pctInRange": -46.8,
+   "distToBottomPct": -8.12,
+   "distToTopPct": 27.73,
+   "smaShort": 369.83,
+   "smaLong": 410.964,
+   "smaTrend": 403.5524,
    "trend": "up",
    "trend200DownDays": 0,
    "cross": null,
@@ -29160,15 +29160,15 @@
    "brokeBelowRecently": true,
    "trendMethod": "pivot",
    "cycleHalfDays": 5,
-   "rsi": 48.5,
-   "atr": 19.9915,
-   "atrPct": 5.33,
+   "rsi": 48.7,
+   "atr": 19.9922,
+   "atrPct": 5.32,
    "high52w": 485.8,
-   "drawdownPct": 22.8,
-   "macroDriven": true,
+   "drawdownPct": 22.6,
+   "macroDriven": null,
    "topLong": 395.1035,
    "bottomLong": 353.2194,
-   "pctInRangeLong": 52.2,
+   "pctInRangeLong": 54.5,
    "trendLong": "up",
    "longRangeAvailable": true,
    "longTermLow": false,
@@ -29177,15 +29177,14 @@
    "emoji": "🟦",
    "color": "#2563eb",
    "side": "buy",
-   "actionable": true,
+   "actionable": false,
    "value": {
-    "score": 76,
+    "score": 65,
     "tier": "consider",
     "tierLabel": "🟦購入検討",
     "factors": [
      "1年レンジ下限圏(0%位置) +25",
      "高値-23% +14",
-     "マクロ要因の下落(Value好機) +10",
      "5年トレンド上向き +6",
      "200日線上向き +4",
      "買い場帯 +5",
@@ -29196,7 +29195,7 @@
      "ok": false,
      "note": "🩸 底未確認(20日線下または下向き=下落継続の可能性)"
     },
-    "scorePrev": 68,
+    "scorePrev": 76,
     "streaks": {
      "65": 12,
      "80": 0,
@@ -29207,11 +29206,11 @@
    "momentum": {
     "signal": "none",
     "note": " [hold銘柄: 短期動向の参考表示のみ]",
-    "relStrength3m": -8.5,
+    "relStrength3m": -8.3,
     "breakoutHigh": 485.8,
     "volConfirmed": false,
-    "trailStop": 325.1112,
-    "atrPct": 5.33,
+    "trailStop": 326.0695,
+    "atrPct": 5.32,
     "momState": "WAIT",
     "momStateLabel": "⚪ 待機(モメンタム対象外)",
     "momEmoji": "⚪",
@@ -29234,15 +29233,15 @@
     "note": ""
    },
    "rec": {
-    "score": 76,
+    "score": 65,
     "stars": 4,
     "level": "B",
-    "action": "buy",
-    "expReturnPct": 28.06,
-    "expDays": 5,
-    "expPeriodLabel": "約5営業日",
-    "annualizedPct": 1414.2,
-    "note": "🟦購入検討"
+    "action": "hold",
+    "expReturnPct": null,
+    "expDays": null,
+    "expPeriodLabel": null,
+    "annualizedPct": null,
+    "note": ""
    },
    "histW": [
     {
@@ -30323,7 +30322,7 @@
     },
     {
      "d": "2026-12-03",
-     "c": 375.09
+     "c": 376.05
     }
    ],
    "quality": {
@@ -31035,20 +31034,20 @@
     },
     {
      "d": "2026-12-03",
-     "c": 161.279999
+     "c": 161.449997
     }
    ],
    "state": "BUY",
-   "price": 161.28,
+   "price": 161.45,
    "top": 305.9162,
    "bottom": 215.6911,
    "band": 2.7068,
-   "pctInRange": -60.3,
-   "distToBottomPct": -25.23,
-   "distToTopPct": 89.68,
-   "smaShort": 146.786,
-   "smaLong": 204.787,
-   "smaTrend": 191.1986,
+   "pctInRange": -60.1,
+   "distToBottomPct": -25.15,
+   "distToTopPct": 89.48,
+   "smaShort": 146.7945,
+   "smaLong": 204.7904,
+   "smaTrend": 191.1994,
    "trend": "up",
    "trend200DownDays": 0,
    "cross": null,
@@ -31056,15 +31055,15 @@
    "brokeBelowRecently": true,
    "trendMethod": "pivot",
    "cycleHalfDays": 7,
-   "rsi": 48.5,
+   "rsi": 48.6,
    "atr": 14.754,
-   "atrPct": 9.15,
+   "atrPct": 9.14,
    "high52w": 316.43,
    "drawdownPct": 49.0,
    "macroDriven": null,
    "topLong": 166.9981,
    "bottomLong": 127.2101,
-   "pctInRangeLong": 85.6,
+   "pctInRangeLong": 86.1,
    "trendLong": "up",
    "longRangeAvailable": true,
    "longTermLow": false,
@@ -31090,7 +31089,7 @@
      "ok": false,
      "note": "🩸 底未確認(20日線下または下向き=下落継続の可能性)"
     },
-    "scorePrev": 50,
+    "scorePrev": 60,
     "streaks": {
      "65": 0,
      "80": 0,
@@ -31101,11 +31100,11 @@
    "momentum": {
     "signal": "none",
     "note": " [hold銘柄: 短期動向の参考表示のみ]",
-    "relStrength3m": -23.8,
+    "relStrength3m": -23.7,
     "breakoutHigh": 287.01,
     "volConfirmed": false,
-    "trailStop": 124.395,
-    "atrPct": 9.15,
+    "trailStop": 124.565,
+    "atrPct": 9.14,
     "momState": "WAIT",
     "momStateLabel": "⚪ 待機(モメンタム対象外)",
     "momEmoji": "⚪",
@@ -32217,7 +32216,7 @@
     },
     {
      "d": "2026-12-03",
-     "c": 161.28
+     "c": 161.45
     }
    ],
    "quality": {
@@ -32932,20 +32931,20 @@
     },
     {
      "d": "2026-12-03",
-     "c": 200.759995
+     "c": 201.149994
     }
    ],
    "state": "DOWN",
-   "price": 200.76,
+   "price": 201.15,
    "top": 218.1565,
    "bottom": 188.4933,
    "band": 0.8899,
-   "pctInRange": 41.4,
-   "distToBottomPct": 6.51,
-   "distToTopPct": 8.67,
-   "smaShort": 184.4705,
-   "smaLong": 189.4506,
-   "smaTrend": 170.2817,
+   "pctInRange": 42.7,
+   "distToBottomPct": 6.71,
+   "distToTopPct": 8.45,
+   "smaShort": 184.49,
+   "smaLong": 189.4584,
+   "smaTrend": 170.2837,
    "trend": "up",
    "trend200DownDays": 0,
    "cross": null,
@@ -32953,15 +32952,15 @@
    "brokeBelowRecently": true,
    "trendMethod": "pivot",
    "cycleHalfDays": 6,
-   "rsi": 57.5,
+   "rsi": 57.6,
    "atr": 12.5233,
-   "atrPct": 6.24,
+   "atrPct": 6.23,
    "high52w": 216.74,
-   "drawdownPct": 7.4,
+   "drawdownPct": 7.2,
    "macroDriven": null,
    "topLong": 186.7672,
    "bottomLong": 162.8431,
-   "pctInRangeLong": 158.5,
+   "pctInRangeLong": 160.1,
    "trendLong": "up",
    "longRangeAvailable": true,
    "longTermLow": false,
@@ -32972,7 +32971,7 @@
    "side": "none",
    "actionable": false,
    "value": {
-    "score": 27,
+    "score": 26,
     "tier": "none",
     "tierLabel": "-",
     "factors": [
@@ -32985,7 +32984,7 @@
      "ok": true,
      "note": "🟢 底確認(20日線上・上向き)"
     },
-    "scorePrev": 35,
+    "scorePrev": 27,
     "streaks": {
      "65": 0,
      "80": 0,
@@ -32996,11 +32995,11 @@
    "momentum": {
     "signal": "none",
     "note": " [hold銘柄: 短期動向の参考表示のみ]",
-    "relStrength3m": 7.7,
+    "relStrength3m": 7.9,
     "breakoutHigh": 216.74,
     "volConfirmed": false,
-    "trailStop": 169.4517,
-    "atrPct": 6.24,
+    "trailStop": 169.8417,
+    "atrPct": 6.23,
     "momState": "WAIT",
     "momStateLabel": "⚪ 待機(モメンタム対象外)",
     "momEmoji": "⚪",
@@ -33023,7 +33022,7 @@
     "note": ""
    },
    "rec": {
-    "score": 27,
+    "score": 26,
     "stars": 2,
     "level": "-",
     "action": "hold",
@@ -34112,7 +34111,7 @@
     },
     {
      "d": "2026-12-03",
-     "c": 200.76
+     "c": 201.15
     }
    ],
    "quality": {
@@ -34827,20 +34826,20 @@
     },
     {
      "d": "2026-12-03",
-     "c": 205.770004
+     "c": 205.539993
     }
    ],
    "state": "BUY",
-   "price": 205.77,
+   "price": 205.54,
    "top": 290.6052,
    "bottom": 239.7032,
    "band": 1.5271,
-   "pctInRange": -66.7,
-   "distToBottomPct": -14.16,
-   "distToTopPct": 41.23,
-   "smaShort": 190.4315,
-   "smaLong": 214.1354,
-   "smaTrend": 270.108,
+   "pctInRange": -67.1,
+   "distToBottomPct": -14.25,
+   "distToTopPct": 41.39,
+   "smaShort": 190.42,
+   "smaLong": 214.1308,
+   "smaTrend": 270.1068,
    "trend": "down",
    "trend200DownDays": 9,
    "cross": null,
@@ -34848,15 +34847,15 @@
    "brokeBelowRecently": true,
    "trendMethod": "pivot",
    "cycleHalfDays": 6,
-   "rsi": 52.9,
+   "rsi": 52.8,
    "atr": 15.591,
-   "atrPct": 7.58,
+   "atrPct": 7.59,
    "high52w": 376.23,
-   "drawdownPct": 45.3,
+   "drawdownPct": 45.4,
    "macroDriven": null,
    "topLong": 265.1953,
    "bottomLong": 225.0741,
-   "pctInRangeLong": -48.1,
+   "pctInRangeLong": -48.7,
    "trendLong": "up",
    "longRangeAvailable": true,
    "longTermLow": true,
@@ -34883,7 +34882,7 @@
      "ok": false,
      "note": "🩸 底未確認(20日線下または下向き=下落継続の可能性)"
     },
-    "scorePrev": 69,
+    "scorePrev": 84,
     "streaks": {
      "65": 38,
      "80": 1,
@@ -34894,11 +34893,11 @@
    "momentum": {
     "signal": "none",
     "note": " [hold銘柄: 短期動向の参考表示のみ]",
-    "relStrength3m": -22.6,
+    "relStrength3m": -22.7,
     "breakoutHigh": 253.62,
     "volConfirmed": false,
-    "trailStop": 166.7925,
-    "atrPct": 7.58,
+    "trailStop": 166.5625,
+    "atrPct": 7.59,
     "momState": "WAIT",
     "momStateLabel": "⚪ 待機(モメンタム対象外)",
     "momEmoji": "⚪",
@@ -34925,10 +34924,10 @@
     "stars": 5,
     "level": "A",
     "action": "buy",
-    "expReturnPct": 41.23,
+    "expReturnPct": 41.39,
     "expDays": 6,
     "expPeriodLabel": "約6営業日",
-    "annualizedPct": 1731.7,
+    "annualizedPct": 1738.4,
     "note": "🟦購入検討"
    },
    "histW": [
@@ -36010,7 +36009,7 @@
     },
     {
      "d": "2026-12-03",
-     "c": 205.77
+     "c": 205.54
     }
    ],
    "quality": {
@@ -36725,20 +36724,20 @@
     },
     {
      "d": "2026-12-03",
-     "c": 44.93
+     "c": 44.990002
     }
    ],
    "state": "SELL",
-   "price": 44.93,
+   "price": 44.99,
    "top": 33.5254,
    "bottom": 32.5109,
    "band": 0.0304,
-   "pctInRange": 1224.2,
-   "distToBottomPct": 38.2,
-   "distToTopPct": -25.38,
-   "smaShort": 42.261,
-   "smaLong": 37.3346,
-   "smaTrend": 27.1721,
+   "pctInRange": 1230.1,
+   "distToBottomPct": 38.38,
+   "distToTopPct": -25.48,
+   "smaShort": 42.264,
+   "smaLong": 37.3358,
+   "smaTrend": 27.1724,
    "trend": "up",
    "trend200DownDays": 0,
    "cross": null,
@@ -36746,15 +36745,15 @@
    "brokeBelowRecently": true,
    "trendMethod": "pivot",
    "cycleHalfDays": 6,
-   "rsi": 63.4,
+   "rsi": 63.5,
    "atr": 2.3054,
-   "atrPct": 5.13,
-   "high52w": 44.93,
+   "atrPct": 5.12,
+   "high52w": 44.99,
    "drawdownPct": 0.0,
    "macroDriven": null,
    "topLong": 34.8845,
    "bottomLong": 31.7952,
-   "pctInRangeLong": 425.2,
+   "pctInRangeLong": 427.1,
    "trendLong": "up",
    "longRangeAvailable": true,
    "longTermLow": false,
@@ -36788,11 +36787,11 @@
    "momentum": {
     "signal": "none",
     "note": " [hold銘柄: 短期動向の参考表示のみ]",
-    "relStrength3m": 58.1,
+    "relStrength3m": 58.3,
     "breakoutHigh": 44.0,
     "volConfirmed": false,
-    "trailStop": 39.1665,
-    "atrPct": 5.13,
+    "trailStop": 39.2265,
+    "atrPct": 5.12,
     "momState": "HOLD",
     "momStateLabel": "🟡 保有継続(新規は押し目待ち)",
     "momEmoji": "🟡",
@@ -37904,7 +37903,7 @@
     },
     {
      "d": "2026-12-03",
-     "c": 44.93
+     "c": 44.99
     }
    ],
    "quality": {
@@ -38618,20 +38617,20 @@
     },
     {
      "d": "2026-12-03",
-     "c": 260.579987
+     "c": 260.730011
     }
    ],
    "state": "SUPER_SELL",
-   "price": 260.58,
+   "price": 260.73,
    "top": 271.9373,
    "bottom": 241.9434,
    "band": 0.8998,
-   "pctInRange": 62.1,
-   "distToBottomPct": 7.7,
-   "distToTopPct": 4.36,
-   "smaShort": 260.5625,
-   "smaLong": 264.592,
-   "smaTrend": 215.2794,
+   "pctInRange": 62.6,
+   "distToBottomPct": 7.76,
+   "distToTopPct": 4.3,
+   "smaShort": 260.57,
+   "smaLong": 264.595,
+   "smaTrend": 215.2801,
    "trend": "up",
    "trend200DownDays": 0,
    "cross": "dead",
@@ -38639,7 +38638,7 @@
    "brokeBelowRecently": true,
    "trendMethod": "pivot",
    "cycleHalfDays": 6,
-   "rsi": 50.5,
+   "rsi": 50.6,
    "atr": 9.5379,
    "atrPct": 3.66,
    "high52w": 279.36,
@@ -38647,7 +38646,7 @@
    "macroDriven": null,
    "topLong": 209.6715,
    "bottomLong": 193.2037,
-   "pctInRangeLong": 409.1,
+   "pctInRangeLong": 410.1,
    "trendLong": "down",
    "longRangeAvailable": true,
    "longTermLow": false,
@@ -38669,7 +38668,7 @@
      "ok": false,
      "note": "🩸 底未確認(20日線下または下向き=下落継続の可能性)"
     },
-    "scorePrev": 10,
+    "scorePrev": 13,
     "streaks": {
      "65": 0,
      "80": 0,
@@ -38683,7 +38682,7 @@
     "relStrength3m": 1.4,
     "breakoutHigh": 279.36,
     "volConfirmed": false,
-    "trailStop": 236.7352,
+    "trailStop": 236.8853,
     "atrPct": 3.66,
     "momState": "EXIT",
     "momStateLabel": "🔴 売り場(手仕舞い検討)",
@@ -39796,7 +39795,7 @@
     },
     {
      "d": "2026-12-03",
-     "c": 260.58
+     "c": 260.73
     }
    ],
    "quality": {
@@ -40511,20 +40510,20 @@
     },
     {
      "d": "2026-12-03",
-     "c": 704.799988
+     "c": 705.309998
     }
    ],
    "state": "SUPER_BUY",
-   "price": 704.8,
+   "price": 705.31,
    "top": 622.8767,
    "bottom": 567.9338,
    "band": 1.6483,
-   "pctInRange": 249.1,
-   "distToBottomPct": 24.1,
-   "distToTopPct": -11.62,
-   "smaShort": 629.2155,
-   "smaLong": 628.1142,
-   "smaTrend": 570.7489,
+   "pctInRange": 250.0,
+   "distToBottomPct": 24.19,
+   "distToTopPct": -11.69,
+   "smaShort": 629.241,
+   "smaLong": 628.1244,
+   "smaTrend": 570.7514,
    "trend": "up",
    "trend200DownDays": 0,
    "cross": "golden",
@@ -40532,15 +40531,15 @@
    "brokeBelowRecently": true,
    "trendMethod": "pivot",
    "cycleHalfDays": 9,
-   "rsi": 70.0,
+   "rsi": 70.1,
    "atr": 23.281,
    "atrPct": 3.3,
-   "high52w": 704.8,
+   "high52w": 705.31,
    "drawdownPct": 0.0,
    "macroDriven": null,
    "topLong": 627.8366,
    "bottomLong": 561.7038,
-   "pctInRangeLong": 216.4,
+   "pctInRangeLong": 217.1,
    "trendLong": "up",
    "longRangeAvailable": true,
    "longTermLow": false,
@@ -40564,7 +40563,7 @@
      "ok": false,
      "note": "🩸 底未確認(20日線下または下向き=下落継続の可能性)"
     },
-    "scorePrev": 13,
+    "scorePrev": 23,
     "streaks": {
      "65": 0,
      "80": 0,
@@ -40574,15 +40573,15 @@
    },
    "momentum": {
     "signal": "entry",
-    "note": "50日高値ブレイク・出来高確認・RS+17.1% [hold銘柄: 短期動向の参考表示のみ]",
-    "relStrength3m": 17.1,
+    "note": "50日高値ブレイク・出来高確認・RS+17.2% [hold銘柄: 短期動向の参考表示のみ]",
+    "relStrength3m": 17.2,
     "breakoutHigh": 680.5,
     "volConfirmed": true,
-    "entryPrice": 704.8,
-    "stopSuggest": 648.416,
+    "entryPrice": 705.31,
+    "stopSuggest": 648.8852,
     "stopPct": 8.0,
-    "tp1": 845.76,
-    "tp2": 986.72,
+    "tp1": 846.372,
+    "tp2": 987.434,
     "momState": "ENTRY",
     "momStateLabel": "🟢 買い場(エントリー成立)",
     "momEmoji": "🟢",
@@ -41694,7 +41693,7 @@
     },
     {
      "d": "2026-12-03",
-     "c": 704.8
+     "c": 705.31
     }
    ],
    "quality": {
@@ -42255,19 +42254,19 @@
     },
     {
      "d": "2026-12-03",
-     "c": 138.600006
+     "c": 138.740005
     }
    ],
    "state": "DOWN",
-   "price": 138.6,
+   "price": 138.74,
    "top": 146.714,
    "bottom": 126.1686,
    "band": 0.6164,
-   "pctInRange": 60.5,
-   "distToBottomPct": 9.85,
-   "distToTopPct": 5.85,
-   "smaShort": 136.2355,
-   "smaLong": 145.0952,
+   "pctInRange": 61.2,
+   "distToBottomPct": 9.96,
+   "distToTopPct": 5.75,
+   "smaShort": 136.2425,
+   "smaLong": 145.098,
    "smaTrend": null,
    "trend": null,
    "trend200DownDays": 0,
@@ -42276,9 +42275,9 @@
    "brokeBelowRecently": true,
    "trendMethod": "pivot",
    "cycleHalfDays": 6,
-   "rsi": 50.0,
-   "atr": 7.8809,
-   "atrPct": 5.69,
+   "rsi": 50.2,
+   "atr": 7.8817,
+   "atrPct": 5.68,
    "high52w": 211.39,
    "drawdownPct": 34.4,
    "macroDriven": null,
@@ -42306,7 +42305,7 @@
      "ok": false,
      "note": "🩸 底未確認(20日線下または下向き=下落継続の可能性)"
     },
-    "scorePrev": 34,
+    "scorePrev": 33,
     "streaks": {
      "65": 0,
      "80": 0,
@@ -42317,11 +42316,11 @@
    "momentum": {
     "signal": "none",
     "note": " [hold銘柄: 短期動向の参考表示のみ]",
-    "relStrength3m": -2.3,
+    "relStrength3m": -2.2,
     "breakoutHigh": 171.92,
     "volConfirmed": false,
-    "trailStop": 118.8978,
-    "atrPct": 5.69,
+    "trailStop": 119.0358,
+    "atrPct": 5.68,
     "momState": "WAIT",
     "momStateLabel": "⚪ 待機(モメンタム対象外)",
     "momEmoji": "⚪",
@@ -42457,7 +42456,7 @@
     },
     {
      "d": "2026-12-03",
-     "c": 138.6
+     "c": 138.74
     }
    ],
    "alphas": {
@@ -43130,20 +43129,20 @@
     },
     {
      "d": "2026-12-03",
-     "c": 484.579987
+     "c": 484.269989
     }
    ],
    "state": "UP",
-   "price": 484.58,
+   "price": 484.27,
    "top": 501.8256,
    "bottom": 452.3927,
    "band": 1.483,
-   "pctInRange": 65.1,
-   "distToBottomPct": 7.11,
-   "distToTopPct": 3.56,
-   "smaShort": 492.8805,
-   "smaLong": 481.1852,
-   "smaTrend": 468.1651,
+   "pctInRange": 64.5,
+   "distToBottomPct": 7.05,
+   "distToTopPct": 3.63,
+   "smaShort": 492.865,
+   "smaLong": 481.179,
+   "smaTrend": 468.1635,
    "trend": "up",
    "trend200DownDays": 0,
    "cross": null,
@@ -43151,15 +43150,15 @@
    "brokeBelowRecently": true,
    "trendMethod": "pivot",
    "cycleHalfDays": 7,
-   "rsi": 48.2,
+   "rsi": 48.0,
    "atr": 12.0733,
    "atrPct": 2.49,
    "high52w": 539.61,
-   "drawdownPct": 10.2,
+   "drawdownPct": 10.3,
    "macroDriven": null,
    "topLong": 532.8116,
    "bottomLong": 506.5822,
-   "pctInRangeLong": -83.9,
+   "pctInRangeLong": -85.1,
    "trendLong": "up",
    "longRangeAvailable": true,
    "longTermLow": true,
@@ -43184,7 +43183,7 @@
      "ok": false,
      "note": "🩸 底未確認(20日線下または下向き=下落継続の可能性)"
     },
-    "scorePrev": 46,
+    "scorePrev": 47,
     "streaks": {
      "65": 0,
      "80": 0,
@@ -43198,7 +43197,7 @@
     "relStrength3m": 2.2,
     "breakoutHigh": 528.34,
     "volConfirmed": false,
-    "trailStop": 454.3967,
+    "trailStop": 454.0867,
     "atrPct": 2.49,
     "momState": "HOLD",
     "momStateLabel": "🟡 保有継続(新規は押し目待ち)",
@@ -44311,7 +44310,7 @@
     },
     {
      "d": "2026-12-03",
-     "c": 484.58
+     "c": 484.27
     }
    ],
    "quality": {
@@ -45025,20 +45024,20 @@
     },
     {
      "d": "2026-12-03",
-     "c": 377.040009
+     "c": 376.179993
     }
    ],
    "state": "BUY",
-   "price": 377.04,
+   "price": 376.18,
    "top": 606.0206,
    "bottom": 476.3334,
    "band": 3.8906,
-   "pctInRange": -76.6,
-   "distToBottomPct": -20.85,
-   "distToTopPct": 60.73,
-   "smaShort": 331.1165,
-   "smaLong": 434.861,
-   "smaTrend": 356.717,
+   "pctInRange": -77.2,
+   "distToBottomPct": -21.03,
+   "distToTopPct": 61.1,
+   "smaShort": 331.0735,
+   "smaLong": 434.8438,
+   "smaTrend": 356.7127,
    "trend": "up",
    "trend200DownDays": 0,
    "cross": null,
@@ -45046,15 +45045,15 @@
    "brokeBelowRecently": true,
    "trendMethod": "pivot",
    "cycleHalfDays": 7,
-   "rsi": 52.3,
+   "rsi": 52.2,
    "atr": 33.6244,
-   "atrPct": 8.92,
+   "atrPct": 8.94,
    "high52w": 588.4,
-   "drawdownPct": 35.9,
+   "drawdownPct": 36.1,
    "macroDriven": null,
    "topLong": 321.5211,
    "bottomLong": 264.7478,
-   "pctInRangeLong": 197.8,
+   "pctInRangeLong": 196.3,
    "trendLong": "up",
    "longRangeAvailable": true,
    "longTermLow": false,
@@ -45080,7 +45079,7 @@
      "ok": false,
      "note": "🩸 底未確認(20日線下または下向き=下落継続の可能性)"
     },
-    "scorePrev": 42,
+    "scorePrev": 57,
     "streaks": {
      "65": 0,
      "80": 0,
@@ -45091,11 +45090,11 @@
    "momentum": {
     "signal": "none",
     "note": " [hold銘柄: 短期動向の参考表示のみ]",
-    "relStrength3m": -24.0,
+    "relStrength3m": -24.2,
     "breakoutHigh": 586.06,
     "volConfirmed": false,
-    "trailStop": 292.979,
-    "atrPct": 8.92,
+    "trailStop": 292.119,
+    "atrPct": 8.94,
     "momState": "WAIT",
     "momStateLabel": "⚪ 待機(モメンタム対象外)",
     "momEmoji": "⚪",
@@ -46207,7 +46206,7 @@
     },
     {
      "d": "2026-12-03",
-     "c": 377.04
+     "c": 376.18
     }
    ],
    "quality": {
@@ -46911,20 +46910,20 @@
     },
     {
      "d": "2026-12-03",
-     "c": 217.740005
+     "c": 217.809998
     }
    ],
    "state": "SUPER_SELL",
-   "price": 217.74,
+   "price": 217.81,
    "top": 232.5456,
    "bottom": 216.3143,
    "band": 0.4869,
-   "pctInRange": 8.8,
-   "distToBottomPct": 0.66,
-   "distToTopPct": 6.8,
-   "smaShort": 231.996,
-   "smaLong": 239.9362,
-   "smaTrend": 244.8966,
+   "pctInRange": 9.2,
+   "distToBottomPct": 0.69,
+   "distToTopPct": 6.77,
+   "smaShort": 231.9995,
+   "smaLong": 239.9376,
+   "smaTrend": 244.897,
    "trend": "down",
    "trend200DownDays": 60,
    "cross": "dead",
@@ -46933,14 +46932,14 @@
    "trendMethod": "pivot",
    "cycleHalfDays": 6,
    "rsi": 35.7,
-   "atr": 8.2248,
+   "atr": 8.2244,
    "atrPct": 3.78,
    "high52w": 357.53,
    "drawdownPct": 39.1,
    "macroDriven": null,
    "topLong": 328.1985,
    "bottomLong": 289.0033,
-   "pctInRangeLong": -181.8,
+   "pctInRangeLong": -181.6,
    "trendLong": "down",
    "longRangeAvailable": true,
    "longTermLow": true,
@@ -46966,7 +46965,7 @@
      "ok": false,
      "note": "🩸 底未確認(20日線下または下向き=下落継続の可能性)"
     },
-    "scorePrev": 67,
+    "scorePrev": 73,
     "streaks": {
      "65": 2,
      "80": 0,
@@ -46980,7 +46979,7 @@
     "relStrength3m": -14.2,
     "breakoutHigh": 270.55,
     "volConfirmed": false,
-    "trailStop": 197.178,
+    "trailStop": 197.249,
     "atrPct": 3.78,
     "momState": "EXIT",
     "momStateLabel": "🔴 売り場(手仕舞い検討)",
@@ -47008,10 +47007,10 @@
     "stars": 4,
     "level": "B",
     "action": "buy",
-    "expReturnPct": 6.8,
+    "expReturnPct": 6.77,
     "expDays": 6,
     "expPeriodLabel": "約6営業日",
-    "annualizedPct": 285.6,
+    "annualizedPct": 284.3,
     "note": "🟦購入検討"
    },
    "histW": [
@@ -48093,7 +48092,7 @@
     },
     {
      "d": "2026-12-03",
-     "c": 217.74
+     "c": 217.81
     }
    ],
    "quality": {
@@ -48808,20 +48807,20 @@
     },
     {
      "d": "2026-12-03",
-     "c": 176.565002
+     "c": 176.660004
     }
    ],
    "state": "SELL",
-   "price": 176.565,
+   "price": 176.66,
    "top": 163.9008,
    "bottom": 151.4904,
    "band": 0.3723,
-   "pctInRange": 202.0,
-   "distToBottomPct": 16.55,
-   "distToTopPct": -7.17,
-   "smaShort": 175.6772,
-   "smaLong": 165.2987,
-   "smaTrend": 155.4307,
+   "pctInRange": 202.8,
+   "distToBottomPct": 16.61,
+   "distToTopPct": -7.22,
+   "smaShort": 175.682,
+   "smaLong": 165.3006,
+   "smaTrend": 155.4312,
    "trend": "up",
    "trend200DownDays": 0,
    "cross": null,
@@ -48829,15 +48828,15 @@
    "brokeBelowRecently": true,
    "trendMethod": "pivot",
    "cycleHalfDays": 11,
-   "rsi": 57.5,
-   "atr": 3.5569,
-   "atrPct": 2.01,
+   "rsi": 57.7,
+   "atr": 3.5612,
+   "atrPct": 2.02,
    "high52w": 180.59,
    "drawdownPct": 2.2,
    "macroDriven": null,
    "topLong": 181.9966,
    "bottomLong": 172.0528,
-   "pctInRangeLong": 45.4,
+   "pctInRangeLong": 46.3,
    "trendLong": "up",
    "longRangeAvailable": true,
    "longTermLow": true,
@@ -48861,7 +48860,7 @@
      "ok": true,
      "note": "🟢 底確認(20日線上・上向き)"
     },
-    "scorePrev": 20,
+    "scorePrev": 29,
     "streaks": {
      "65": 0,
      "80": 0,
@@ -48875,8 +48874,8 @@
     "relStrength3m": 13.6,
     "breakoutHigh": 180.59,
     "volConfirmed": false,
-    "trailStop": 167.6728,
-    "atrPct": 2.01,
+    "trailStop": 167.757,
+    "atrPct": 2.02,
     "momState": "HOLD",
     "momStateLabel": "🟡 保有継続(新規は押し目待ち)",
     "momEmoji": "🟡",
@@ -49988,7 +49987,7 @@
     },
     {
      "d": "2026-12-03",
-     "c": 176.565
+     "c": 176.66
     }
    ],
    "quality": {
@@ -50703,20 +50702,20 @@
     },
     {
      "d": "2026-12-03",
-     "c": 430.390015
+     "c": 430.329987
     }
    ],
    "state": "SELL",
-   "price": 430.39,
+   "price": 430.33,
    "top": 411.1058,
    "bottom": 382.0653,
    "band": 0.8712,
-   "pctInRange": 166.4,
-   "distToBottomPct": 12.65,
-   "distToTopPct": -4.48,
-   "smaShort": 421.097,
-   "smaLong": 403.5146,
-   "smaTrend": 353.1835,
+   "pctInRange": 166.2,
+   "distToBottomPct": 12.63,
+   "distToTopPct": -4.47,
+   "smaShort": 421.094,
+   "smaLong": 403.5134,
+   "smaTrend": 353.1832,
    "trend": "up",
    "trend200DownDays": 0,
    "cross": null,
@@ -50732,7 +50731,7 @@
    "macroDriven": null,
    "topLong": 386.9161,
    "bottomLong": 367.111,
-   "pctInRangeLong": 319.5,
+   "pctInRangeLong": 319.2,
    "trendLong": "up",
    "longRangeAvailable": true,
    "longTermLow": false,
@@ -50770,7 +50769,7 @@
     "relStrength3m": 18.8,
     "breakoutHigh": 436.57,
     "volConfirmed": false,
-    "trailStop": 408.362,
+    "trailStop": 408.302,
     "atrPct": 2.05,
     "momState": "HOLD",
     "momStateLabel": "🟡 保有継続(新規は押し目待ち)",
@@ -51883,7 +51882,7 @@
     },
     {
      "d": "2026-12-03",
-     "c": 430.39
+     "c": 430.33
     }
    ],
    "quality": {
@@ -52596,20 +52595,20 @@
     },
     {
      "d": "2026-12-03",
-     "c": 44.049999
+     "c": 43.990002
     }
    ],
    "state": "SELL",
-   "price": 44.05,
+   "price": 43.99,
    "top": 39.7998,
    "bottom": 36.7225,
    "band": 0.0923,
-   "pctInRange": 238.1,
-   "distToBottomPct": 19.95,
-   "distToTopPct": -9.65,
-   "smaShort": 41.0075,
-   "smaLong": 39.0076,
-   "smaTrend": 41.9243,
+   "pctInRange": 236.2,
+   "distToBottomPct": 19.79,
+   "distToTopPct": -9.53,
+   "smaShort": 41.0045,
+   "smaLong": 39.0064,
+   "smaTrend": 41.924,
    "trend": "down",
    "trend200DownDays": 60,
    "cross": null,
@@ -52617,15 +52616,15 @@
    "brokeBelowRecently": true,
    "trendMethod": "pivot",
    "cycleHalfDays": 6,
-   "rsi": 68.4,
-   "atr": 1.2093,
-   "atrPct": 2.75,
+   "rsi": 68.2,
+   "atr": 1.2143,
+   "atrPct": 2.76,
    "high52w": 49.17,
-   "drawdownPct": 10.4,
+   "drawdownPct": 10.5,
    "macroDriven": null,
    "topLong": 46.681,
    "bottomLong": 43.5659,
-   "pctInRangeLong": 15.5,
+   "pctInRangeLong": 13.6,
    "trendLong": "up",
    "longRangeAvailable": true,
    "longTermLow": true,
@@ -52640,7 +52639,7 @@
     "tier": "none",
     "tierLabel": "-",
     "factors": [
-     "5年レンジ下段(16%位置) +17",
+     "5年レンジ下段(14%位置) +17",
      "5年トレンド上向き +6",
      "品質スコア15(低) -10",
      "セクター資金流入 +3"
@@ -52649,7 +52648,7 @@
      "ok": true,
      "note": "🟢 底確認(20日線上・上向き)"
     },
-    "scorePrev": 27,
+    "scorePrev": 16,
     "streaks": {
      "65": 0,
      "80": 0,
@@ -52660,11 +52659,11 @@
    "momentum": {
     "signal": "none",
     "note": " [hold銘柄: 短期動向の参考表示のみ]",
-    "relStrength3m": 13.3,
+    "relStrength3m": 13.2,
     "breakoutHigh": 43.1,
     "volConfirmed": false,
-    "trailStop": 41.0267,
-    "atrPct": 2.75,
+    "trailStop": 40.9543,
+    "atrPct": 2.76,
     "momState": "HOLD",
     "momStateLabel": "🟡 保有継続(新規は押し目待ち)",
     "momEmoji": "🟡",
@@ -53776,7 +53775,7 @@
     },
     {
      "d": "2026-12-03",
-     "c": 44.05
+     "c": 43.99
     }
    ],
    "quality": {
@@ -54474,20 +54473,20 @@
     },
     {
      "d": "2026-12-03",
-     "c": 343.640015
+     "c": 344.079987
     }
    ],
    "state": "BUY",
-   "price": 343.64,
+   "price": 344.08,
    "top": 548.6866,
    "bottom": 418.0688,
    "band": 3.9185,
-   "pctInRange": -57.0,
-   "distToBottomPct": -17.8,
-   "distToTopPct": 59.67,
-   "smaShort": 344.5415,
-   "smaLong": 408.0808,
-   "smaTrend": 446.762,
+   "pctInRange": -56.6,
+   "distToBottomPct": -17.7,
+   "distToTopPct": 59.46,
+   "smaShort": 344.5635,
+   "smaLong": 408.0896,
+   "smaTrend": 446.7642,
    "trend": "up",
    "trend200DownDays": 5,
    "cross": null,
@@ -54495,15 +54494,15 @@
    "brokeBelowRecently": true,
    "trendMethod": "pivot",
    "cycleHalfDays": 6,
-   "rsi": 46.2,
-   "atr": 24.8111,
-   "atrPct": 7.22,
+   "rsi": 46.3,
+   "atr": 24.8197,
+   "atrPct": 7.21,
    "high52w": 723.0,
-   "drawdownPct": 52.5,
+   "drawdownPct": 52.4,
    "macroDriven": true,
    "topLong": 406.3592,
    "bottomLong": 326.0348,
-   "pctInRangeLong": 21.9,
+   "pctInRangeLong": 22.5,
    "trendLong": "up",
    "longRangeAvailable": true,
    "longTermLow": true,
@@ -54531,7 +54530,7 @@
      "ok": false,
      "note": "🩸 底未確認(20日線下または下向き=下落継続の可能性)"
     },
-    "scorePrev": 60,
+    "scorePrev": 83,
     "streaks": {
      "65": 1,
      "80": 1,
@@ -54542,11 +54541,11 @@
    "momentum": {
     "signal": "none",
     "note": " [hold銘柄: 短期動向の参考表示のみ]",
-    "relStrength3m": -20.4,
+    "relStrength3m": -20.3,
     "breakoutHigh": 542.28,
     "volConfirmed": false,
-    "trailStop": 281.6123,
-    "atrPct": 7.22,
+    "trailStop": 282.0307,
+    "atrPct": 7.21,
     "momState": "WAIT",
     "momStateLabel": "⚪ 待機(モメンタム対象外)",
     "momEmoji": "⚪",
@@ -54573,10 +54572,10 @@
     "stars": 5,
     "level": "A",
     "action": "buy",
-    "expReturnPct": 59.67,
+    "expReturnPct": 59.46,
     "expDays": 6,
     "expPeriodLabel": "約6営業日",
-    "annualizedPct": 2506.1,
+    "annualizedPct": 2497.3,
     "note": "🔥強い買い"
    },
    "histW": [
@@ -55658,7 +55657,7 @@
     },
     {
      "d": "2026-12-03",
-     "c": 343.64
+     "c": 344.08
     }
    ],
    "quality": {
@@ -56373,20 +56372,20 @@
     },
     {
      "d": "2026-12-03",
-     "c": 210.929993
+     "c": 210.940002
     }
    ],
    "state": "BUY",
-   "price": 210.93,
+   "price": 210.94,
    "top": 339.3695,
    "bottom": 266.7588,
    "band": 2.1783,
    "pctInRange": -76.9,
-   "distToBottomPct": -20.93,
-   "distToTopPct": 60.89,
-   "smaShort": 207.197,
-   "smaLong": 253.409,
-   "smaTrend": 282.0235,
+   "distToBottomPct": -20.92,
+   "distToTopPct": 60.88,
+   "smaShort": 207.1975,
+   "smaLong": 253.4092,
+   "smaTrend": 282.0236,
    "trend": "down",
    "trend200DownDays": 19,
    "cross": null,
@@ -56395,7 +56394,7 @@
    "trendMethod": "pivot",
    "cycleHalfDays": 6,
    "rsi": 47.1,
-   "atr": 16.2463,
+   "atr": 16.2466,
    "atrPct": 7.7,
    "high52w": 433.33,
    "drawdownPct": 51.3,
@@ -56429,7 +56428,7 @@
      "ok": false,
      "note": "🩸 底未確認(20日線下または下向き=下落継続の可能性)"
     },
-    "scorePrev": 63,
+    "scorePrev": 76,
     "streaks": {
      "65": 1,
      "80": 0,
@@ -56443,7 +56442,7 @@
     "relStrength3m": -27.4,
     "breakoutHigh": 347.49,
     "volConfirmed": false,
-    "trailStop": 170.3142,
+    "trailStop": 170.3235,
     "atrPct": 7.7,
     "momState": "WAIT",
     "momStateLabel": "⚪ 待機(モメンタム対象外)",
@@ -56471,10 +56470,10 @@
     "stars": 4,
     "level": "B",
     "action": "buy",
-    "expReturnPct": 60.89,
+    "expReturnPct": 60.88,
     "expDays": 6,
     "expPeriodLabel": "約6営業日",
-    "annualizedPct": 2557.4,
+    "annualizedPct": 2557.0,
     "note": "🟦購入検討"
    },
    "histW": [
@@ -57556,7 +57555,7 @@
     },
     {
      "d": "2026-12-03",
-     "c": 210.93
+     "c": 210.94
     }
    ],
    "quality": {
@@ -58271,20 +58270,20 @@
     },
     {
      "d": "2026-12-03",
-     "c": 66.139999
+     "c": 66.120003
     }
    ],
    "state": "SELL",
-   "price": 66.14,
+   "price": 66.12,
    "top": 65.1404,
    "bottom": 57.0615,
    "band": 0.2424,
-   "pctInRange": 112.4,
-   "distToBottomPct": 15.91,
-   "distToTopPct": -1.51,
-   "smaShort": 69.4775,
-   "smaLong": 63.959,
-   "smaTrend": 59.6812,
+   "pctInRange": 112.1,
+   "distToBottomPct": 15.88,
+   "distToTopPct": -1.48,
+   "smaShort": 69.4765,
+   "smaLong": 63.9586,
+   "smaTrend": 59.6811,
    "trend": "up",
    "trend200DownDays": 0,
    "cross": null,
@@ -58292,15 +58291,15 @@
    "brokeBelowRecently": true,
    "trendMethod": "pivot",
    "cycleHalfDays": 8,
-   "rsi": 42.8,
+   "rsi": 42.7,
    "atr": 1.7937,
    "atrPct": 2.71,
    "high52w": 71.61,
-   "drawdownPct": 7.6,
+   "drawdownPct": 7.7,
    "macroDriven": null,
    "topLong": 71.7328,
    "bottomLong": 68.2936,
-   "pctInRangeLong": -62.6,
+   "pctInRangeLong": -63.2,
    "trendLong": "up",
    "longRangeAvailable": true,
    "longTermLow": true,
@@ -58336,10 +58335,10 @@
    "momentum": {
     "signal": "none",
     "note": " [hold銘柄: 短期動向の参考表示のみ]",
-    "relStrength3m": 10.1,
+    "relStrength3m": 10.0,
     "breakoutHigh": 71.61,
     "volConfirmed": false,
-    "trailStop": 61.6557,
+    "trailStop": 61.6358,
     "atrPct": 2.71,
     "momState": "HOLD",
     "momStateLabel": "🟡 保有継続(新規は押し目待ち)",
@@ -59452,7 +59451,7 @@
     },
     {
      "d": "2026-12-03",
-     "c": 66.14
+     "c": 66.12
     }
    ],
    "quality": {
@@ -60161,20 +60160,20 @@
     },
     {
      "d": "2026-12-03",
-     "c": 184.237503
+     "c": 184.5
     }
    ],
    "state": "UP",
-   "price": 184.2375,
+   "price": 184.5,
    "top": 199.5575,
    "bottom": 166.3605,
    "band": 0.9959,
-   "pctInRange": 53.9,
-   "distToBottomPct": 10.75,
-   "distToTopPct": 8.32,
-   "smaShort": 173.6684,
-   "smaLong": 171.8092,
-   "smaTrend": 220.2779,
+   "pctInRange": 54.6,
+   "distToBottomPct": 10.9,
+   "distToTopPct": 8.16,
+   "smaShort": 173.6815,
+   "smaLong": 171.8145,
+   "smaTrend": 220.2792,
    "trend": "down",
    "trend200DownDays": 37,
    "cross": null,
@@ -60182,15 +60181,15 @@
    "brokeBelowRecently": true,
    "trendMethod": "pivot",
    "cycleHalfDays": 7,
-   "rsi": 56.0,
+   "rsi": 56.1,
    "atr": 11.6775,
-   "atrPct": 6.34,
+   "atrPct": 6.33,
    "high52w": 310.04,
-   "drawdownPct": 40.6,
+   "drawdownPct": 40.5,
    "macroDriven": null,
    "topLong": 245.5891,
    "bottomLong": 199.5288,
-   "pctInRangeLong": -33.2,
+   "pctInRangeLong": -32.6,
    "trendLong": "up",
    "longRangeAvailable": true,
    "longTermLow": true,
@@ -60201,12 +60200,12 @@
    "side": "none",
    "actionable": true,
    "value": {
-    "score": 51,
+    "score": 50,
     "tier": "watch",
     "tierLabel": "👀監視",
     "factors": [
      "5年レンジ下段(0%位置) +20",
-     "高値-41%の暴落水準 +20",
+     "高値-40%の暴落水準 +20",
      "5年トレンド上向き +6",
      "品質スコア31(低) -10",
      "セクター資金流入 +3"
@@ -60215,7 +60214,7 @@
      "ok": false,
      "note": "🩸 底未確認(20日線下または下向き=下落継続の可能性)"
     },
-    "scorePrev": 54,
+    "scorePrev": 51,
     "streaks": {
      "65": 0,
      "80": 0,
@@ -60226,11 +60225,11 @@
    "momentum": {
     "signal": "none",
     "note": " [hold銘柄: 短期動向の参考表示のみ]",
-    "relStrength3m": -2.1,
+    "relStrength3m": -2.0,
     "breakoutHigh": 200.74,
     "volConfirmed": false,
-    "trailStop": 155.0438,
-    "atrPct": 6.34,
+    "trailStop": 155.3063,
+    "atrPct": 6.33,
     "momState": "HOLD",
     "momStateLabel": "🟡 保有継続(新規は押し目待ち)",
     "momEmoji": "🟡",
@@ -60253,7 +60252,7 @@
     "note": "5年チャネル下抜け+200日線が下向き継続。前提(テーゼ)の再検証を推奨 / 財務面の警告: FCF赤字・FCF赤字が常態(生存力に疑問)"
    },
    "rec": {
-    "score": 51,
+    "score": 50,
     "stars": 3,
     "level": "C",
     "action": "hold",
@@ -61342,7 +61341,7 @@
     },
     {
      "d": "2026-12-03",
-     "c": 184.2375
+     "c": 184.5
     }
    ],
    "quality": {
@@ -62045,20 +62044,20 @@
     },
     {
      "d": "2026-12-03",
-     "c": 115.245003
+     "c": 115.300003
     }
    ],
    "state": "UP",
-   "price": 115.245,
+   "price": 115.3,
    "top": 120.0686,
    "bottom": 110.1432,
    "band": 0.2978,
-   "pctInRange": 51.4,
-   "distToBottomPct": 4.63,
-   "distToTopPct": 4.19,
-   "smaShort": 115.4217,
-   "smaLong": 110.7595,
-   "smaTrend": 105.0612,
+   "pctInRange": 52.0,
+   "distToBottomPct": 4.68,
+   "distToTopPct": 4.14,
+   "smaShort": 115.4245,
+   "smaLong": 110.7606,
+   "smaTrend": 105.0615,
    "trend": "up",
    "trend200DownDays": 0,
    "cross": null,
@@ -62066,15 +62065,15 @@
    "brokeBelowRecently": true,
    "trendMethod": "pivot",
    "cycleHalfDays": 6,
-   "rsi": 51.7,
-   "atr": 3.0181,
+   "rsi": 51.9,
+   "atr": 3.0178,
    "atrPct": 2.62,
    "high52w": 127.34,
    "drawdownPct": 9.5,
    "macroDriven": null,
    "topLong": 121.6233,
    "bottomLong": 115.5013,
-   "pctInRangeLong": -4.2,
+   "pctInRangeLong": -3.3,
    "trendLong": "down",
    "longRangeAvailable": true,
    "longTermLow": true,
@@ -62098,7 +62097,7 @@
      "ok": false,
      "note": "🩸 底未確認(20日線下または下向き=下落継続の可能性)"
     },
-    "scorePrev": 36,
+    "scorePrev": 38,
     "streaks": {
      "65": 0,
      "80": 0,
@@ -62109,10 +62108,10 @@
    "momentum": {
     "signal": "none",
     "note": " [hold銘柄: 短期動向の参考表示のみ]",
-    "relStrength3m": -1.3,
+    "relStrength3m": -1.2,
     "breakoutHigh": 119.5,
     "volConfirmed": false,
-    "trailStop": 107.6998,
+    "trailStop": 107.7555,
     "atrPct": 2.62,
     "momState": "HOLD",
     "momStateLabel": "🟡 保有継続(新規は押し目待ち)",
@@ -63225,7 +63224,7 @@
     },
     {
      "d": "2026-12-03",
-     "c": 115.245
+     "c": 115.3
     }
    ],
    "quality": {
@@ -63940,20 +63939,20 @@
     },
     {
      "d": "2026-12-03",
-     "c": 397.950012
+     "c": 398.269989
     }
    ],
    "state": "SELL",
-   "price": 397.95,
+   "price": 398.27,
    "top": 367.9471,
    "bottom": 311.7434,
    "band": 1.6861,
-   "pctInRange": 153.4,
-   "distToBottomPct": 27.65,
-   "distToTopPct": -7.54,
-   "smaShort": 362.2637,
-   "smaLong": 350.6835,
-   "smaTrend": 349.4083,
+   "pctInRange": 154.0,
+   "distToBottomPct": 27.76,
+   "distToTopPct": -7.61,
+   "smaShort": 362.2797,
+   "smaLong": 350.6899,
+   "smaTrend": 349.4099,
    "trend": "up",
    "trend200DownDays": 0,
    "cross": null,
@@ -63961,15 +63960,15 @@
    "brokeBelowRecently": true,
    "trendMethod": "pivot",
    "cycleHalfDays": 6,
-   "rsi": 62.4,
+   "rsi": 62.5,
    "atr": 18.6877,
-   "atrPct": 4.7,
+   "atrPct": 4.69,
    "high52w": 438.12,
-   "drawdownPct": 9.2,
+   "drawdownPct": 9.1,
    "macroDriven": null,
    "topLong": 461.8774,
    "bottomLong": 393.5847,
-   "pctInRangeLong": 6.4,
+   "pctInRangeLong": 6.9,
    "trendLong": "up",
    "longRangeAvailable": true,
    "longTermLow": true,
@@ -63984,7 +63983,7 @@
     "tier": "none",
     "tierLabel": "-",
     "factors": [
-     "5年レンジ下段(6%位置) +19",
+     "5年レンジ下段(7%位置) +19",
      "5年トレンド上向き +6",
      "200日線上向き +4",
      "ディフェンシブ銘柄: サイクル補正なし(純チャート判定・実測に基づく)"
@@ -63993,7 +63992,7 @@
      "ok": true,
      "note": "🟢 底確認(20日線上・上向き)"
     },
-    "scorePrev": 30,
+    "scorePrev": 29,
     "streaks": {
      "65": 0,
      "80": 0,
@@ -64004,11 +64003,11 @@
    "momentum": {
     "signal": "none",
     "note": " [hold銘柄: 短期動向の参考表示のみ]",
-    "relStrength3m": 29.6,
+    "relStrength3m": 29.7,
     "breakoutHigh": 386.68,
     "volConfirmed": false,
-    "trailStop": 351.2308,
-    "atrPct": 4.7,
+    "trailStop": 351.5507,
+    "atrPct": 4.69,
     "momState": "HOLD",
     "momStateLabel": "🟡 保有継続(新規は押し目待ち)",
     "momEmoji": "🟡",
@@ -64776,7 +64775,7 @@
     },
     {
      "d": "2026-12-03",
-     "c": 397.95
+     "c": 398.27
     }
    ],
    "quality": {
@@ -65493,19 +65492,19 @@
     },
     {
      "d": "2026-12-03",
-     "c": 3.73
+     "c": 3.72
     }
    ],
    "state": "SELL",
-   "price": 3.73,
+   "price": 3.72,
    "top": 2.0383,
    "bottom": 2.0221,
    "band": 0.0005,
-   "pctInRange": 10545.2,
-   "distToBottomPct": 84.46,
-   "distToTopPct": -45.35,
-   "smaShort": 3.6165,
-   "smaLong": 3.5498,
+   "pctInRange": 10483.4,
+   "distToBottomPct": 83.97,
+   "distToTopPct": -45.21,
+   "smaShort": 3.616,
+   "smaLong": 3.5496,
    "smaTrend": 4.7055,
    "trend": "down",
    "trend200DownDays": 60,
@@ -65514,15 +65513,15 @@
    "brokeBelowRecently": false,
    "trendMethod": "pivot",
    "cycleHalfDays": 8,
-   "rsi": 54.1,
-   "atr": 0.21,
-   "atrPct": 5.63,
+   "rsi": 53.8,
+   "atr": 0.2128,
+   "atrPct": 5.72,
    "high52w": 9.87,
-   "drawdownPct": 62.2,
+   "drawdownPct": 62.3,
    "macroDriven": null,
    "topLong": 9.9495,
    "bottomLong": 8.2512,
-   "pctInRangeLong": -266.2,
+   "pctInRangeLong": -266.8,
    "trendLong": "down",
    "longRangeAvailable": true,
    "longTermLow": true,
@@ -65557,11 +65556,11 @@
    "momentum": {
     "signal": "none",
     "note": " [hold銘柄: 短期動向の参考表示のみ]",
-    "relStrength3m": -10.2,
+    "relStrength3m": -10.4,
     "breakoutHigh": 4.16,
     "volConfirmed": false,
-    "trailStop": 3.205,
-    "atrPct": 5.63,
+    "trailStop": 3.188,
+    "atrPct": 5.72,
     "momState": "HOLD",
     "momStateLabel": "🟡 保有継続(新規は押し目待ち)",
     "momEmoji": "🟡",
@@ -66673,7 +66672,7 @@
     },
     {
      "d": "2026-12-03",
-     "c": 3.73
+     "c": 3.72
     }
    ],
    "quality": {
@@ -67379,20 +67378,20 @@
     },
     {
      "d": "2026-12-03",
-     "c": 39.560001
+     "c": 39.509998
     }
    ],
    "state": "DOWN",
-   "price": 39.56,
+   "price": 39.51,
    "top": 45.447,
    "bottom": 39.685,
    "band": 0.1729,
-   "pctInRange": -2.2,
-   "distToBottomPct": -0.32,
-   "distToTopPct": 14.88,
-   "smaShort": 38.6015,
-   "smaLong": 41.9193,
-   "smaTrend": 44.6176,
+   "pctInRange": -3.0,
+   "distToBottomPct": -0.44,
+   "distToTopPct": 15.03,
+   "smaShort": 38.599,
+   "smaLong": 41.9183,
+   "smaTrend": 44.6173,
    "trend": "down",
    "trend200DownDays": 54,
    "cross": null,
@@ -67400,15 +67399,15 @@
    "brokeBelowRecently": true,
    "trendMethod": "pivot",
    "cycleHalfDays": 7,
-   "rsi": 47.3,
+   "rsi": 47.0,
    "atr": 1.615,
-   "atrPct": 4.08,
+   "atrPct": 4.09,
    "high52w": 54.95,
-   "drawdownPct": 28.0,
+   "drawdownPct": 28.1,
    "macroDriven": null,
    "topLong": 38.7652,
    "bottomLong": 35.0798,
-   "pctInRangeLong": 121.6,
+   "pctInRangeLong": 120.2,
    "trendLong": "down",
    "longRangeAvailable": true,
    "longTermLow": false,
@@ -67442,11 +67441,11 @@
    "momentum": {
     "signal": "none",
     "note": " [hold銘柄: 短期動向の参考表示のみ]",
-    "relStrength3m": -19.0,
+    "relStrength3m": -19.2,
     "breakoutHigh": 45.78,
     "volConfirmed": false,
-    "trailStop": 35.5225,
-    "atrPct": 4.08,
+    "trailStop": 35.4725,
+    "atrPct": 4.09,
     "momState": "WAIT",
     "momStateLabel": "⚪ 待機(モメンタム対象外)",
     "momEmoji": "⚪",
@@ -68558,7 +68557,7 @@
     },
     {
      "d": "2026-12-03",
-     "c": 39.56
+     "c": 39.51
     }
    ],
    "quality": {
@@ -69273,20 +69272,20 @@
     },
     {
      "d": "2026-12-03",
-     "c": 15.65
+     "c": 15.68
     }
    ],
    "state": "SELL",
-   "price": 15.65,
+   "price": 15.68,
    "top": 10.48,
    "bottom": 9.5605,
    "band": 0.0276,
-   "pctInRange": 662.2,
-   "distToBottomPct": 63.69,
-   "distToTopPct": -33.04,
-   "smaShort": 14.4805,
-   "smaLong": 13.0758,
-   "smaTrend": 14.6618,
+   "pctInRange": 665.5,
+   "distToBottomPct": 64.01,
+   "distToTopPct": -33.16,
+   "smaShort": 14.482,
+   "smaLong": 13.0764,
+   "smaTrend": 14.662,
    "trend": "down",
    "trend200DownDays": 60,
    "cross": null,
@@ -69294,15 +69293,15 @@
    "brokeBelowRecently": false,
    "trendMethod": "pivot",
    "cycleHalfDays": 7,
-   "rsi": 62.2,
-   "atr": 0.935,
+   "rsi": 62.4,
+   "atr": 0.9357,
    "atrPct": 5.97,
    "high52w": 26.0,
-   "drawdownPct": 39.8,
+   "drawdownPct": 39.7,
    "macroDriven": null,
    "topLong": 18.0765,
    "bottomLong": 15.7877,
-   "pctInRangeLong": -6.0,
+   "pctInRangeLong": -4.7,
    "trendLong": "up",
    "longRangeAvailable": true,
    "longTermLow": true,
@@ -69327,7 +69326,7 @@
      "ok": true,
      "note": "🟢 底確認(20日線上・上向き)"
     },
-    "scorePrev": 38,
+    "scorePrev": 39,
     "streaks": {
      "65": 0,
      "80": 0,
@@ -69338,10 +69337,10 @@
    "momentum": {
     "signal": "none",
     "note": " [hold銘柄: 短期動向の参考表示のみ]",
-    "relStrength3m": 18.9,
+    "relStrength3m": 19.1,
     "breakoutHigh": 16.18,
     "volConfirmed": false,
-    "trailStop": 13.3125,
+    "trailStop": 13.3407,
     "atrPct": 5.97,
     "momState": "HOLD",
     "momStateLabel": "🟡 保有継続(新規は押し目待ち)",
@@ -70454,7 +70453,7 @@
     },
     {
      "d": "2026-12-03",
-     "c": 15.65
+     "c": 15.68
     }
    ],
    "quality": {
@@ -71159,20 +71158,20 @@
     },
     {
      "d": "2026-12-03",
-     "c": 418.369995
+     "c": 419.0
     }
    ],
    "state": "SELL",
-   "price": 418.37,
+   "price": 419.0,
    "top": 391.2432,
    "bottom": 344.1656,
    "band": 1.4123,
-   "pctInRange": 157.6,
-   "distToBottomPct": 21.56,
-   "distToTopPct": -6.48,
-   "smaShort": 432.634,
-   "smaLong": 429.0284,
-   "smaTrend": 424.9922,
+   "pctInRange": 159.0,
+   "distToBottomPct": 21.74,
+   "distToTopPct": -6.62,
+   "smaShort": 432.6655,
+   "smaLong": 429.041,
+   "smaTrend": 424.9953,
    "trend": "down",
    "trend200DownDays": 60,
    "cross": null,
@@ -71180,15 +71179,15 @@
    "brokeBelowRecently": false,
    "trendMethod": "pivot",
    "cycleHalfDays": 7,
-   "rsi": 45.3,
-   "atr": 14.1497,
+   "rsi": 45.5,
+   "atr": 14.1533,
    "atrPct": 3.38,
    "high52w": 592.85,
-   "drawdownPct": 29.4,
+   "drawdownPct": 29.3,
    "macroDriven": null,
    "topLong": 556.9533,
    "bottomLong": 524.3967,
-   "pctInRangeLong": -325.7,
+   "pctInRangeLong": -323.7,
    "trendLong": "up",
    "longRangeAvailable": true,
    "longTermLow": true,
@@ -71223,10 +71222,10 @@
    "momentum": {
     "signal": "none",
     "note": " [hold銘柄: 短期動向の参考表示のみ]",
-    "relStrength3m": 18.2,
+    "relStrength3m": 18.3,
     "breakoutHigh": 482.1,
     "volConfirmed": false,
-    "trailStop": 382.9957,
+    "trailStop": 383.6168,
     "atrPct": 3.38,
     "momState": "WAIT",
     "momStateLabel": "⚪ 待機(モメンタム対象外)",
@@ -72339,7 +72338,7 @@
     },
     {
      "d": "2026-12-03",
-     "c": 418.37
+     "c": 419.0
     }
    ],
    "quality": {
@@ -73053,20 +73052,20 @@
     },
     {
      "d": "2026-12-03",
-     "c": 426.054993
+     "c": 425.950012
     }
    ],
    "state": "SUPER_SELL",
-   "price": 426.055,
+   "price": 425.95,
    "top": 470.0814,
    "bottom": 394.9168,
    "band": 2.2549,
-   "pctInRange": 41.4,
-   "distToBottomPct": 7.88,
-   "distToTopPct": 10.33,
-   "smaShort": 435.9658,
-   "smaLong": 453.7633,
-   "smaTrend": 440.5095,
+   "pctInRange": 41.3,
+   "distToBottomPct": 7.86,
+   "distToTopPct": 10.36,
+   "smaShort": 435.9605,
+   "smaLong": 453.7612,
+   "smaTrend": 440.509,
    "trend": "down",
    "trend200DownDays": 33,
    "cross": "dead",
@@ -73074,7 +73073,7 @@
    "brokeBelowRecently": true,
    "trendMethod": "pivot",
    "cycleHalfDays": 6,
-   "rsi": 45.9,
+   "rsi": 45.8,
    "atr": 18.4199,
    "atrPct": 4.32,
    "high52w": 534.56,
@@ -73082,7 +73081,7 @@
    "macroDriven": true,
    "topLong": 563.3748,
    "bottomLong": 495.4903,
-   "pctInRangeLong": -102.3,
+   "pctInRangeLong": -102.4,
    "trendLong": "up",
    "longRangeAvailable": true,
    "longTermLow": true,
@@ -73107,7 +73106,7 @@
      "ok": false,
      "note": "🩸 底未確認(20日線下または下向き=下落継続の可能性)"
     },
-    "scorePrev": 52,
+    "scorePrev": 62,
     "streaks": {
      "65": 0,
      "80": 0,
@@ -73121,7 +73120,7 @@
     "relStrength3m": 12.2,
     "breakoutHigh": 509.99,
     "volConfirmed": false,
-    "trailStop": 380.0052,
+    "trailStop": 379.9003,
     "atrPct": 4.32,
     "momState": "EXIT",
     "momStateLabel": "🔴 売り場(手仕舞い検討)",
@@ -73149,10 +73148,10 @@
     "stars": 4,
     "level": "C",
     "action": "buy",
-    "expReturnPct": 10.33,
+    "expReturnPct": 10.36,
     "expDays": 6,
     "expPeriodLabel": "約6営業日",
-    "annualizedPct": 433.9,
+    "annualizedPct": 435.1,
     "note": "🟦購入検討"
    },
    "histW": [
@@ -74234,7 +74233,7 @@
     },
     {
      "d": "2026-12-03",
-     "c": 426.055
+     "c": 425.95
     }
    ],
    "quality": {
@@ -74951,20 +74950,20 @@
     },
     {
      "d": "2026-12-03",
-     "c": 263.410004
+     "c": 263.5
     }
    ],
    "state": "SELL",
-   "price": 263.41,
+   "price": 263.5,
    "top": 257.4343,
    "bottom": 232.0884,
    "band": 0.7604,
-   "pctInRange": 123.6,
-   "distToBottomPct": 13.5,
-   "distToTopPct": -2.27,
-   "smaShort": 257.8235,
-   "smaLong": 264.1488,
-   "smaTrend": 277.0284,
+   "pctInRange": 123.9,
+   "distToBottomPct": 13.53,
+   "distToTopPct": -2.3,
+   "smaShort": 257.828,
+   "smaLong": 264.1506,
+   "smaTrend": 277.0289,
    "trend": "down",
    "trend200DownDays": 60,
    "cross": null,
@@ -74973,14 +74972,14 @@
    "trendMethod": "pivot",
    "cycleHalfDays": 7,
    "rsi": 52.9,
-   "atr": 12.6069,
+   "atr": 12.6094,
    "atrPct": 4.79,
    "high52w": 378.6,
    "drawdownPct": 30.4,
    "macroDriven": null,
    "topLong": 366.1137,
    "bottomLong": 316.4232,
-   "pctInRangeLong": -106.7,
+   "pctInRangeLong": -106.5,
    "trendLong": "up",
    "longRangeAvailable": true,
    "longTermLow": true,
@@ -75019,7 +75018,7 @@
     "relStrength3m": -7.8,
     "breakoutHigh": 300.4,
     "volConfirmed": false,
-    "trailStop": 231.8928,
+    "trailStop": 231.9765,
     "atrPct": 4.79,
     "momState": "WAIT",
     "momStateLabel": "⚪ 待機(モメンタム対象外)",
@@ -76072,7 +76071,7 @@
     },
     {
      "d": "2026-12-03",
-     "c": 263.41
+     "c": 263.5
     }
    ],
    "quality": {
@@ -76788,20 +76787,20 @@
     },
     {
      "d": "2026-12-03",
-     "c": 763.315002
+     "c": 761.099976
     }
    ],
    "state": "BUY",
-   "price": 763.315,
+   "price": 761.1,
    "top": 1216.9872,
    "bottom": 907.8487,
    "band": 9.2742,
-   "pctInRange": -46.8,
-   "distToBottomPct": -15.92,
-   "distToTopPct": 59.43,
-   "smaShort": 705.2458,
-   "smaLong": 862.4055,
-   "smaTrend": 783.9548,
+   "pctInRange": -47.5,
+   "distToBottomPct": -16.16,
+   "distToTopPct": 59.9,
+   "smaShort": 705.135,
+   "smaLong": 862.3612,
+   "smaTrend": 783.9437,
    "trend": "up",
    "trend200DownDays": 0,
    "cross": null,
@@ -76809,15 +76808,15 @@
    "brokeBelowRecently": true,
    "trendMethod": "pivot",
    "cycleHalfDays": 7,
-   "rsi": 51.0,
+   "rsi": 50.8,
    "atr": 63.7782,
-   "atrPct": 8.36,
+   "atrPct": 8.38,
    "high52w": 1213.5601,
-   "drawdownPct": 37.1,
+   "drawdownPct": 37.3,
    "macroDriven": null,
    "topLong": 627.8923,
    "bottomLong": 468.7112,
-   "pctInRangeLong": 185.1,
+   "pctInRangeLong": 183.7,
    "trendLong": "up",
    "longRangeAvailable": true,
    "longTermLow": false,
@@ -76844,7 +76843,7 @@
      "ok": false,
      "note": "🩸 底未確認(20日線下または下向き=下落継続の可能性)"
     },
-    "scorePrev": 47,
+    "scorePrev": 62,
     "streaks": {
      "65": 0,
      "80": 0,
@@ -76855,11 +76854,11 @@
    "momentum": {
     "signal": "none",
     "note": " [hold銘柄: 短期動向の参考表示のみ]",
-    "relStrength3m": -20.9,
+    "relStrength3m": -21.1,
     "breakoutHigh": 1097.39,
     "volConfirmed": false,
-    "trailStop": 603.8695,
-    "atrPct": 8.36,
+    "trailStop": 601.6545,
+    "atrPct": 8.38,
     "momState": "WAIT",
     "momStateLabel": "⚪ 待機(モメンタム対象外)",
     "momEmoji": "⚪",
@@ -77971,7 +77970,7 @@
     },
     {
      "d": "2026-12-03",
-     "c": 763.315
+     "c": 761.1
     }
    ],
    "quality": {
@@ -78686,20 +78685,20 @@
     },
     {
      "d": "2026-12-03",
-     "c": 179.330002
+     "c": 179.630005
     }
    ],
    "state": "BUY",
-   "price": 179.33,
+   "price": 179.63,
    "top": 333.105,
    "bottom": 252.9159,
    "band": 2.4057,
-   "pctInRange": -91.8,
-   "distToBottomPct": -29.1,
-   "distToTopPct": 85.75,
-   "smaShort": 177.4305,
-   "smaLong": 222.0438,
-   "smaTrend": 236.3796,
+   "pctInRange": -91.4,
+   "distToBottomPct": -28.98,
+   "distToTopPct": 85.44,
+   "smaShort": 177.4455,
+   "smaLong": 222.0498,
+   "smaTrend": 236.3811,
    "trend": "up",
    "trend200DownDays": 0,
    "cross": null,
@@ -78707,15 +78706,15 @@
    "brokeBelowRecently": true,
    "trendMethod": "pivot",
    "cycleHalfDays": 6,
-   "rsi": 46.0,
+   "rsi": 46.1,
    "atr": 15.2433,
-   "atrPct": 8.5,
+   "atrPct": 8.49,
    "high52w": 439.46,
-   "drawdownPct": 59.2,
+   "drawdownPct": 59.1,
    "macroDriven": true,
    "topLong": 266.3528,
    "bottomLong": 212.8502,
-   "pctInRangeLong": -62.7,
+   "pctInRangeLong": -62.1,
    "trendLong": "up",
    "longRangeAvailable": true,
    "longTermLow": true,
@@ -78743,7 +78742,7 @@
      "ok": false,
      "note": "🩸 底未確認(20日線下または下向き=下落継続の可能性)"
     },
-    "scorePrev": 62,
+    "scorePrev": 87,
     "streaks": {
      "65": 1,
      "80": 1,
@@ -78754,11 +78753,11 @@
    "momentum": {
     "signal": "none",
     "note": " [hold銘柄: 短期動向の参考表示のみ]",
-    "relStrength3m": -24.8,
+    "relStrength3m": -24.7,
     "breakoutHigh": 332.56,
     "volConfirmed": false,
-    "trailStop": 141.2218,
-    "atrPct": 8.5,
+    "trailStop": 141.5218,
+    "atrPct": 8.49,
     "momState": "WAIT",
     "momStateLabel": "⚪ 待機(モメンタム対象外)",
     "momEmoji": "⚪",
@@ -78785,10 +78784,10 @@
     "stars": 5,
     "level": "A",
     "action": "buy",
-    "expReturnPct": 85.75,
+    "expReturnPct": 85.44,
     "expDays": 6,
     "expPeriodLabel": "約6営業日",
-    "annualizedPct": 3601.5,
+    "annualizedPct": 3588.5,
     "note": "🚨絶対的買い場"
    },
    "histW": [
@@ -79466,7 +79465,7 @@
     },
     {
      "d": "2026-12-03",
-     "c": 179.33
+     "c": 179.63
     }
    ],
    "quality": {
@@ -80179,20 +80178,20 @@
     },
     {
      "d": "2026-12-03",
-     "c": 178.839996
+     "c": 178.789993
     }
    ],
    "state": "DOWN",
-   "price": 178.84,
+   "price": 178.79,
    "top": 188.2813,
    "bottom": 167.4504,
    "band": 0.6249,
-   "pctInRange": 54.7,
-   "distToBottomPct": 6.8,
-   "distToTopPct": 5.28,
-   "smaShort": 173.669,
-   "smaLong": 178.8612,
-   "smaTrend": 185.4642,
+   "pctInRange": 54.4,
+   "distToBottomPct": 6.77,
+   "distToTopPct": 5.31,
+   "smaShort": 173.6665,
+   "smaLong": 178.8602,
+   "smaTrend": 185.464,
    "trend": "down",
    "trend200DownDays": 27,
    "cross": null,
@@ -80200,7 +80199,7 @@
    "brokeBelowRecently": true,
    "trendMethod": "pivot",
    "cycleHalfDays": 8,
-   "rsi": 53.9,
+   "rsi": 53.8,
    "atr": 8.0112,
    "atrPct": 4.48,
    "high52w": 252.19,
@@ -80208,7 +80207,7 @@
    "macroDriven": null,
    "topLong": 186.6681,
    "bottomLong": 165.7608,
-   "pctInRangeLong": 62.6,
+   "pctInRangeLong": 62.3,
    "trendLong": "up",
    "longRangeAvailable": true,
    "longTermLow": false,
@@ -80232,7 +80231,7 @@
      "ok": true,
      "note": "🟢 底確認(20日線上・上向き)"
     },
-    "scorePrev": 63,
+    "scorePrev": 47,
     "streaks": {
      "65": 0,
      "80": 0,
@@ -80246,7 +80245,7 @@
     "relStrength3m": -8.6,
     "breakoutHigh": 200.8,
     "volConfirmed": false,
-    "trailStop": 158.812,
+    "trailStop": 158.762,
     "atrPct": 4.48,
     "momState": "WAIT",
     "momStateLabel": "⚪ 待機(モメンタム対象外)",
@@ -81359,7 +81358,7 @@
     },
     {
      "d": "2026-12-03",
-     "c": 178.84
+     "c": 178.79
     }
    ],
    "quality": {
@@ -82085,20 +82084,20 @@
     },
     {
      "d": "2026-12-03",
-     "c": 34.674999
+     "c": 34.639999
     }
    ],
    "state": "DOWN",
-   "price": 34.675,
+   "price": 34.64,
    "top": 38.9746,
    "bottom": 26.7241,
    "band": 0.3675,
-   "pctInRange": 64.9,
-   "distToBottomPct": 29.75,
-   "distToTopPct": 12.4,
-   "smaShort": 27.6622,
-   "smaLong": 32.8231,
-   "smaTrend": 40.6151,
+   "pctInRange": 64.6,
+   "distToBottomPct": 29.62,
+   "distToTopPct": 12.51,
+   "smaShort": 27.6605,
+   "smaLong": 32.8224,
+   "smaTrend": 40.6149,
    "trend": "down",
    "trend200DownDays": 60,
    "cross": null,
@@ -82106,15 +82105,15 @@
    "brokeBelowRecently": true,
    "trendMethod": "pivot",
    "cycleHalfDays": 10,
-   "rsi": 62.0,
-   "atr": 2.8903,
+   "rsi": 61.9,
+   "atr": 2.8907,
    "atrPct": 8.34,
    "high52w": 72.07,
    "drawdownPct": 51.9,
    "macroDriven": null,
    "topLong": 53.702,
    "bottomLong": 40.8015,
-   "pctInRangeLong": -47.5,
+   "pctInRangeLong": -47.8,
    "trendLong": "up",
    "longRangeAvailable": true,
    "longTermLow": true,
@@ -82139,7 +82138,7 @@
      "ok": false,
      "note": "🩸 底未確認(20日線下または下向き=下落継続の可能性)"
     },
-    "scorePrev": 56,
+    "scorePrev": 42,
     "streaks": {
      "65": 0,
      "80": 0,
@@ -82150,10 +82149,10 @@
    "momentum": {
     "signal": "none",
     "note": " [hold銘柄: 短期動向の参考表示のみ]",
-    "relStrength3m": -8.2,
+    "relStrength3m": -8.3,
     "breakoutHigh": 45.48,
     "volConfirmed": true,
-    "trailStop": 27.4492,
+    "trailStop": 27.4132,
     "atrPct": 8.34,
     "momState": "WAIT",
     "momStateLabel": "⚪ 待機(モメンタム対象外)",
@@ -83266,7 +83265,7 @@
     },
     {
      "d": "2026-12-03",
-     "c": 34.675
+     "c": 34.64
     }
    ],
    "quality": {
@@ -83970,20 +83969,20 @@
     },
     {
      "d": "2026-12-03",
-     "c": 679.35498
+     "c": 679.47998
     }
    ],
    "state": "BUY",
-   "price": 679.355,
+   "price": 679.48,
    "top": 737.6533,
    "bottom": 696.0482,
    "band": 1.2482,
-   "pctInRange": -40.1,
-   "distToBottomPct": -2.4,
-   "distToTopPct": 8.58,
-   "smaShort": 675.0672,
-   "smaLong": 693.8015,
-   "smaTrend": 675.3005,
+   "pctInRange": -39.8,
+   "distToBottomPct": -2.38,
+   "distToTopPct": 8.56,
+   "smaShort": 675.0735,
+   "smaLong": 693.804,
+   "smaTrend": 675.3012,
    "trend": "up",
    "trend200DownDays": 0,
    "cross": null,
@@ -83992,14 +83991,14 @@
    "trendMethod": "pivot",
    "cycleHalfDays": 7,
    "rsi": 49.6,
-   "atr": 11.9434,
+   "atr": 11.9456,
    "atrPct": 1.76,
    "high52w": 716.2,
    "drawdownPct": 5.1,
    "macroDriven": null,
    "topLong": 696.2303,
    "bottomLong": 677.0855,
-   "pctInRangeLong": 11.9,
+   "pctInRangeLong": 12.5,
    "trendLong": "up",
    "longRangeAvailable": true,
    "longTermLow": true,
@@ -84038,7 +84037,7 @@
     "relStrength3m": 0.0,
     "breakoutHigh": 716.2,
     "volConfirmed": false,
-    "trailStop": 649.4965,
+    "trailStop": 649.616,
     "atrPct": 1.76,
     "momState": "WAIT",
     "momStateLabel": "⚪ 待機(モメンタム対象外)",
@@ -85151,7 +85150,7 @@
     },
     {
      "d": "2026-12-03",
-     "c": 679.355
+     "c": 679.48
     }
    ]
   },
@@ -85805,20 +85804,20 @@
     },
     {
      "d": "2026-12-03",
-     "c": 26.77
+     "c": 26.74
     }
    ],
    "state": "BUY",
-   "price": 26.77,
+   "price": 26.74,
    "top": 46.541,
    "bottom": 30.2616,
    "band": 0.4884,
-   "pctInRange": -21.4,
-   "distToBottomPct": -11.54,
-   "distToTopPct": 73.85,
-   "smaShort": 25.0255,
-   "smaLong": 29.1356,
-   "smaTrend": 30.9612,
+   "pctInRange": -21.6,
+   "distToBottomPct": -11.64,
+   "distToTopPct": 74.05,
+   "smaShort": 25.024,
+   "smaLong": 29.135,
+   "smaTrend": 30.9611,
    "trend": "up",
    "trend200DownDays": 0,
    "cross": null,
@@ -85826,15 +85825,15 @@
    "brokeBelowRecently": true,
    "trendMethod": "pivot",
    "cycleHalfDays": 7,
-   "rsi": 51.6,
+   "rsi": 51.5,
    "atr": 2.058,
-   "atrPct": 7.69,
+   "atrPct": 7.7,
    "high52w": 50.06,
-   "drawdownPct": 46.5,
+   "drawdownPct": 46.6,
    "macroDriven": null,
    "topLong": 28.0753,
    "bottomLong": 21.3144,
-   "pctInRangeLong": 80.7,
+   "pctInRangeLong": 80.2,
    "trendLong": "down",
    "longRangeAvailable": true,
    "longTermLow": false,
@@ -85850,7 +85849,7 @@
     "tierLabel": "-",
     "factors": [
      "1年レンジ下限圏(0%位置) +25",
-     "高値-46%の暴落水準 +20",
+     "高値-47%の暴落水準 +20",
      "200日線上向き +4",
      "買い場帯 +5",
      "品質スコア34(低) -10",
@@ -85860,7 +85859,7 @@
      "ok": false,
      "note": "🩸 底未確認(20日線下または下向き=下落継続の可能性)"
     },
-    "scorePrev": 33,
+    "scorePrev": 45,
     "streaks": {
      "65": 0,
      "80": 0,
@@ -85871,11 +85870,11 @@
    "momentum": {
     "signal": "none",
     "note": " [hold銘柄: 短期動向の参考表示のみ]",
-    "relStrength3m": 3.4,
+    "relStrength3m": 3.3,
     "breakoutHigh": 37.1,
     "volConfirmed": false,
-    "trailStop": 21.625,
-    "atrPct": 7.69,
+    "trailStop": 21.595,
+    "atrPct": 7.7,
     "momState": "WAIT",
     "momStateLabel": "⚪ 待機(モメンタム対象外)",
     "momEmoji": "⚪",
@@ -86987,7 +86986,7 @@
     },
     {
      "d": "2026-12-03",
-     "c": 26.77
+     "c": 26.74
     }
    ],
    "quality": {
@@ -87691,20 +87690,20 @@
     },
     {
      "d": "2026-12-03",
-     "c": 68.18
+     "c": 68.07
     }
    ],
    "state": "BUY",
-   "price": 68.18,
+   "price": 68.07,
    "top": 91.0425,
    "bottom": 76.4467,
    "band": 0.4379,
-   "pctInRange": -56.6,
-   "distToBottomPct": -10.81,
-   "distToTopPct": 33.53,
-   "smaShort": 66.572,
-   "smaLong": 76.5284,
-   "smaTrend": 98.27,
+   "pctInRange": -57.4,
+   "distToBottomPct": -10.96,
+   "distToTopPct": 33.75,
+   "smaShort": 66.5665,
+   "smaLong": 76.5262,
+   "smaTrend": 98.2694,
    "trend": "down",
    "trend200DownDays": 38,
    "cross": null,
@@ -87712,15 +87711,15 @@
    "brokeBelowRecently": true,
    "trendMethod": "pivot",
    "cycleHalfDays": 6,
-   "rsi": 47.6,
-   "atr": 3.2515,
-   "atrPct": 4.77,
+   "rsi": 47.4,
+   "atr": 3.2522,
+   "atrPct": 4.78,
    "high52w": 134.09,
    "drawdownPct": 49.2,
-   "macroDriven": null,
+   "macroDriven": true,
    "topLong": 105.3871,
    "bottomLong": 92.5204,
-   "pctInRangeLong": -189.2,
+   "pctInRangeLong": -190.0,
    "trendLong": "up",
    "longRangeAvailable": true,
    "longTermLow": true,
@@ -87731,13 +87730,14 @@
    "side": "buy",
    "actionable": true,
    "value": {
-    "score": 73,
-    "tier": "consider",
-    "tierLabel": "🟦購入検討",
+    "score": 83,
+    "tier": "strong",
+    "tierLabel": "🔥強い買い",
     "factors": [
      "1年レンジ下限圏(0%位置) +25",
      "5年レンジ下段(0%位置) +20",
      "高値-49%の暴落水準 +20",
+     "マクロ要因の下落(Value好機) +10",
      "5年トレンド上向き +6",
      "買い場帯 +5",
      "セクター資金流出 -3"
@@ -87749,7 +87749,7 @@
     "scorePrev": 73,
     "streaks": {
      "65": 36,
-     "80": 0,
+     "80": 1,
      "90": 0
     },
     "streakBar": "2026-12-03"
@@ -87757,11 +87757,11 @@
    "momentum": {
     "signal": "none",
     "note": " [hold銘柄: 短期動向の参考表示のみ]",
-    "relStrength3m": -28.3,
+    "relStrength3m": -28.4,
     "breakoutHigh": 93.02,
     "volConfirmed": false,
-    "trailStop": 60.0513,
-    "atrPct": 4.77,
+    "trailStop": 59.9395,
+    "atrPct": 4.78,
     "momState": "WAIT",
     "momStateLabel": "⚪ 待機(モメンタム対象外)",
     "momEmoji": "⚪",
@@ -87773,9 +87773,9 @@
      "stars": 0,
      "label": "アクションなし(待機)"
     },
-    "contrarianValue": false,
-    "contrarianLabel": null,
-    "contrarianScore": null,
+    "contrarianValue": true,
+    "contrarianLabel": "🔥強い買い",
+    "contrarianScore": 86,
     "isTradePolicy": false
    },
    "holdMgmt": {
@@ -87784,15 +87784,15 @@
     "note": "5年チャネル下抜け+200日線が下向き継続。前提(テーゼ)の再検証を推奨"
    },
    "rec": {
-    "score": 73,
-    "stars": 4,
-    "level": "B",
+    "score": 83,
+    "stars": 5,
+    "level": "A",
     "action": "buy",
-    "expReturnPct": 33.53,
+    "expReturnPct": 33.75,
     "expDays": 6,
     "expPeriodLabel": "約6営業日",
-    "annualizedPct": 1408.3,
-    "note": "🟦購入検討"
+    "annualizedPct": 1417.5,
+    "note": "🔥強い買い"
    },
    "histW": [
     {
@@ -88873,7 +88873,7 @@
     },
     {
      "d": "2026-12-03",
-     "c": 68.18
+     "c": 68.07
     }
    ],
    "quality": {
@@ -91482,20 +91482,20 @@
     },
     {
      "d": "2026-12-03",
-     "c": 468.950012
+     "c": 469.170013
     }
    ],
    "state": "BUY",
-   "price": 468.95,
+   "price": 469.17,
    "top": 658.8486,
    "bottom": 552.4812,
    "band": 3.191,
-   "pctInRange": -78.5,
-   "distToBottomPct": -15.12,
-   "distToTopPct": 40.49,
-   "smaShort": 459.871,
-   "smaLong": 527.9586,
-   "smaTrend": 526.8127,
+   "pctInRange": -78.3,
+   "distToBottomPct": -15.08,
+   "distToTopPct": 40.43,
+   "smaShort": 459.882,
+   "smaLong": 527.963,
+   "smaTrend": 526.8138,
    "trend": "up",
    "trend200DownDays": 0,
    "cross": null,
@@ -91504,14 +91504,14 @@
    "trendMethod": "pivot",
    "cycleHalfDays": 5,
    "rsi": 48.0,
-   "atr": 26.5218,
+   "atr": 26.5441,
    "atrPct": 5.66,
    "high52w": 668.91,
    "drawdownPct": 29.9,
    "macroDriven": true,
    "topLong": 514.622,
    "bottomLong": 449.6434,
-   "pctInRangeLong": 29.7,
+   "pctInRangeLong": 30.1,
    "trendLong": "up",
    "longRangeAvailable": true,
    "longTermLow": true,
@@ -91552,7 +91552,7 @@
     "relStrength3m": -13.2,
     "breakoutHigh": 633.9,
     "volConfirmed": false,
-    "trailStop": 402.6455,
+    "trailStop": 402.8098,
     "atrPct": 5.66,
     "momState": "WAIT",
     "momStateLabel": "⚪ 待機(モメンタム対象外)",
@@ -91580,10 +91580,10 @@
     "stars": 4,
     "level": "B",
     "action": "buy",
-    "expReturnPct": 40.49,
+    "expReturnPct": 40.43,
     "expDays": 5,
     "expPeriodLabel": "約5営業日",
-    "annualizedPct": 2040.7,
+    "annualizedPct": 2037.7,
     "note": "🟦購入検討"
    },
    "histW": [
@@ -92665,7 +92665,7 @@
     },
     {
      "d": "2026-12-03",
-     "c": 468.95
+     "c": 469.17
     }
    ]
   },
@@ -93319,20 +93319,20 @@
     },
     {
      "d": "2026-12-03",
-     "c": 44.084999
+     "c": 44.099998
     }
    ],
    "state": "SELL",
-   "price": 44.085,
+   "price": 44.1,
    "top": 31.4304,
    "bottom": 28.1947,
    "band": 0.0971,
-   "pctInRange": 491.1,
-   "distToBottomPct": 56.36,
-   "distToTopPct": -28.7,
-   "smaShort": 43.9622,
-   "smaLong": 43.8631,
-   "smaTrend": 51.8425,
+   "pctInRange": 491.6,
+   "distToBottomPct": 56.41,
+   "distToTopPct": -28.73,
+   "smaShort": 43.963,
+   "smaLong": 43.8634,
+   "smaTrend": 51.8426,
    "trend": "down",
    "trend200DownDays": 60,
    "cross": "golden",
@@ -93341,14 +93341,14 @@
    "trendMethod": "pivot",
    "cycleHalfDays": 7,
    "rsi": 50.2,
-   "atr": 1.4851,
+   "atr": 1.4854,
    "atrPct": 3.37,
    "high52w": 98.65,
    "drawdownPct": 55.3,
    "macroDriven": null,
    "topLong": 89.7687,
    "bottomLong": 84.5227,
-   "pctInRangeLong": -770.8,
+   "pctInRangeLong": -770.5,
    "trendLong": "up",
    "longRangeAvailable": true,
    "longTermLow": true,
@@ -93387,7 +93387,7 @@
     "relStrength3m": -3.7,
     "breakoutHigh": 46.01,
     "volConfirmed": false,
-    "trailStop": 40.3722,
+    "trailStop": 40.3865,
     "atrPct": 3.37,
     "momState": "HOLD",
     "momStateLabel": "🟡 保有継続(新規は押し目待ち)",
@@ -94500,7 +94500,7 @@
     },
     {
      "d": "2026-12-03",
-     "c": 44.085
+     "c": 44.1
     }
    ],
    "quality": {
@@ -95213,20 +95213,20 @@
     },
     {
      "d": "2026-12-03",
-     "c": 101.294998
+     "c": 101.120003
     }
    ],
    "state": "BUY",
-   "price": 101.295,
+   "price": 101.12,
    "top": 281.1325,
    "bottom": 187.0328,
    "band": 2.823,
-   "pctInRange": -91.1,
-   "distToBottomPct": -45.84,
-   "distToTopPct": 177.54,
-   "smaShort": 97.2335,
-   "smaLong": 148.4831,
-   "smaTrend": 161.2425,
+   "pctInRange": -91.3,
+   "distToBottomPct": -45.93,
+   "distToTopPct": 178.02,
+   "smaShort": 97.2247,
+   "smaLong": 148.4796,
+   "smaTrend": 161.2417,
    "trend": "up",
    "trend200DownDays": 0,
    "cross": null,
@@ -95234,11 +95234,11 @@
    "brokeBelowRecently": true,
    "trendMethod": "pivot",
    "cycleHalfDays": 6,
-   "rsi": 44.8,
+   "rsi": 44.7,
    "atr": 12.1243,
-   "atrPct": 11.97,
+   "atrPct": 11.99,
    "high52w": 291.875,
-   "drawdownPct": 65.3,
+   "drawdownPct": 65.4,
    "macroDriven": true,
    "topLong": null,
    "bottomLong": null,
@@ -95269,7 +95269,7 @@
      "ok": false,
      "note": "🩸 底未確認(20日線下または下向き=下落継続の可能性)"
     },
-    "scorePrev": 49,
+    "scorePrev": 66,
     "streaks": {
      "65": 1,
      "80": 0,
@@ -95280,11 +95280,11 @@
    "momentum": {
     "signal": "none",
     "note": " [hold銘柄: 短期動向の参考表示のみ]",
-    "relStrength3m": -49.4,
+    "relStrength3m": -49.5,
     "breakoutHigh": 227.0712,
     "volConfirmed": false,
-    "trailStop": 70.9842,
-    "atrPct": 11.97,
+    "trailStop": 70.8093,
+    "atrPct": 11.99,
     "momState": "WAIT",
     "momStateLabel": "⚪ 待機(モメンタム対象外)",
     "momEmoji": "⚪",
@@ -95696,7 +95696,7 @@
     },
     {
      "d": "2026-12-03",
-     "c": 101.295
+     "c": 101.12
     }
    ],
    "quality": {
@@ -96412,19 +96412,19 @@
     },
     {
      "d": "2026-12-03",
-     "c": 44.525002
+     "c": 44.57
     }
    ],
    "state": "DOWN",
-   "price": 44.525,
+   "price": 44.57,
    "top": 56.6065,
    "bottom": 42.361,
    "band": 0.4274,
-   "pctInRange": 15.2,
-   "distToBottomPct": 5.11,
-   "distToTopPct": 27.13,
-   "smaShort": 39.8478,
-   "smaLong": 48.0659,
+   "pctInRange": 15.5,
+   "distToBottomPct": 5.21,
+   "distToTopPct": 27.01,
+   "smaShort": 39.85,
+   "smaLong": 48.0668,
    "smaTrend": null,
    "trend": null,
    "trend200DownDays": 0,
@@ -96434,7 +96434,7 @@
    "trendMethod": "pivot",
    "cycleHalfDays": 5,
    "rsi": 53.2,
-   "atr": 3.327,
+   "atr": 3.3274,
    "atrPct": 7.47,
    "high52w": 80.72,
    "drawdownPct": 44.8,
@@ -96463,7 +96463,7 @@
      "ok": false,
      "note": "🩸 底未確認(20日線下または下向き=下落継続の可能性)"
     },
-    "scorePrev": 47,
+    "scorePrev": 38,
     "streaks": {
      "65": 0,
      "80": 0,
@@ -96477,7 +96477,7 @@
     "relStrength3m": -21.3,
     "breakoutHigh": 62.03,
     "volConfirmed": false,
-    "trailStop": 36.2075,
+    "trailStop": 36.2515,
     "atrPct": 7.47,
     "momState": "WAIT",
     "momStateLabel": "⚪ 待機(モメンタム対象外)",
@@ -96654,7 +96654,7 @@
     },
     {
      "d": "2026-12-03",
-     "c": 44.525
+     "c": 44.57
     }
    ]
   },
@@ -97308,20 +97308,20 @@
     },
     {
      "d": "2026-12-03",
-     "c": 73.254997
+     "c": 73.199997
     }
    ],
    "state": "BUY",
-   "price": 73.255,
+   "price": 73.2,
    "top": 113.0099,
    "bottom": 79.8182,
    "band": 0.9958,
-   "pctInRange": -19.8,
-   "distToBottomPct": -8.22,
-   "distToTopPct": 54.27,
-   "smaShort": 73.3758,
-   "smaLong": 91.0557,
-   "smaTrend": 90.6059,
+   "pctInRange": -19.9,
+   "distToBottomPct": -8.29,
+   "distToTopPct": 54.39,
+   "smaShort": 73.373,
+   "smaLong": 91.0546,
+   "smaTrend": 90.6056,
    "trend": "down",
    "trend200DownDays": 56,
    "cross": null,
@@ -97329,7 +97329,7 @@
    "brokeBelowRecently": true,
    "trendMethod": "pivot",
    "cycleHalfDays": 7,
-   "rsi": 43.5,
+   "rsi": 43.4,
    "atr": 5.0151,
    "atrPct": 6.85,
    "high52w": 137.08,
@@ -97337,7 +97337,7 @@
    "macroDriven": true,
    "topLong": 117.0087,
    "bottomLong": 93.217,
-   "pctInRangeLong": -83.9,
+   "pctInRangeLong": -84.1,
    "trendLong": "up",
    "longRangeAvailable": true,
    "longTermLow": true,
@@ -97365,7 +97365,7 @@
      "ok": false,
      "note": "🩸 底未確認(20日線下または下向き=下落継続の可能性)"
     },
-    "scorePrev": 78,
+    "scorePrev": 88,
     "streaks": {
      "65": 24,
      "80": 1,
@@ -97376,10 +97376,10 @@
    "momentum": {
     "signal": "none",
     "note": " [hold銘柄: 短期動向の参考表示のみ]",
-    "relStrength3m": -35.9,
+    "relStrength3m": -36.0,
     "breakoutHigh": 122.7,
     "volConfirmed": true,
-    "trailStop": 60.7172,
+    "trailStop": 60.6622,
     "atrPct": 6.85,
     "momState": "WAIT",
     "momStateLabel": "⚪ 待機(モメンタム対象外)",
@@ -97407,10 +97407,10 @@
     "stars": 5,
     "level": "A",
     "action": "buy",
-    "expReturnPct": 54.27,
+    "expReturnPct": 54.39,
     "expDays": 7,
     "expPeriodLabel": "約7営業日",
-    "annualizedPct": 1953.7,
+    "annualizedPct": 1958.0,
     "note": "🔥強い買い"
    },
    "histW": [
@@ -98492,7 +98492,7 @@
     },
     {
      "d": "2026-12-03",
-     "c": 73.255
+     "c": 73.2
     }
    ],
    "quality": {
@@ -99194,20 +99194,20 @@
     },
     {
      "d": "2026-12-03",
-     "c": 205.449997
+     "c": 205.490005
     }
    ],
    "state": "UP",
-   "price": 205.45,
+   "price": 205.49,
    "top": 210.1169,
    "bottom": 185.0199,
    "band": 0.7529,
-   "pctInRange": 81.4,
-   "distToBottomPct": 11.04,
-   "distToTopPct": 2.27,
-   "smaShort": 197.169,
-   "smaLong": 193.229,
-   "smaTrend": 195.1638,
+   "pctInRange": 81.6,
+   "distToBottomPct": 11.06,
+   "distToTopPct": 2.25,
+   "smaShort": 197.171,
+   "smaLong": 193.2298,
+   "smaTrend": 195.164,
    "trend": "down",
    "trend200DownDays": 0,
    "cross": null,
@@ -99216,14 +99216,14 @@
    "trendMethod": "pivot",
    "cycleHalfDays": 7,
    "rsi": 63.0,
-   "atr": 4.4778,
+   "atr": 4.4781,
    "atrPct": 2.18,
    "high52w": 225.49,
    "drawdownPct": 8.9,
    "macroDriven": null,
    "topLong": 193.3368,
    "bottomLong": 178.7991,
-   "pctInRangeLong": 183.3,
+   "pctInRangeLong": 183.6,
    "trendLong": "up",
    "longRangeAvailable": true,
    "longTermLow": false,
@@ -99245,7 +99245,7 @@
      "ok": true,
      "note": "🟢 底確認(20日線上・上向き)"
     },
-    "scorePrev": 17,
+    "scorePrev": 14,
     "streaks": {
      "65": 0,
      "80": 0,
@@ -99259,7 +99259,7 @@
     "relStrength3m": 6.4,
     "breakoutHigh": 203.82,
     "volConfirmed": false,
-    "trailStop": 194.2555,
+    "trailStop": 194.2948,
     "atrPct": 2.18,
     "momState": "HOLD",
     "momStateLabel": "🟡 保有継続(新規は押し目待ち)",
@@ -100372,7 +100372,7 @@
     },
     {
      "d": "2026-12-03",
-     "c": 205.45
+     "c": 205.49
     }
    ],
    "quality": {
@@ -101087,20 +101087,20 @@
     },
     {
      "d": "2026-12-03",
-     "c": 585.73999
+     "c": 585.630005
     }
    ],
    "state": "SELL",
-   "price": 585.74,
+   "price": 585.63,
    "top": 518.5743,
    "bottom": 487.449,
    "band": 0.9338,
-   "pctInRange": 315.8,
-   "distToBottomPct": 20.16,
-   "distToTopPct": -11.47,
-   "smaShort": 549.1055,
-   "smaLong": 528.8594,
-   "smaTrend": 575.255,
+   "pctInRange": 315.4,
+   "distToBottomPct": 20.14,
+   "distToTopPct": -11.45,
+   "smaShort": 549.1,
+   "smaLong": 528.8572,
+   "smaTrend": 575.2545,
    "trend": "down",
    "trend200DownDays": 60,
    "cross": null,
@@ -101116,7 +101116,7 @@
    "macroDriven": null,
    "topLong": 601.2285,
    "bottomLong": 560.0976,
-   "pctInRangeLong": 62.3,
+   "pctInRangeLong": 62.1,
    "trendLong": "up",
    "longRangeAvailable": true,
    "longTermLow": false,
@@ -101139,7 +101139,7 @@
      "ok": true,
      "note": "🟢 底確認(20日線上・上向き)"
     },
-    "scorePrev": 42,
+    "scorePrev": 31,
     "streaks": {
      "65": 0,
      "80": 0,
@@ -101153,7 +101153,7 @@
     "relStrength3m": 17.8,
     "breakoutHigh": 565.61,
     "volConfirmed": false,
-    "trailStop": 550.4302,
+    "trailStop": 550.3203,
     "atrPct": 2.41,
     "momState": "HOLD",
     "momStateLabel": "🟡 保有継続(新規は押し目待ち)",
@@ -102266,7 +102266,7 @@
     },
     {
      "d": "2026-12-03",
-     "c": 585.74
+     "c": 585.63
     }
    ],
    "quality": {
@@ -102980,20 +102980,20 @@
     },
     {
      "d": "2026-12-03",
-     "c": 841.640015
+     "c": 841.390015
     }
    ],
    "state": "BUY",
-   "price": 841.64,
+   "price": 841.39,
    "top": 1151.4032,
    "bottom": 880.093,
    "band": 8.1393,
-   "pctInRange": -14.2,
-   "distToBottomPct": -4.37,
-   "distToTopPct": 36.8,
-   "smaShort": 776.987,
-   "smaLong": 869.1258,
-   "smaTrend": 950.5025,
+   "pctInRange": -14.3,
+   "distToBottomPct": -4.4,
+   "distToTopPct": 36.85,
+   "smaShort": 776.9745,
+   "smaLong": 869.1208,
+   "smaTrend": 950.5013,
    "trend": "up",
    "trend200DownDays": 8,
    "cross": null,
@@ -103002,14 +103002,14 @@
    "trendMethod": "pivot",
    "cycleHalfDays": 7,
    "rsi": 54.9,
-   "atr": 49.6924,
-   "atrPct": 5.9,
+   "atr": 49.6925,
+   "atrPct": 5.91,
    "high52w": 1174.86,
    "drawdownPct": 28.4,
    "macroDriven": null,
    "topLong": 1183.2519,
    "bottomLong": 953.8105,
-   "pctInRangeLong": -48.9,
+   "pctInRangeLong": -49.0,
    "trendLong": "up",
    "longRangeAvailable": true,
    "longTermLow": true,
@@ -103036,7 +103036,7 @@
      "ok": false,
      "note": "🩸 底未確認(20日線下または下向き=下落継続の可能性)"
     },
-    "scorePrev": 83,
+    "scorePrev": 77,
     "streaks": {
      "65": 21,
      "80": 0,
@@ -103050,8 +103050,8 @@
     "relStrength3m": -6.6,
     "breakoutHigh": 1029.21,
     "volConfirmed": false,
-    "trailStop": 717.409,
-    "atrPct": 5.9,
+    "trailStop": 717.1588,
+    "atrPct": 5.91,
     "momState": "WAIT",
     "momStateLabel": "⚪ 待機(モメンタム対象外)",
     "momEmoji": "⚪",
@@ -103078,10 +103078,10 @@
     "stars": 4,
     "level": "B",
     "action": "buy",
-    "expReturnPct": 36.8,
+    "expReturnPct": 36.85,
     "expDays": 7,
     "expPeriodLabel": "約7営業日",
-    "annualizedPct": 1324.8,
+    "annualizedPct": 1326.6,
     "note": "🟦購入検討"
    },
    "histW": [
@@ -103647,7 +103647,7 @@
     },
     {
      "d": "2026-12-03",
-     "c": 841.64
+     "c": 841.39
     }
    ],
    "quality": {
@@ -104360,20 +104360,20 @@
     },
     {
      "d": "2026-12-03",
-     "c": 133.645004
+     "c": 133.720001
     }
    ],
    "state": "DOWN",
-   "price": 133.645,
+   "price": 133.72,
    "top": 147.8305,
    "bottom": 123.6932,
    "band": 0.7241,
-   "pctInRange": 41.2,
-   "distToBottomPct": 8.05,
-   "distToTopPct": 10.61,
-   "smaShort": 127.0137,
-   "smaLong": 138.4783,
-   "smaTrend": 149.8394,
+   "pctInRange": 41.5,
+   "distToBottomPct": 8.11,
+   "distToTopPct": 10.55,
+   "smaShort": 127.0175,
+   "smaLong": 138.4798,
+   "smaTrend": 149.8398,
    "trend": "down",
    "trend200DownDays": 60,
    "cross": null,
@@ -104381,15 +104381,15 @@
    "brokeBelowRecently": true,
    "trendMethod": "pivot",
    "cycleHalfDays": 6,
-   "rsi": 52.7,
-   "atr": 6.4371,
+   "rsi": 52.8,
+   "atr": 6.4393,
    "atrPct": 4.82,
    "high52w": 180.18,
    "drawdownPct": 25.8,
    "macroDriven": null,
    "topLong": 202.238,
    "bottomLong": 179.1233,
-   "pctInRangeLong": -196.8,
+   "pctInRangeLong": -196.4,
    "trendLong": "up",
    "longRangeAvailable": true,
    "longTermLow": true,
@@ -104428,7 +104428,7 @@
     "relStrength3m": -6.4,
     "breakoutHigh": 166.72,
     "volConfirmed": false,
-    "trailStop": 117.5523,
+    "trailStop": 117.6218,
     "atrPct": 4.82,
     "momState": "WAIT",
     "momStateLabel": "⚪ 待機(モメンタム対象外)",
@@ -105541,7 +105541,7 @@
     },
     {
      "d": "2026-12-03",
-     "c": 133.645
+     "c": 133.72
     }
    ],
    "quality": {
@@ -106259,20 +106259,20 @@
     },
     {
      "d": "2026-12-03",
-     "c": 87.485001
+     "c": 87.440002
     }
    ],
    "state": "UP",
-   "price": 87.485,
+   "price": 87.44,
    "top": 89.1765,
    "bottom": 82.2302,
    "band": 0.2084,
-   "pctInRange": 75.6,
-   "distToBottomPct": 6.39,
-   "distToTopPct": 1.93,
-   "smaShort": 85.5552,
-   "smaLong": 81.8277,
-   "smaTrend": 87.036,
+   "pctInRange": 75.0,
+   "distToBottomPct": 6.34,
+   "distToTopPct": 1.99,
+   "smaShort": 85.553,
+   "smaLong": 81.8268,
+   "smaTrend": 87.0358,
    "trend": "down",
    "trend200DownDays": 14,
    "cross": null,
@@ -106280,15 +106280,15 @@
    "brokeBelowRecently": true,
    "trendMethod": "pivot",
    "cycleHalfDays": 8,
-   "rsi": 65.8,
+   "rsi": 65.5,
    "atr": 1.5293,
    "atrPct": 1.75,
    "high52w": 97.88,
-   "drawdownPct": 10.6,
+   "drawdownPct": 10.7,
    "macroDriven": null,
    "topLong": 82.6081,
    "bottomLong": 78.3372,
-   "pctInRangeLong": 214.2,
+   "pctInRangeLong": 213.1,
    "trendLong": "up",
    "longRangeAvailable": true,
    "longTermLow": false,
@@ -106310,7 +106310,7 @@
      "ok": true,
      "note": "🟢 底確認(20日線上・上向き)"
     },
-    "scorePrev": 13,
+    "scorePrev": 12,
     "streaks": {
      "65": 0,
      "80": 0,
@@ -106324,7 +106324,7 @@
     "relStrength3m": 8.9,
     "breakoutHigh": 88.45,
     "volConfirmed": false,
-    "trailStop": 83.6618,
+    "trailStop": 83.6168,
     "atrPct": 1.75,
     "momState": "HOLD",
     "momStateLabel": "🟡 保有継続(新規は押し目待ち)",
@@ -107437,7 +107437,7 @@
     },
     {
      "d": "2026-12-03",
-     "c": 87.485
+     "c": 87.44
     }
    ],
    "quality": {
@@ -108206,7 +108206,7 @@
      "ok": false,
      "note": "🩸 底未確認(20日線下または下向き=下落継続の可能性)"
     },
-    "scorePrev": 37,
+    "scorePrev": 43,
     "streaks": {
      "65": 0,
      "80": 0,
@@ -110047,20 +110047,20 @@
     },
     {
      "d": "2026-12-03",
-     "c": 461.040009
+     "c": 461.070007
     }
    ],
    "state": "SELL",
-   "price": 461.04,
+   "price": 461.07,
    "top": 445.7467,
    "bottom": 391.6871,
    "band": 1.6218,
    "pctInRange": 128.3,
    "distToBottomPct": 17.71,
    "distToTopPct": -3.32,
-   "smaShort": 461.755,
-   "smaLong": 439.7686,
-   "smaTrend": 417.8862,
+   "smaShort": 461.7565,
+   "smaLong": 439.7692,
+   "smaTrend": 417.8863,
    "trend": "up",
    "trend200DownDays": 0,
    "cross": null,
@@ -110068,7 +110068,7 @@
    "brokeBelowRecently": true,
    "trendMethod": "pivot",
    "cycleHalfDays": 9,
-   "rsi": 53.8,
+   "rsi": 53.9,
    "atr": 10.6337,
    "atrPct": 2.31,
    "high52w": 516.8874,
@@ -110076,7 +110076,7 @@
    "macroDriven": null,
    "topLong": 503.2865,
    "bottomLong": 464.4971,
-   "pctInRangeLong": -8.9,
+   "pctInRangeLong": -8.8,
    "trendLong": "up",
    "longRangeAvailable": true,
    "longTermLow": true,
@@ -110101,7 +110101,7 @@
      "ok": false,
      "note": "🩸 底未確認(20日線下または下向き=下落継続の可能性)"
     },
-    "scorePrev": 36,
+    "scorePrev": 38,
     "streaks": {
      "65": 0,
      "80": 0,
@@ -110115,7 +110115,7 @@
     "relStrength3m": 8.0,
     "breakoutHigh": 481.69,
     "volConfirmed": false,
-    "trailStop": 434.4558,
+    "trailStop": 434.4858,
     "atrPct": 2.31,
     "momState": "HOLD",
     "momStateLabel": "🟡 保有継続(新規は押し目待ち)",
@@ -111228,7 +111228,7 @@
     },
     {
      "d": "2026-12-03",
-     "c": 461.04
+     "c": 461.07
     }
    ],
    "quality": {
@@ -111943,20 +111943,20 @@
     },
     {
      "d": "2026-12-03",
-     "c": 215.024994
+     "c": 215.119995
     }
    ],
    "state": "SELL",
-   "price": 215.025,
+   "price": 215.12,
    "top": 201.0371,
    "bottom": 181.9606,
    "band": 0.5723,
-   "pctInRange": 173.3,
-   "distToBottomPct": 18.17,
-   "distToTopPct": -6.51,
-   "smaShort": 215.6058,
-   "smaLong": 200.0019,
-   "smaTrend": 171.5363,
+   "pctInRange": 173.8,
+   "distToBottomPct": 18.22,
+   "distToTopPct": -6.55,
+   "smaShort": 215.6105,
+   "smaLong": 200.0038,
+   "smaTrend": 171.5368,
    "trend": "up",
    "trend200DownDays": 0,
    "cross": null,
@@ -111964,7 +111964,7 @@
    "brokeBelowRecently": true,
    "trendMethod": "pivot",
    "cycleHalfDays": 7,
-   "rsi": 57.5,
+   "rsi": 57.7,
    "atr": 4.4143,
    "atrPct": 2.05,
    "high52w": 221.24,
@@ -111972,7 +111972,7 @@
    "macroDriven": null,
    "topLong": 163.8646,
    "bottomLong": 149.8666,
-   "pctInRangeLong": 465.5,
+   "pctInRangeLong": 466.2,
    "trendLong": "down",
    "longRangeAvailable": true,
    "longTermLow": false,
@@ -112009,7 +112009,7 @@
     "relStrength3m": 20.5,
     "breakoutHigh": 221.24,
     "volConfirmed": false,
-    "trailStop": 203.9892,
+    "trailStop": 204.0842,
     "atrPct": 2.05,
     "momState": "HOLD",
     "momStateLabel": "🟡 保有継続(新規は押し目待ち)",
@@ -113122,7 +113122,7 @@
     },
     {
      "d": "2026-12-03",
-     "c": 215.025
+     "c": 215.12
     }
    ],
    "quality": {
@@ -113837,20 +113837,20 @@
     },
     {
      "d": "2026-12-03",
-     "c": 667.080017
+     "c": 666.830017
     }
    ],
    "state": "SELL",
-   "price": 667.08,
+   "price": 666.83,
    "top": 612.2323,
    "bottom": 581.9864,
    "band": 0.9074,
-   "pctInRange": 281.3,
-   "distToBottomPct": 14.62,
-   "distToTopPct": -8.22,
-   "smaShort": 653.75,
-   "smaLong": 621.9576,
-   "smaTrend": 549.3966,
+   "pctInRange": 280.5,
+   "distToBottomPct": 14.58,
+   "distToTopPct": -8.19,
+   "smaShort": 653.7375,
+   "smaLong": 621.9526,
+   "smaTrend": 549.3953,
    "trend": "up",
    "trend200DownDays": 0,
    "cross": null,
@@ -113858,15 +113858,15 @@
    "brokeBelowRecently": true,
    "trendMethod": "pivot",
    "cycleHalfDays": 8,
-   "rsi": 60.6,
-   "atr": 13.9166,
+   "rsi": 60.5,
+   "atr": 13.9195,
    "atrPct": 2.09,
    "high52w": 672.68,
-   "drawdownPct": 0.8,
+   "drawdownPct": 0.9,
    "macroDriven": null,
    "topLong": 615.0835,
    "bottomLong": 584.2055,
-   "pctInRangeLong": 268.4,
+   "pctInRangeLong": 267.6,
    "trendLong": "up",
    "longRangeAvailable": true,
    "longTermLow": false,
@@ -113903,7 +113903,7 @@
     "relStrength3m": 19.2,
     "breakoutHigh": 672.68,
     "volConfirmed": false,
-    "trailStop": 632.2885,
+    "trailStop": 632.0313,
     "atrPct": 2.09,
     "momState": "HOLD",
     "momStateLabel": "🟡 保有継続(新規は押し目待ち)",
@@ -115016,7 +115016,7 @@
     },
     {
      "d": "2026-12-03",
-     "c": 667.08
+     "c": 666.83
     }
    ],
    "quality": {
@@ -115731,20 +115731,20 @@
     },
     {
      "d": "2026-12-03",
-     "c": 237.039993
+     "c": 237.320007
     }
    ],
    "state": "SELL",
-   "price": 237.04,
+   "price": 237.32,
    "top": 225.6766,
    "bottom": 209.8038,
    "band": 0.4762,
-   "pctInRange": 171.6,
-   "distToBottomPct": 12.98,
-   "distToTopPct": -4.79,
-   "smaShort": 224.621,
-   "smaLong": 218.4928,
-   "smaTrend": 228.8805,
+   "pctInRange": 173.4,
+   "distToBottomPct": 13.12,
+   "distToTopPct": -4.91,
+   "smaShort": 224.635,
+   "smaLong": 218.4984,
+   "smaTrend": 228.8819,
    "trend": "down",
    "trend200DownDays": 23,
    "cross": null,
@@ -115752,15 +115752,15 @@
    "brokeBelowRecently": true,
    "trendMethod": "pivot",
    "cycleHalfDays": 8,
-   "rsi": 65.7,
-   "atr": 6.7524,
+   "rsi": 66.0,
+   "atr": 6.7522,
    "atrPct": 2.85,
    "high52w": 260.1364,
-   "drawdownPct": 8.9,
+   "drawdownPct": 8.8,
    "macroDriven": null,
    "topLong": 234.6708,
    "bottomLong": 216.7689,
-   "pctInRangeLong": 113.2,
+   "pctInRangeLong": 114.8,
    "trendLong": "up",
    "longRangeAvailable": true,
    "longTermLow": false,
@@ -115782,7 +115782,7 @@
      "ok": true,
      "note": "🟢 底確認(20日線上・上向き)"
     },
-    "scorePrev": 11,
+    "scorePrev": 9,
     "streaks": {
      "65": 0,
      "80": 0,
@@ -115793,10 +115793,10 @@
    "momentum": {
     "signal": "none",
     "note": " [hold銘柄: 短期動向の参考表示のみ]",
-    "relStrength3m": 17.1,
+    "relStrength3m": 17.3,
     "breakoutHigh": 236.28,
     "volConfirmed": false,
-    "trailStop": 220.159,
+    "trailStop": 220.4395,
     "atrPct": 2.85,
     "momState": "HOLD",
     "momStateLabel": "🟡 保有継続(新規は押し目待ち)",
@@ -116909,7 +116909,7 @@
     },
     {
      "d": "2026-12-03",
-     "c": 237.04
+     "c": 237.32
     }
    ],
    "quality": {
@@ -117622,20 +117622,20 @@
     },
     {
      "d": "2026-12-03",
-     "c": 36.084999
+     "c": 36.07
     }
    ],
    "state": "SELL",
-   "price": 36.085,
+   "price": 36.07,
    "top": 30.09,
    "bottom": 29.762,
    "band": 0.0098,
-   "pctInRange": 1928.0,
-   "distToBottomPct": 21.25,
-   "distToTopPct": -16.61,
-   "smaShort": 36.7552,
-   "smaLong": 36.6433,
-   "smaTrend": 43.0178,
+   "pctInRange": 1923.4,
+   "distToBottomPct": 21.19,
+   "distToTopPct": -16.58,
+   "smaShort": 36.7545,
+   "smaLong": 36.643,
+   "smaTrend": 43.0177,
    "trend": "down",
    "trend200DownDays": 60,
    "cross": null,
@@ -117651,7 +117651,7 @@
    "macroDriven": null,
    "topLong": 40.9943,
    "bottomLong": 37.9471,
-   "pctInRangeLong": -61.1,
+   "pctInRangeLong": -61.6,
    "trendLong": "down",
    "longRangeAvailable": true,
    "longTermLow": true,
@@ -117688,7 +117688,7 @@
     "relStrength3m": -2.0,
     "breakoutHigh": 40.49,
     "volConfirmed": false,
-    "trailStop": 32.4382,
+    "trailStop": 32.4233,
     "atrPct": 4.04,
     "momState": "WAIT",
     "momStateLabel": "⚪ 待機(モメンタム対象外)",
@@ -118801,7 +118801,7 @@
     },
     {
      "d": "2026-12-03",
-     "c": 36.085
+     "c": 36.07
     }
    ],
    "quality": {
@@ -119512,20 +119512,20 @@
     },
     {
      "d": "2026-12-03",
-     "c": 665.700012
+     "c": 665.789978
     }
    ],
    "state": "DOWN",
-   "price": 665.7,
+   "price": 665.79,
    "top": 719.0282,
    "bottom": 640.0554,
    "band": 2.3692,
-   "pctInRange": 32.5,
-   "distToBottomPct": 4.01,
-   "distToTopPct": 8.01,
-   "smaShort": 655.2715,
-   "smaLong": 657.2008,
-   "smaTrend": 616.8819,
+   "pctInRange": 32.6,
+   "distToBottomPct": 4.02,
+   "distToTopPct": 8.0,
+   "smaShort": 655.276,
+   "smaLong": 657.2026,
+   "smaTrend": 616.8824,
    "trend": "up",
    "trend200DownDays": 0,
    "cross": null,
@@ -119534,14 +119534,14 @@
    "trendMethod": "pivot",
    "cycleHalfDays": 7,
    "rsi": 54.2,
-   "atr": 22.9448,
+   "atr": 22.9656,
    "atrPct": 3.45,
    "high52w": 709.48,
    "drawdownPct": 6.2,
    "macroDriven": null,
    "topLong": 587.8453,
    "bottomLong": 556.2358,
-   "pctInRangeLong": 346.3,
+   "pctInRangeLong": 346.6,
    "trendLong": "up",
    "longRangeAvailable": true,
    "longTermLow": false,
@@ -119564,7 +119564,7 @@
      "ok": false,
      "note": "🩸 底未確認(20日線下または下向き=下落継続の可能性)"
     },
-    "scorePrev": 43,
+    "scorePrev": 30,
     "streaks": {
      "65": 0,
      "80": 0,
@@ -119575,10 +119575,10 @@
    "momentum": {
     "signal": "none",
     "note": " [hold銘柄: 短期動向の参考表示のみ]",
-    "relStrength3m": 0.0,
+    "relStrength3m": 0.1,
     "breakoutHigh": 709.48,
     "volConfirmed": false,
-    "trailStop": 608.338,
+    "trailStop": 608.376,
     "atrPct": 3.45,
     "momState": "WAIT",
     "momStateLabel": "⚪ 待機(モメンタム対象外)",
@@ -120691,7 +120691,7 @@
     },
     {
      "d": "2026-12-03",
-     "c": 665.7
+     "c": 665.79
     }
    ],
    "quality": {
@@ -121407,20 +121407,20 @@
     },
     {
      "d": "2026-12-03",
-     "c": 249.460007
+     "c": 249.699997
     }
    ],
    "state": "SELL",
-   "price": 249.46,
+   "price": 249.7,
    "top": 199.2899,
    "bottom": 155.5617,
    "band": 1.3118,
-   "pctInRange": 214.7,
-   "distToBottomPct": 60.36,
-   "distToTopPct": -20.11,
-   "smaShort": 241.735,
-   "smaLong": 229.4064,
-   "smaTrend": 190.1186,
+   "pctInRange": 215.3,
+   "distToBottomPct": 60.52,
+   "distToTopPct": -20.19,
+   "smaShort": 241.747,
+   "smaLong": 229.4112,
+   "smaTrend": 190.1198,
    "trend": "down",
    "trend200DownDays": 0,
    "cross": null,
@@ -121428,15 +121428,15 @@
    "brokeBelowRecently": false,
    "trendMethod": "pivot",
    "cycleHalfDays": 6,
-   "rsi": 57.2,
-   "atr": 10.3658,
-   "atrPct": 4.16,
+   "rsi": 57.3,
+   "atr": 10.3687,
+   "atrPct": 4.15,
    "high52w": 288.54,
    "drawdownPct": 13.5,
    "macroDriven": null,
    "topLong": 246.4617,
    "bottomLong": 218.8815,
-   "pctInRangeLong": 110.9,
+   "pctInRangeLong": 111.7,
    "trendLong": "down",
    "longRangeAvailable": true,
    "longTermLow": false,
@@ -121458,7 +121458,7 @@
      "ok": false,
      "note": "🩸 底未確認(20日線下または下向き=下落継続の可能性)"
     },
-    "scorePrev": 15,
+    "scorePrev": 5,
     "streaks": {
      "65": 0,
      "80": 0,
@@ -121469,11 +121469,11 @@
    "momentum": {
     "signal": "none",
     "note": " [hold銘柄: 短期動向の参考表示のみ]",
-    "relStrength3m": 37.7,
+    "relStrength3m": 37.8,
     "breakoutHigh": 265.16,
     "volConfirmed": false,
-    "trailStop": 223.5455,
-    "atrPct": 4.16,
+    "trailStop": 223.7782,
+    "atrPct": 4.15,
     "momState": "HOLD",
     "momStateLabel": "🟡 保有継続(新規は押し目待ち)",
     "momEmoji": "🟡",
@@ -122585,7 +122585,7 @@
     },
     {
      "d": "2026-12-03",
-     "c": 249.46
+     "c": 249.7
     }
    ],
    "quality": {
@@ -123302,20 +123302,20 @@
     },
     {
      "d": "2026-12-03",
-     "c": 363.160004
+     "c": 362.970001
     }
    ],
    "state": "BUY",
-   "price": 363.16,
+   "price": 362.97,
    "top": 449.7222,
    "bottom": 404.455,
    "band": 1.358,
-   "pctInRange": -91.2,
-   "distToBottomPct": -10.21,
-   "distToTopPct": 23.84,
-   "smaShort": 371.689,
-   "smaLong": 384.6,
-   "smaTrend": 371.2629,
+   "pctInRange": -91.6,
+   "distToBottomPct": -10.26,
+   "distToTopPct": 23.9,
+   "smaShort": 371.6795,
+   "smaLong": 384.5962,
+   "smaTrend": 371.262,
    "trend": "up",
    "trend200DownDays": 0,
    "cross": "dead",
@@ -123323,7 +123323,7 @@
    "brokeBelowRecently": true,
    "trendMethod": "pivot",
    "cycleHalfDays": 6,
-   "rsi": 45.3,
+   "rsi": 45.2,
    "atr": 13.2977,
    "atrPct": 3.66,
    "high52w": 436.35,
@@ -123331,7 +123331,7 @@
    "macroDriven": null,
    "topLong": 369.688,
    "bottomLong": 338.596,
-   "pctInRangeLong": 79.0,
+   "pctInRangeLong": 78.4,
    "trendLong": "down",
    "longRangeAvailable": true,
    "longTermLow": false,
@@ -123357,7 +123357,7 @@
      "ok": false,
      "note": "🩸 底未確認(20日線下または下向き=下落継続の可能性)"
     },
-    "scorePrev": 40,
+    "scorePrev": 36,
     "streaks": {
      "65": 0,
      "80": 0,
@@ -123368,10 +123368,10 @@
    "momentum": {
     "signal": "exit_warning",
     "note": "デッドクロス [hold銘柄: 短期動向の参考表示のみ]",
-    "relStrength3m": -4.5,
+    "relStrength3m": -4.6,
     "breakoutHigh": 424.98,
     "volConfirmed": false,
-    "trailStop": 329.9158,
+    "trailStop": 329.7258,
     "atrPct": 3.66,
     "momState": "EXIT",
     "momStateLabel": "🔴 売り場(手仕舞い検討)",
@@ -124484,7 +124484,7 @@
     },
     {
      "d": "2026-12-03",
-     "c": 363.16
+     "c": 362.97
     }
    ],
    "quality": {
@@ -125199,20 +125199,20 @@
     },
     {
      "d": "2026-12-03",
-     "c": 77.139999
+     "c": 77.150002
     }
    ],
    "state": "BUY",
-   "price": 77.14,
+   "price": 77.15,
    "top": 100.5242,
    "bottom": 88.7159,
    "band": 0.3542,
-   "pctInRange": -98.0,
-   "distToBottomPct": -13.05,
-   "distToTopPct": 30.31,
-   "smaShort": 77.0225,
-   "smaLong": 81.3924,
-   "smaTrend": 83.2245,
+   "pctInRange": -97.9,
+   "distToBottomPct": -13.04,
+   "distToTopPct": 30.3,
+   "smaShort": 77.023,
+   "smaLong": 81.3926,
+   "smaTrend": 83.2246,
    "trend": "up",
    "trend200DownDays": 0,
    "cross": null,
@@ -125221,14 +125221,14 @@
    "trendMethod": "pivot",
    "cycleHalfDays": 6,
    "rsi": 47.8,
-   "atr": 3.6187,
+   "atr": 3.6183,
    "atrPct": 4.69,
    "high52w": 98.19,
    "drawdownPct": 21.4,
    "macroDriven": null,
    "topLong": 88.2687,
    "bottomLong": 79.8262,
-   "pctInRangeLong": -31.8,
+   "pctInRangeLong": -31.7,
    "trendLong": "up",
    "longRangeAvailable": true,
    "longTermLow": true,
@@ -125269,7 +125269,7 @@
     "relStrength3m": -12.7,
     "breakoutHigh": 91.56,
     "volConfirmed": false,
-    "trailStop": 68.0932,
+    "trailStop": 68.1043,
     "atrPct": 4.69,
     "momState": "WAIT",
     "momStateLabel": "⚪ 待機(モメンタム対象外)",
@@ -125297,10 +125297,10 @@
     "stars": 4,
     "level": "B",
     "action": "buy",
-    "expReturnPct": 30.31,
+    "expReturnPct": 30.3,
     "expDays": 6,
     "expPeriodLabel": "約6営業日",
-    "annualizedPct": 1273.0,
+    "annualizedPct": 1272.6,
     "note": "🟦購入検討"
    },
    "histW": [
@@ -126382,7 +126382,7 @@
     },
     {
      "d": "2026-12-03",
-     "c": 77.14
+     "c": 77.15
     }
    ],
    "quality": {
@@ -127091,20 +127091,20 @@
     },
     {
      "d": "2026-12-03",
-     "c": 98.125
+     "c": 98.150002
     }
    ],
    "state": "UP",
-   "price": 98.125,
+   "price": 98.15,
    "top": 105.6292,
    "bottom": 93.6122,
    "band": 0.3605,
-   "pctInRange": 37.6,
-   "distToBottomPct": 4.82,
-   "distToTopPct": 7.65,
-   "smaShort": 107.0753,
-   "smaLong": 105.7375,
-   "smaTrend": 93.0239,
+   "pctInRange": 37.8,
+   "distToBottomPct": 4.85,
+   "distToTopPct": 7.62,
+   "smaShort": 107.0765,
+   "smaLong": 105.738,
+   "smaTrend": 93.024,
    "trend": "up",
    "trend200DownDays": 0,
    "cross": null,
@@ -127120,7 +127120,7 @@
    "macroDriven": false,
    "topLong": 141.3727,
    "bottomLong": 128.4342,
-   "pctInRangeLong": -234.3,
+   "pctInRangeLong": -234.1,
    "trendLong": "up",
    "longRangeAvailable": true,
    "longTermLow": true,
@@ -127148,7 +127148,7 @@
      "ok": false,
      "note": "🩸 底未確認(20日線下または下向き=下落継続の可能性)"
     },
-    "scorePrev": 50,
+    "scorePrev": 55,
     "streaks": {
      "65": 0,
      "80": 0,
@@ -127162,7 +127162,7 @@
     "relStrength3m": 0.9,
     "breakoutHigh": 120.12,
     "volConfirmed": false,
-    "trailStop": 86.566,
+    "trailStop": 86.591,
     "atrPct": 4.71,
     "momState": "WAIT",
     "momStateLabel": "⚪ 待機(モメンタム対象外)",
@@ -128275,7 +128275,7 @@
     },
     {
      "d": "2026-12-03",
-     "c": 98.125
+     "c": 98.15
     }
    ],
    "quality": {
@@ -128989,20 +128989,20 @@
     },
     {
      "d": "2026-12-03",
-     "c": 65.385002
+     "c": 65.339996
     }
    ],
    "state": "DOWN",
-   "price": 65.385,
+   "price": 65.34,
    "top": 71.3822,
    "bottom": 64.1082,
    "band": 0.2182,
-   "pctInRange": 17.6,
-   "distToBottomPct": 1.99,
-   "distToTopPct": 9.17,
-   "smaShort": 67.4887,
-   "smaLong": 68.1353,
-   "smaTrend": 72.1401,
+   "pctInRange": 16.9,
+   "distToBottomPct": 1.92,
+   "distToTopPct": 9.25,
+   "smaShort": 67.4865,
+   "smaLong": 68.1344,
+   "smaTrend": 72.1399,
    "trend": "down",
    "trend200DownDays": 60,
    "cross": null,
@@ -129010,7 +129010,7 @@
    "brokeBelowRecently": true,
    "trendMethod": "pivot",
    "cycleHalfDays": 8,
-   "rsi": 42.5,
+   "rsi": 42.4,
    "atr": 2.2274,
    "atrPct": 3.41,
    "high52w": 92.57,
@@ -129018,7 +129018,7 @@
    "macroDriven": null,
    "topLong": 96.125,
    "bottomLong": 85.4442,
-   "pctInRangeLong": -187.8,
+   "pctInRangeLong": -188.2,
    "trendLong": "up",
    "longRangeAvailable": true,
    "longTermLow": true,
@@ -129043,7 +129043,7 @@
      "ok": false,
      "note": "🩸 底未確認(20日線下または下向き=下落継続の可能性)"
     },
-    "scorePrev": 66,
+    "scorePrev": 69,
     "streaks": {
      "65": 9,
      "80": 0,
@@ -129054,10 +129054,10 @@
    "momentum": {
     "signal": "none",
     "note": " [hold銘柄: 短期動向の参考表示のみ]",
-    "relStrength3m": -9.6,
+    "relStrength3m": -9.7,
     "breakoutHigh": 71.51,
     "volConfirmed": false,
-    "trailStop": 59.8165,
+    "trailStop": 59.7715,
     "atrPct": 3.41,
     "momState": "WAIT",
     "momStateLabel": "⚪ 待機(モメンタム対象外)",
@@ -130170,7 +130170,7 @@
     },
     {
      "d": "2026-12-03",
-     "c": 65.385
+     "c": 65.34
     }
    ],
    "quality": {
@@ -130885,20 +130885,20 @@
     },
     {
      "d": "2026-12-03",
-     "c": 228.270004
+     "c": 228.369995
     }
    ],
    "state": "SELL",
-   "price": 228.27,
+   "price": 228.37,
    "top": 226.827,
    "bottom": 213.8664,
    "band": 0.3888,
-   "pctInRange": 111.1,
-   "distToBottomPct": 6.73,
-   "distToTopPct": -0.63,
-   "smaShort": 232.3295,
-   "smaLong": 224.5308,
-   "smaTrend": 212.3713,
+   "pctInRange": 111.9,
+   "distToBottomPct": 6.78,
+   "distToTopPct": -0.68,
+   "smaShort": 232.3345,
+   "smaLong": 224.5328,
+   "smaTrend": 212.3718,
    "trend": "up",
    "trend200DownDays": 0,
    "cross": null,
@@ -130906,15 +130906,15 @@
    "brokeBelowRecently": true,
    "trendMethod": "pivot",
    "cycleHalfDays": 6,
-   "rsi": 47.5,
-   "atr": 5.2683,
+   "rsi": 47.7,
+   "atr": 5.268,
    "atrPct": 2.31,
    "high52w": 239.14,
    "drawdownPct": 4.5,
    "macroDriven": null,
    "topLong": 271.442,
    "bottomLong": 254.2649,
-   "pctInRangeLong": -151.3,
+   "pctInRangeLong": -150.8,
    "trendLong": "up",
    "longRangeAvailable": true,
    "longTermLow": true,
@@ -130950,10 +130950,10 @@
    "momentum": {
     "signal": "none",
     "note": " [hold銘柄: 短期動向の参考表示のみ]",
-    "relStrength3m": 8.3,
+    "relStrength3m": 8.4,
     "breakoutHigh": 239.14,
     "volConfirmed": false,
-    "trailStop": 215.0993,
+    "trailStop": 215.2,
     "atrPct": 2.31,
     "momState": "HOLD",
     "momStateLabel": "🟡 保有継続(新規は押し目待ち)",
@@ -132066,7 +132066,7 @@
     },
     {
      "d": "2026-12-03",
-     "c": 228.27
+     "c": 228.37
     }
    ],
    "quality": {
@@ -132775,20 +132775,20 @@
     },
     {
      "d": "2026-12-03",
-     "c": 462.119995
+     "c": 461.929993
     }
    ],
    "state": "SELL",
-   "price": 462.12,
+   "price": 461.93,
    "top": 443.2891,
    "bottom": 409.1081,
    "band": 1.0254,
-   "pctInRange": 155.1,
-   "distToBottomPct": 12.96,
-   "distToTopPct": -4.07,
-   "smaShort": 488.6195,
-   "smaLong": 467.5884,
-   "smaTrend": 443.2493,
+   "pctInRange": 154.5,
+   "distToBottomPct": 12.91,
+   "distToTopPct": -4.04,
+   "smaShort": 488.61,
+   "smaLong": 467.5846,
+   "smaTrend": 443.2484,
    "trend": "down",
    "trend200DownDays": 10,
    "cross": null,
@@ -132797,14 +132797,14 @@
    "trendMethod": "pivot",
    "cycleHalfDays": 7,
    "rsi": 43.9,
-   "atr": 16.3381,
+   "atr": 16.3439,
    "atrPct": 3.54,
    "high52w": 545.13,
-   "drawdownPct": 15.2,
+   "drawdownPct": 15.3,
    "macroDriven": null,
    "topLong": 483.6966,
    "bottomLong": 453.8091,
-   "pctInRangeLong": 27.8,
+   "pctInRangeLong": 27.2,
    "trendLong": "up",
    "longRangeAvailable": true,
    "longTermLow": true,
@@ -132815,7 +132815,7 @@
    "side": "none",
    "actionable": false,
    "value": {
-    "score": 28,
+    "score": 29,
     "tier": "none",
     "tierLabel": "-",
     "factors": [
@@ -132827,7 +132827,7 @@
      "ok": false,
      "note": "🩸 底未確認(20日線下または下向き=下落継続の可能性)"
     },
-    "scorePrev": 29,
+    "scorePrev": 28,
     "streaks": {
      "65": 0,
      "80": 0,
@@ -132838,10 +132838,10 @@
    "momentum": {
     "signal": "none",
     "note": " [hold銘柄: 短期動向の参考表示のみ]",
-    "relStrength3m": 18.2,
+    "relStrength3m": 18.1,
     "breakoutHigh": 511.78,
     "volConfirmed": false,
-    "trailStop": 421.2747,
+    "trailStop": 421.0702,
     "atrPct": 3.54,
     "momState": "WAIT",
     "momStateLabel": "⚪ 待機(モメンタム対象外)",
@@ -132865,7 +132865,7 @@
     "note": ""
    },
    "rec": {
-    "score": 28,
+    "score": 29,
     "stars": 2,
     "level": "-",
     "action": "hold",
@@ -133954,7 +133954,7 @@
     },
     {
      "d": "2026-12-03",
-     "c": 462.12
+     "c": 461.93
     }
    ],
    "quality": {
@@ -134664,20 +134664,20 @@
     },
     {
      "d": "2026-12-03",
-     "c": 96.809998
+     "c": 96.760002
     }
    ],
    "state": "SELL",
-   "price": 96.81,
+   "price": 96.76,
    "top": 90.5872,
    "bottom": 88.0457,
    "band": 0.0762,
-   "pctInRange": 344.9,
-   "distToBottomPct": 9.95,
-   "distToTopPct": -6.43,
-   "smaShort": 95.7325,
-   "smaLong": 93.3554,
-   "smaTrend": 96.951,
+   "pctInRange": 342.9,
+   "distToBottomPct": 9.9,
+   "distToTopPct": -6.38,
+   "smaShort": 95.73,
+   "smaLong": 93.3544,
+   "smaTrend": 96.9508,
    "trend": "down",
    "trend200DownDays": 60,
    "cross": null,
@@ -134685,15 +134685,15 @@
    "brokeBelowRecently": true,
    "trendMethod": "pivot",
    "cycleHalfDays": 9,
-   "rsi": 54.5,
-   "atr": 3.255,
-   "atrPct": 3.36,
+   "rsi": 54.4,
+   "atr": 3.2647,
+   "atrPct": 3.37,
    "high52w": 142.77,
    "drawdownPct": 32.2,
    "macroDriven": null,
    "topLong": 141.0211,
    "bottomLong": 123.4425,
-   "pctInRangeLong": -151.5,
+   "pctInRangeLong": -151.8,
    "trendLong": "up",
    "longRangeAvailable": true,
    "longTermLow": true,
@@ -134732,8 +134732,8 @@
     "relStrength3m": -6.1,
     "breakoutHigh": 101.34,
     "volConfirmed": false,
-    "trailStop": 88.6725,
-    "atrPct": 3.36,
+    "trailStop": 88.5983,
+    "atrPct": 3.37,
     "momState": "HOLD",
     "momStateLabel": "🟡 保有継続(新規は押し目待ち)",
     "momEmoji": "🟡",
@@ -135845,7 +135845,7 @@
     },
     {
      "d": "2026-12-03",
-     "c": 96.81
+     "c": 96.76
     }
    ],
    "quality": {
@@ -136609,7 +136609,7 @@
      "ok": false,
      "note": "🩸 底未確認(20日線下または下向き=下落継続の可能性)"
     },
-    "scorePrev": 31,
+    "scorePrev": 47,
     "streaks": {
      "65": 0,
      "80": 0,
@@ -138444,20 +138444,20 @@
     },
     {
      "d": "2026-12-03",
-     "c": 260.924988
+     "c": 260.630005
     }
    ],
    "state": "SELL",
-   "price": 260.925,
+   "price": 260.63,
    "top": 243.0252,
    "bottom": 224.9247,
    "band": 0.543,
-   "pctInRange": 198.9,
-   "distToBottomPct": 16.01,
-   "distToTopPct": -6.86,
-   "smaShort": 253.2722,
-   "smaLong": 237.7795,
-   "smaTrend": 237.0051,
+   "pctInRange": 197.3,
+   "distToBottomPct": 15.87,
+   "distToTopPct": -6.75,
+   "smaShort": 253.2575,
+   "smaLong": 237.7736,
+   "smaTrend": 237.0036,
    "trend": "down",
    "trend200DownDays": 11,
    "cross": null,
@@ -138465,15 +138465,15 @@
    "brokeBelowRecently": true,
    "trendMethod": "pivot",
    "cycleHalfDays": 8,
-   "rsi": 60.5,
-   "atr": 7.9629,
-   "atrPct": 3.05,
+   "rsi": 60.3,
+   "atr": 7.969,
+   "atrPct": 3.06,
    "high52w": 267.71,
-   "drawdownPct": 2.5,
+   "drawdownPct": 2.6,
    "macroDriven": null,
    "topLong": 259.6696,
    "bottomLong": 238.5676,
-   "pctInRangeLong": 105.9,
+   "pctInRangeLong": 104.6,
    "trendLong": "up",
    "longRangeAvailable": true,
    "longTermLow": false,
@@ -138506,11 +138506,11 @@
    "momentum": {
     "signal": "none",
     "note": " [hold銘柄: 短期動向の参考表示のみ]",
-    "relStrength3m": 18.3,
+    "relStrength3m": 18.2,
     "breakoutHigh": 264.5,
     "volConfirmed": false,
-    "trailStop": 241.0177,
-    "atrPct": 3.05,
+    "trailStop": 240.7075,
+    "atrPct": 3.06,
     "momState": "HOLD",
     "momStateLabel": "🟡 保有継続(新規は押し目待ち)",
     "momEmoji": "🟡",
@@ -139622,7 +139622,7 @@
     },
     {
      "d": "2026-12-03",
-     "c": 260.925
+     "c": 260.63
     }
    ],
    "quality": {
@@ -140336,20 +140336,20 @@
     },
     {
      "d": "2026-12-03",
-     "c": 113.209999
+     "c": 113.43
     }
    ],
    "state": "UP",
-   "price": 113.21,
+   "price": 113.43,
    "top": 114.0588,
    "bottom": 103.9003,
    "band": 0.3048,
-   "pctInRange": 91.6,
-   "distToBottomPct": 8.96,
-   "distToTopPct": 0.75,
-   "smaShort": 109.4435,
-   "smaLong": 103.3124,
-   "smaTrend": 96.9384,
+   "pctInRange": 93.8,
+   "distToBottomPct": 9.17,
+   "distToTopPct": 0.55,
+   "smaShort": 109.4545,
+   "smaLong": 103.3168,
+   "smaTrend": 96.9395,
    "trend": "up",
    "trend200DownDays": 0,
    "cross": null,
@@ -140357,15 +140357,15 @@
    "brokeBelowRecently": true,
    "trendMethod": "pivot",
    "cycleHalfDays": 7,
-   "rsi": 65.2,
-   "atr": 2.8276,
-   "atrPct": 2.5,
-   "high52w": 113.21,
+   "rsi": 65.6,
+   "atr": 2.849,
+   "atrPct": 2.51,
+   "high52w": 113.43,
    "drawdownPct": 0.0,
    "macroDriven": null,
    "topLong": 100.4993,
    "bottomLong": 94.1977,
-   "pctInRangeLong": 301.7,
+   "pctInRangeLong": 305.2,
    "trendLong": "up",
    "longRangeAvailable": true,
    "longTermLow": false,
@@ -140389,7 +140389,7 @@
      "ok": true,
      "note": "🟢 底確認(20日線上・上向き)"
     },
-    "scorePrev": 6,
+    "scorePrev": 2,
     "streaks": {
      "65": 0,
      "80": 0,
@@ -140400,11 +140400,11 @@
    "momentum": {
     "signal": "none",
     "note": " [hold銘柄: 短期動向の参考表示のみ]",
-    "relStrength3m": 12.9,
+    "relStrength3m": 13.1,
     "breakoutHigh": 112.52,
     "volConfirmed": false,
-    "trailStop": 106.141,
-    "atrPct": 2.5,
+    "trailStop": 106.3075,
+    "atrPct": 2.51,
     "momState": "HOLD",
     "momStateLabel": "🟡 保有継続(新規は押し目待ち)",
     "momEmoji": "🟡",
@@ -141516,7 +141516,7 @@
     },
     {
      "d": "2026-12-03",
-     "c": 113.21
+     "c": 113.43
     }
    ],
    "quality": {
@@ -142231,20 +142231,20 @@
     },
     {
      "d": "2026-12-03",
-     "c": 60.049999
+     "c": 59.939999
     }
    ],
    "state": "SELL",
-   "price": 60.05,
+   "price": 59.94,
    "top": 48.9779,
    "bottom": 45.1284,
    "band": 0.1155,
-   "pctInRange": 387.6,
-   "distToBottomPct": 33.06,
-   "distToTopPct": -18.44,
-   "smaShort": 60.2075,
-   "smaLong": 58.2994,
-   "smaTrend": 73.3323,
+   "pctInRange": 384.8,
+   "distToBottomPct": 32.82,
+   "distToTopPct": -18.29,
+   "smaShort": 60.202,
+   "smaLong": 58.2972,
+   "smaTrend": 73.3317,
    "trend": "down",
    "trend200DownDays": 60,
    "cross": null,
@@ -142252,15 +142252,15 @@
    "brokeBelowRecently": false,
    "trendMethod": "pivot",
    "cycleHalfDays": 11,
-   "rsi": 50.9,
-   "atr": 2.9364,
-   "atrPct": 4.89,
+   "rsi": 50.7,
+   "atr": 2.9385,
+   "atrPct": 4.9,
    "high52w": 128.96,
-   "drawdownPct": 53.4,
-   "macroDriven": null,
+   "drawdownPct": 53.5,
+   "macroDriven": false,
    "topLong": 151.2856,
    "bottomLong": 120.3882,
-   "pctInRangeLong": -195.3,
+   "pctInRangeLong": -195.6,
    "trendLong": "up",
    "longRangeAvailable": true,
    "longTermLow": true,
@@ -142271,12 +142271,13 @@
    "side": "none",
    "actionable": true,
    "value": {
-    "score": 39,
+    "score": 24,
     "tier": "none",
     "tierLabel": "-",
     "factors": [
      "5年レンジ下段(0%位置) +20",
-     "高値-53%の暴落水準 +20",
+     "高値-54%の暴落水準 +20",
+     "個別要因の下落の疑い(falling knife) -15",
      "5年トレンド上向き +6",
      "品質スコア33(低) -10",
      "セクター資金流入 +3"
@@ -142296,11 +142297,11 @@
    "momentum": {
     "signal": "none",
     "note": " [hold銘柄: 短期動向の参考表示のみ]",
-    "relStrength3m": -4.7,
+    "relStrength3m": -4.8,
     "breakoutHigh": 69.5,
     "volConfirmed": false,
-    "trailStop": 52.709,
-    "atrPct": 4.89,
+    "trailStop": 52.5937,
+    "atrPct": 4.9,
     "momState": "HOLD",
     "momStateLabel": "🟡 保有継続(新規は押し目待ち)",
     "momEmoji": "🟡",
@@ -142323,7 +142324,7 @@
     "note": "5年チャネル下抜け+200日線が下向き継続。前提(テーゼ)の再検証を推奨 / 財務面の警告: 売上成長マイナス"
    },
    "rec": {
-    "score": 39,
+    "score": 24,
     "stars": 2,
     "level": "-",
     "action": "hold",
@@ -143412,7 +143413,7 @@
     },
     {
      "d": "2026-12-03",
-     "c": 60.05
+     "c": 59.94
     }
    ],
    "quality": {
@@ -144129,20 +144130,20 @@
     },
     {
      "d": "2026-12-03",
-     "c": 78.519997
+     "c": 78.419998
     }
    ],
    "state": "SELL",
-   "price": 78.52,
+   "price": 78.42,
    "top": 68.1556,
    "bottom": 63.2476,
    "band": 0.1472,
-   "pctInRange": 311.2,
-   "distToBottomPct": 24.15,
-   "distToTopPct": -13.2,
-   "smaShort": 78.012,
-   "smaLong": 73.339,
-   "smaTrend": 74.9578,
+   "pctInRange": 309.1,
+   "distToBottomPct": 23.99,
+   "distToTopPct": -13.09,
+   "smaShort": 78.007,
+   "smaLong": 73.337,
+   "smaTrend": 74.9573,
    "trend": "down",
    "trend200DownDays": 60,
    "cross": null,
@@ -144150,15 +144151,15 @@
    "brokeBelowRecently": false,
    "trendMethod": "pivot",
    "cycleHalfDays": 7,
-   "rsi": 58.5,
+   "rsi": 57.9,
    "atr": 1.5268,
-   "atrPct": 1.94,
+   "atrPct": 1.95,
    "high52w": 93.62,
-   "drawdownPct": 16.1,
+   "drawdownPct": 16.2,
    "macroDriven": null,
    "topLong": 91.4616,
    "bottomLong": 88.029,
-   "pctInRangeLong": -277.0,
+   "pctInRangeLong": -279.9,
    "trendLong": "up",
    "longRangeAvailable": true,
    "longTermLow": true,
@@ -144194,11 +144195,11 @@
    "momentum": {
     "signal": "none",
     "note": " [hold銘柄: 短期動向の参考表示のみ]",
-    "relStrength3m": 14.3,
+    "relStrength3m": 14.2,
     "breakoutHigh": 79.79,
     "volConfirmed": false,
-    "trailStop": 74.703,
-    "atrPct": 1.94,
+    "trailStop": 74.603,
+    "atrPct": 1.95,
     "momState": "HOLD",
     "momStateLabel": "🟡 保有継続(新規は押し目待ち)",
     "momEmoji": "🟡",
@@ -145310,7 +145311,7 @@
     },
     {
      "d": "2026-12-03",
-     "c": 78.52
+     "c": 78.42
     }
    ],
    "quality": {
@@ -146025,20 +146026,20 @@
     },
     {
      "d": "2026-12-03",
-     "c": 37.650002
+     "c": 37.75
     }
    ],
    "state": "SELL",
-   "price": 37.65,
+   "price": 37.75,
    "top": 29.0126,
    "bottom": 25.0434,
    "band": 0.1191,
-   "pctInRange": 317.6,
-   "distToBottomPct": 50.34,
-   "distToTopPct": -22.94,
-   "smaShort": 38.033,
-   "smaLong": 34.9882,
-   "smaTrend": 36.2729,
+   "pctInRange": 320.1,
+   "distToBottomPct": 50.74,
+   "distToTopPct": -23.15,
+   "smaShort": 38.038,
+   "smaLong": 34.9902,
+   "smaTrend": 36.2734,
    "trend": "down",
    "trend200DownDays": 60,
    "cross": null,
@@ -146046,15 +146047,15 @@
    "brokeBelowRecently": false,
    "trendMethod": "pivot",
    "cycleHalfDays": 6,
-   "rsi": 52.6,
-   "atr": 1.3123,
-   "atrPct": 3.49,
+   "rsi": 53.1,
+   "atr": 1.3127,
+   "atrPct": 3.48,
    "high52w": 55.73,
-   "drawdownPct": 32.4,
+   "drawdownPct": 32.3,
    "macroDriven": null,
    "topLong": 48.7422,
    "bottomLong": 45.984,
-   "pctInRangeLong": -302.2,
+   "pctInRangeLong": -298.5,
    "trendLong": "up",
    "longRangeAvailable": true,
    "longTermLow": true,
@@ -146089,11 +146090,11 @@
    "momentum": {
     "signal": "none",
     "note": " [hold銘柄: 短期動向の参考表示のみ]",
-    "relStrength3m": 11.7,
+    "relStrength3m": 11.9,
     "breakoutHigh": 40.37,
     "volConfirmed": false,
-    "trailStop": 34.3693,
-    "atrPct": 3.49,
+    "trailStop": 34.4682,
+    "atrPct": 3.48,
     "momState": "HOLD",
     "momStateLabel": "🟡 保有継続(新規は押し目待ち)",
     "momEmoji": "🟡",
@@ -147205,7 +147206,7 @@
     },
     {
      "d": "2026-12-03",
-     "c": 37.65
+     "c": 37.75
     }
    ],
    "quality": {
@@ -147920,20 +147921,20 @@
     },
     {
      "d": "2026-12-03",
-     "c": 186.779999
+     "c": 186.649994
     }
    ],
    "state": "SELL",
-   "price": 186.78,
+   "price": 186.65,
    "top": 184.679,
    "bottom": 176.1837,
    "band": 0.2549,
-   "pctInRange": 124.7,
-   "distToBottomPct": 6.01,
-   "distToTopPct": -1.12,
-   "smaShort": 175.695,
-   "smaLong": 178.7014,
-   "smaTrend": 176.6862,
+   "pctInRange": 123.2,
+   "distToBottomPct": 5.94,
+   "distToTopPct": -1.06,
+   "smaShort": 175.6885,
+   "smaLong": 178.6988,
+   "smaTrend": 176.6855,
    "trend": "down",
    "trend200DownDays": 22,
    "cross": null,
@@ -147941,15 +147942,15 @@
    "brokeBelowRecently": true,
    "trendMethod": "pivot",
    "cycleHalfDays": 6,
-   "rsi": 62.9,
-   "atr": 5.4453,
+   "rsi": 62.7,
+   "atr": 5.4574,
    "atrPct": 2.92,
    "high52w": 203.08,
-   "drawdownPct": 8.0,
+   "drawdownPct": 8.1,
    "macroDriven": null,
    "topLong": 191.0146,
    "bottomLong": 179.9407,
-   "pctInRangeLong": 61.8,
+   "pctInRangeLong": 60.6,
    "trendLong": "up",
    "longRangeAvailable": true,
    "longTermLow": false,
@@ -147971,7 +147972,7 @@
      "ok": true,
      "note": "🟢 底確認(20日線上・上向き)"
     },
-    "scorePrev": 13,
+    "scorePrev": 17,
     "streaks": {
      "65": 0,
      "80": 0,
@@ -147985,7 +147986,7 @@
     "relStrength3m": 3.0,
     "breakoutHigh": 186.44,
     "volConfirmed": false,
-    "trailStop": 173.1667,
+    "trailStop": 173.0065,
     "atrPct": 2.92,
     "momState": "WAIT",
     "momStateLabel": "⚪ 待機(モメンタム対象外)",
@@ -149098,7 +149099,7 @@
     },
     {
      "d": "2026-12-03",
-     "c": 186.78
+     "c": 186.65
     }
    ],
    "quality": {
@@ -149812,20 +149813,20 @@
     },
     {
      "d": "2026-12-03",
-     "c": 14.865
+     "c": 14.85
     }
    ],
    "state": "BUY",
-   "price": 14.865,
+   "price": 14.85,
    "top": 22.1911,
    "bottom": 18.4665,
    "band": 0.1117,
-   "pctInRange": -96.7,
-   "distToBottomPct": -19.5,
-   "distToTopPct": 49.28,
-   "smaShort": 15.3008,
-   "smaLong": 16.1733,
-   "smaTrend": 15.4287,
+   "pctInRange": -97.1,
+   "distToBottomPct": -19.58,
+   "distToTopPct": 49.44,
+   "smaShort": 15.3,
+   "smaLong": 16.173,
+   "smaTrend": 15.4286,
    "trend": "up",
    "trend200DownDays": 0,
    "cross": null,
@@ -149833,15 +149834,15 @@
    "brokeBelowRecently": true,
    "trendMethod": "pivot",
    "cycleHalfDays": 7,
-   "rsi": 37.9,
-   "atr": 0.4397,
+   "rsi": 37.7,
+   "atr": 0.4401,
    "atrPct": 2.96,
    "high52w": 18.51,
-   "drawdownPct": 19.7,
+   "drawdownPct": 19.8,
    "macroDriven": null,
    "topLong": 14.7405,
    "bottomLong": 12.8917,
-   "pctInRangeLong": 106.7,
+   "pctInRangeLong": 105.9,
    "trendLong": "up",
    "longRangeAvailable": true,
    "longTermLow": false,
@@ -149868,7 +149869,7 @@
      "ok": false,
      "note": "🩸 底未確認(20日線下または下向き=下落継続の可能性)"
     },
-    "scorePrev": 51,
+    "scorePrev": 59,
     "streaks": {
      "65": 0,
      "80": 0,
@@ -149879,10 +149880,10 @@
    "momentum": {
     "signal": "none",
     "note": " [hold銘柄: 短期動向の参考表示のみ]",
-    "relStrength3m": -10.5,
+    "relStrength3m": -10.6,
     "breakoutHigh": 17.54,
     "volConfirmed": false,
-    "trailStop": 13.7658,
+    "trailStop": 13.7497,
     "atrPct": 2.96,
     "momState": "WAIT",
     "momStateLabel": "⚪ 待機(モメンタム対象外)",
@@ -150995,7 +150996,7 @@
     },
     {
      "d": "2026-12-03",
-     "c": 14.865
+     "c": 14.85
     }
    ],
    "quality": {
@@ -151706,20 +151707,20 @@
     },
     {
      "d": "2026-12-03",
-     "c": 59.59
+     "c": 59.349998
     }
    ],
    "state": "BUY",
-   "price": 59.59,
+   "price": 59.35,
    "top": 77.0776,
    "bottom": 68.0763,
    "band": 0.27,
-   "pctInRange": -94.3,
-   "distToBottomPct": -12.47,
-   "distToTopPct": 29.35,
-   "smaShort": 61.174,
-   "smaLong": 67.1276,
-   "smaTrend": 78.3852,
+   "pctInRange": -96.9,
+   "distToBottomPct": -12.82,
+   "distToTopPct": 29.87,
+   "smaShort": 61.162,
+   "smaLong": 67.1228,
+   "smaTrend": 78.384,
    "trend": "down",
    "trend200DownDays": 38,
    "cross": null,
@@ -151727,15 +151728,15 @@
    "brokeBelowRecently": true,
    "trendMethod": "pivot",
    "cycleHalfDays": 7,
-   "rsi": 41.9,
-   "atr": 2.8919,
-   "atrPct": 4.85,
+   "rsi": 41.1,
+   "atr": 2.9487,
+   "atrPct": 4.97,
    "high52w": 96.95,
-   "drawdownPct": 38.5,
+   "drawdownPct": 38.8,
    "macroDriven": true,
    "topLong": 80.5045,
    "bottomLong": 68.2728,
-   "pctInRangeLong": -71.0,
+   "pctInRangeLong": -72.9,
    "trendLong": "up",
    "longRangeAvailable": true,
    "longTermLow": true,
@@ -151752,7 +151753,7 @@
     "factors": [
      "1年レンジ下限圏(0%位置) +25",
      "5年レンジ下段(0%位置) +20",
-     "高値-38%の暴落水準 +20",
+     "高値-39%の暴落水準 +20",
      "マクロ要因の下落(Value好機) +10",
      "5年トレンド上向き +6",
      "買い場帯 +5",
@@ -151763,7 +151764,7 @@
      "ok": false,
      "note": "🩸 底未確認(20日線下または下向き=下落継続の可能性)"
     },
-    "scorePrev": 71,
+    "scorePrev": 88,
     "streaks": {
      "65": 62,
      "80": 1,
@@ -151774,11 +151775,11 @@
    "momentum": {
     "signal": "none",
     "note": " [hold銘柄: 短期動向の参考表示のみ]",
-    "relStrength3m": -14.5,
+    "relStrength3m": -14.8,
     "breakoutHigh": 77.31,
     "volConfirmed": false,
-    "trailStop": 52.3603,
-    "atrPct": 4.85,
+    "trailStop": 51.9782,
+    "atrPct": 4.97,
     "momState": "WAIT",
     "momStateLabel": "⚪ 待機(モメンタム対象外)",
     "momEmoji": "⚪",
@@ -151805,10 +151806,10 @@
     "stars": 5,
     "level": "A",
     "action": "buy",
-    "expReturnPct": 29.35,
+    "expReturnPct": 29.87,
     "expDays": 7,
     "expPeriodLabel": "約7営業日",
-    "annualizedPct": 1056.6,
+    "annualizedPct": 1075.3,
     "note": "🔥強い買い"
    },
    "histW": [
@@ -152890,7 +152891,7 @@
     },
     {
      "d": "2026-12-03",
-     "c": 59.59
+     "c": 59.35
     }
    ],
    "quality": {
@@ -153605,20 +153606,20 @@
     },
     {
      "d": "2026-12-03",
-     "c": 158.779999
+     "c": 159.149994
     }
    ],
    "state": "SELL",
-   "price": 158.78,
+   "price": 159.15,
    "top": 141.5536,
    "bottom": 131.2347,
    "band": 0.3096,
-   "pctInRange": 266.9,
-   "distToBottomPct": 20.99,
-   "distToTopPct": -10.85,
-   "smaShort": 152.885,
-   "smaLong": 142.6404,
-   "smaTrend": 144.2859,
+   "pctInRange": 270.5,
+   "distToBottomPct": 21.27,
+   "distToTopPct": -11.06,
+   "smaShort": 152.9035,
+   "smaLong": 142.6478,
+   "smaTrend": 144.2878,
    "trend": "up",
    "trend200DownDays": 0,
    "cross": null,
@@ -153626,15 +153627,15 @@
    "brokeBelowRecently": true,
    "trendMethod": "pivot",
    "cycleHalfDays": 8,
-   "rsi": 67.3,
-   "atr": 4.1632,
+   "rsi": 67.8,
+   "atr": 4.1628,
    "atrPct": 2.62,
    "high52w": 171.68,
-   "drawdownPct": 7.5,
+   "drawdownPct": 7.3,
    "macroDriven": null,
    "topLong": 177.0648,
    "bottomLong": 160.4096,
-   "pctInRangeLong": -9.8,
+   "pctInRangeLong": -7.6,
    "trendLong": "up",
    "longRangeAvailable": true,
    "longTermLow": true,
@@ -153659,7 +153660,7 @@
      "ok": true,
      "note": "🟢 底確認(20日線上・上向き)"
     },
-    "scorePrev": 17,
+    "scorePrev": 23,
     "streaks": {
      "65": 0,
      "80": 0,
@@ -153670,10 +153671,10 @@
    "momentum": {
     "signal": "none",
     "note": " [hold銘柄: 短期動向の参考表示のみ]",
-    "relStrength3m": 27.0,
+    "relStrength3m": 27.3,
     "breakoutHigh": 158.58,
     "volConfirmed": false,
-    "trailStop": 148.372,
+    "trailStop": 148.743,
     "atrPct": 2.62,
     "momState": "HOLD",
     "momStateLabel": "🟡 保有継続(新規は押し目待ち)",
@@ -154786,7 +154787,7 @@
     },
     {
      "d": "2026-12-03",
-     "c": 158.78
+     "c": 159.15
     }
    ],
    "quality": {
@@ -155499,20 +155500,20 @@
     },
     {
      "d": "2026-12-03",
-     "c": 164.199997
+     "c": 164.320007
     }
    ],
    "state": "SELL",
-   "price": 164.2,
+   "price": 164.32,
    "top": 129.1052,
    "bottom": 123.4671,
    "band": 0.1691,
-   "pctInRange": 722.5,
-   "distToBottomPct": 32.99,
-   "distToTopPct": -21.37,
-   "smaShort": 160.1915,
-   "smaLong": 145.7028,
-   "smaTrend": 138.812,
+   "pctInRange": 724.6,
+   "distToBottomPct": 33.09,
+   "distToTopPct": -21.43,
+   "smaShort": 160.1975,
+   "smaLong": 145.7052,
+   "smaTrend": 138.8126,
    "trend": "up",
    "trend200DownDays": 0,
    "cross": null,
@@ -155520,15 +155521,15 @@
    "brokeBelowRecently": false,
    "trendMethod": "pivot",
    "cycleHalfDays": 7,
-   "rsi": 59.1,
+   "rsi": 59.2,
    "atr": 6.6437,
-   "atrPct": 4.05,
+   "atrPct": 4.04,
    "high52w": 184.8,
    "drawdownPct": 11.1,
    "macroDriven": null,
    "topLong": 205.8825,
    "bottomLong": 177.7802,
-   "pctInRangeLong": -48.3,
+   "pctInRangeLong": -47.9,
    "trendLong": "up",
    "longRangeAvailable": true,
    "longTermLow": true,
@@ -155563,11 +155564,11 @@
    "momentum": {
     "signal": "none",
     "note": " [hold銘柄: 短期動向の参考表示のみ]",
-    "relStrength3m": 28.0,
+    "relStrength3m": 28.1,
     "breakoutHigh": 170.1,
     "volConfirmed": false,
-    "trailStop": 147.5907,
-    "atrPct": 4.05,
+    "trailStop": 147.7108,
+    "atrPct": 4.04,
     "momState": "HOLD",
     "momStateLabel": "🟡 保有継続(新規は押し目待ち)",
     "momEmoji": "🟡",
@@ -156679,7 +156680,7 @@
     },
     {
      "d": "2026-12-03",
-     "c": 164.2
+     "c": 164.32
     }
    ],
    "quality": {
@@ -157395,20 +157396,20 @@
     },
     {
      "d": "2026-12-03",
-     "c": 360.404999
+     "c": 360.559998
     }
    ],
    "state": "BUY",
-   "price": 360.405,
+   "price": 360.56,
    "top": 432.8732,
    "bottom": 363.7299,
    "band": 2.0743,
-   "pctInRange": -4.8,
-   "distToBottomPct": -0.91,
-   "distToTopPct": 20.11,
-   "smaShort": 325.4893,
-   "smaLong": 380.5345,
-   "smaTrend": 459.3084,
+   "pctInRange": -4.6,
+   "distToBottomPct": -0.87,
+   "distToTopPct": 20.06,
+   "smaShort": 325.497,
+   "smaLong": 380.5376,
+   "smaTrend": 459.3092,
    "trend": "down",
    "trend200DownDays": 60,
    "cross": null,
@@ -157417,14 +157418,14 @@
    "trendMethod": "pivot",
    "cycleHalfDays": 7,
    "rsi": 52.3,
-   "atr": 22.5079,
-   "atrPct": 6.25,
+   "atr": 22.5086,
+   "atrPct": 6.24,
    "high52w": 645.72,
    "drawdownPct": 44.2,
    "macroDriven": false,
    "topLong": 713.2347,
    "bottomLong": 589.8321,
-   "pctInRangeLong": -185.9,
+   "pctInRangeLong": -185.8,
    "trendLong": "up",
    "longRangeAvailable": true,
    "longTermLow": true,
@@ -157466,8 +157467,8 @@
     "relStrength3m": -26.0,
     "breakoutHigh": 450.61,
     "volConfirmed": false,
-    "trailStop": 304.1352,
-    "atrPct": 6.25,
+    "trailStop": 304.2885,
+    "atrPct": 6.24,
     "momState": "WAIT",
     "momStateLabel": "⚪ 待機(モメンタム対象外)",
     "momEmoji": "⚪",
@@ -158579,7 +158580,7 @@
     },
     {
      "d": "2026-12-03",
-     "c": 360.405
+     "c": 360.56
     }
    ],
    "quality": {
@@ -159297,20 +159298,20 @@
     },
     {
      "d": "2026-12-03",
-     "c": 32.130001
+     "c": 32.150002
     }
    ],
    "state": "DOWN",
-   "price": 32.13,
+   "price": 32.15,
    "top": 34.0614,
    "bottom": 28.1229,
    "band": 0.1782,
-   "pctInRange": 67.5,
-   "distToBottomPct": 14.25,
-   "distToTopPct": 6.01,
-   "smaShort": 31.9525,
-   "smaLong": 37.6082,
-   "smaTrend": 55.9678,
+   "pctInRange": 67.8,
+   "distToBottomPct": 14.32,
+   "distToTopPct": 5.95,
+   "smaShort": 31.9535,
+   "smaLong": 37.6086,
+   "smaTrend": 55.9679,
    "trend": "down",
    "trend200DownDays": 60,
    "cross": null,
@@ -159318,7 +159319,7 @@
    "brokeBelowRecently": true,
    "trendMethod": "pivot",
    "cycleHalfDays": 9,
-   "rsi": 44.7,
+   "rsi": 44.8,
    "atr": 1.9825,
    "atrPct": 6.17,
    "high52w": 130.72,
@@ -159326,7 +159327,7 @@
    "macroDriven": true,
    "topLong": 71.6319,
    "bottomLong": 57.3014,
-   "pctInRangeLong": -175.6,
+   "pctInRangeLong": -175.5,
    "trendLong": "up",
    "longRangeAvailable": true,
    "longTermLow": true,
@@ -159352,7 +159353,7 @@
      "ok": false,
      "note": "🩸 底未確認(20日線下または下向き=下落継続の可能性)"
     },
-    "scorePrev": 38,
+    "scorePrev": 57,
     "streaks": {
      "65": 0,
      "80": 0,
@@ -159366,7 +159367,7 @@
     "relStrength3m": -28.7,
     "breakoutHigh": 47.02,
     "volConfirmed": false,
-    "trailStop": 27.1738,
+    "trailStop": 27.1938,
     "atrPct": 6.17,
     "momState": "WAIT",
     "momStateLabel": "⚪ 待機(モメンタム対象外)",
@@ -160479,7 +160480,7 @@
     },
     {
      "d": "2026-12-03",
-     "c": 32.13
+     "c": 32.15
     }
    ],
    "quality": {
@@ -161187,20 +161188,20 @@
     },
     {
      "d": "2026-12-03",
-     "c": 1095.425049
+     "c": 1095.26001
     }
    ],
    "state": "SELL",
-   "price": 1095.425,
+   "price": 1095.26,
    "top": 996.9933,
    "bottom": 958.6419,
    "band": 1.1505,
-   "pctInRange": 356.7,
-   "distToBottomPct": 14.27,
-   "distToTopPct": -8.99,
-   "smaShort": 1088.5333,
-   "smaLong": 1016.9495,
-   "smaTrend": 982.7116,
+   "pctInRange": 356.2,
+   "distToBottomPct": 14.25,
+   "distToTopPct": -8.97,
+   "smaShort": 1088.525,
+   "smaLong": 1016.9462,
+   "smaTrend": 982.7107,
    "trend": "up",
    "trend200DownDays": 0,
    "cross": null,
@@ -161212,11 +161213,11 @@
    "atr": 18.5497,
    "atrPct": 1.69,
    "high52w": 1113.74,
-   "drawdownPct": 1.6,
+   "drawdownPct": 1.7,
    "macroDriven": null,
    "topLong": 1105.3624,
    "bottomLong": 1074.0182,
-   "pctInRangeLong": 68.3,
+   "pctInRangeLong": 67.8,
    "trendLong": "up",
    "longRangeAvailable": true,
    "longTermLow": false,
@@ -161240,7 +161241,7 @@
      "ok": true,
      "note": "🟢 底確認(20日線上・上向き)"
     },
-    "scorePrev": 10,
+    "scorePrev": 6,
     "streaks": {
      "65": 0,
      "80": 0,
@@ -161254,7 +161255,7 @@
     "relStrength3m": 23.7,
     "breakoutHigh": 1113.74,
     "volConfirmed": false,
-    "trailStop": 1049.0508,
+    "trailStop": 1048.8858,
     "atrPct": 1.69,
     "momState": "HOLD",
     "momStateLabel": "🟡 保有継続(新規は押し目待ち)",
@@ -162367,7 +162368,7 @@
     },
     {
      "d": "2026-12-03",
-     "c": 1095.425
+     "c": 1095.26
     }
    ],
    "quality": {
@@ -163082,20 +163083,20 @@
     },
     {
      "d": "2026-12-03",
-     "c": 242.009995
+     "c": 242.119995
     }
    ],
    "state": "SELL",
-   "price": 242.01,
+   "price": 242.12,
    "top": 238.8792,
    "bottom": 222.2133,
    "band": 0.5,
-   "pctInRange": 118.8,
-   "distToBottomPct": 8.91,
-   "distToTopPct": -1.29,
-   "smaShort": 241.954,
-   "smaLong": 229.065,
-   "smaTrend": 226.7597,
+   "pctInRange": 119.4,
+   "distToBottomPct": 8.96,
+   "distToTopPct": -1.34,
+   "smaShort": 241.9595,
+   "smaLong": 229.0672,
+   "smaTrend": 226.7602,
    "trend": "up",
    "trend200DownDays": 0,
    "cross": null,
@@ -163103,15 +163104,15 @@
    "brokeBelowRecently": true,
    "trendMethod": "pivot",
    "cycleHalfDays": 7,
-   "rsi": 55.0,
-   "atr": 4.4499,
+   "rsi": 55.1,
+   "atr": 4.4502,
    "atrPct": 1.84,
    "high52w": 247.29,
    "drawdownPct": 2.1,
    "macroDriven": null,
    "topLong": 249.2877,
    "bottomLong": 238.5359,
-   "pctInRangeLong": 32.3,
+   "pctInRangeLong": 33.3,
    "trendLong": "up",
    "longRangeAvailable": true,
    "longTermLow": true,
@@ -163122,7 +163123,7 @@
    "side": "none",
    "actionable": false,
    "value": {
-    "score": 27,
+    "score": 26,
     "tier": "none",
     "tierLabel": "-",
     "factors": [
@@ -163134,7 +163135,7 @@
      "ok": true,
      "note": "🟢 底確認(20日線上・上向き)"
     },
-    "scorePrev": 21,
+    "scorePrev": 27,
     "streaks": {
      "65": 0,
      "80": 0,
@@ -163148,7 +163149,7 @@
     "relStrength3m": 14.6,
     "breakoutHigh": 247.29,
     "volConfirmed": false,
-    "trailStop": 230.8852,
+    "trailStop": 230.9945,
     "atrPct": 1.84,
     "momState": "HOLD",
     "momStateLabel": "🟡 保有継続(新規は押し目待ち)",
@@ -163172,7 +163173,7 @@
     "note": ""
    },
    "rec": {
-    "score": 27,
+    "score": 26,
     "stars": 2,
     "level": "-",
     "action": "hold",
@@ -164261,7 +164262,7 @@
     },
     {
      "d": "2026-12-03",
-     "c": 242.01
+     "c": 242.12
     }
    ],
    "quality": {
@@ -164976,20 +164977,20 @@
     },
     {
      "d": "2026-12-03",
-     "c": 461.730011
+     "c": 461.910004
     }
    ],
    "state": "DOWN",
-   "price": 461.73,
+   "price": 461.91,
    "top": 468.9155,
    "bottom": 359.0556,
    "band": 3.2958,
-   "pctInRange": 93.5,
-   "distToBottomPct": 28.6,
-   "distToTopPct": 1.56,
-   "smaShort": 351.632,
-   "smaLong": 369.3058,
-   "smaTrend": 290.3613,
+   "pctInRange": 93.6,
+   "distToBottomPct": 28.65,
+   "distToTopPct": 1.52,
+   "smaShort": 351.641,
+   "smaLong": 369.3094,
+   "smaTrend": 290.3622,
    "trend": "up",
    "trend200DownDays": 0,
    "cross": null,
@@ -164998,14 +164999,14 @@
    "trendMethod": "pivot",
    "cycleHalfDays": 7,
    "rsi": 74.0,
-   "atr": 25.6027,
+   "atr": 25.6056,
    "atrPct": 5.54,
-   "high52w": 461.73,
+   "high52w": 461.91,
    "drawdownPct": 0.0,
    "macroDriven": null,
    "topLong": 295.3166,
    "bottomLong": 258.3975,
-   "pctInRangeLong": 550.8,
+   "pctInRangeLong": 551.2,
    "trendLong": "up",
    "longRangeAvailable": true,
    "longTermLow": false,
@@ -165028,7 +165029,7 @@
      "ok": true,
      "note": "🟢 底確認(20日線上・上向き)"
     },
-    "scorePrev": 23,
+    "scorePrev": 9,
     "streaks": {
      "65": 0,
      "80": 0,
@@ -165039,10 +165040,10 @@
    "momentum": {
     "signal": "none",
     "note": " [hold銘柄: 短期動向の参考表示のみ]",
-    "relStrength3m": 42.6,
+    "relStrength3m": 42.7,
     "breakoutHigh": 419.91,
     "volConfirmed": true,
-    "trailStop": 397.7233,
+    "trailStop": 397.896,
     "atrPct": 5.54,
     "momState": "WAIT",
     "momStateLabel": "⚪ 待機(モメンタム対象外)",
@@ -166155,7 +166156,7 @@
     },
     {
      "d": "2026-12-03",
-     "c": 461.73
+     "c": 461.91
     }
    ],
    "quality": {
@@ -166869,20 +166870,20 @@
     },
     {
      "d": "2026-12-03",
-     "c": 262.390015
+     "c": 262.459991
     }
    ],
    "state": "SUPER_BUY",
-   "price": 262.39,
+   "price": 262.46,
    "top": 256.6769,
    "bottom": 233.8892,
    "band": 0.6836,
-   "pctInRange": 125.1,
-   "distToBottomPct": 12.19,
-   "distToTopPct": -2.18,
-   "smaShort": 248.1175,
-   "smaLong": 243.0202,
-   "smaTrend": 239.7086,
+   "pctInRange": 125.4,
+   "distToBottomPct": 12.22,
+   "distToTopPct": -2.2,
+   "smaShort": 248.121,
+   "smaLong": 243.0216,
+   "smaTrend": 239.709,
    "trend": "down",
    "trend200DownDays": 0,
    "cross": "golden",
@@ -166894,11 +166895,11 @@
    "atr": 9.5319,
    "atrPct": 3.63,
    "high52w": 280.82,
-   "drawdownPct": 6.6,
+   "drawdownPct": 6.5,
    "macroDriven": null,
    "topLong": 229.0956,
    "bottomLong": 208.2259,
-   "pctInRangeLong": 259.5,
+   "pctInRangeLong": 259.9,
    "trendLong": "up",
    "longRangeAvailable": true,
    "longTermLow": false,
@@ -166922,7 +166923,7 @@
      "ok": true,
      "note": "🟢 底確認(20日線上・上向き)"
     },
-    "scorePrev": 18,
+    "scorePrev": 24,
     "streaks": {
      "65": 0,
      "80": 0,
@@ -166933,10 +166934,10 @@
    "momentum": {
     "signal": "none",
     "note": " [hold銘柄: 短期動向の参考表示のみ]",
-    "relStrength3m": 2.6,
+    "relStrength3m": 2.7,
     "breakoutHigh": 263.46,
     "volConfirmed": false,
-    "trailStop": 238.5603,
+    "trailStop": 238.6302,
     "atrPct": 3.63,
     "momState": "HOLD",
     "momStateLabel": "🟡 保有継続(新規は押し目待ち)",
@@ -168049,7 +168050,7 @@
     },
     {
      "d": "2026-12-03",
-     "c": 262.39
+     "c": 262.46
     }
    ],
    "quality": {
@@ -168760,20 +168761,20 @@
     },
     {
      "d": "2026-12-03",
-     "c": 97.355003
+     "c": 97.379997
     }
    ],
    "state": "BUY",
-   "price": 97.355,
+   "price": 97.38,
    "top": 159.4402,
    "bottom": 129.1092,
    "band": 0.9099,
-   "pctInRange": -104.7,
-   "distToBottomPct": -24.59,
-   "distToTopPct": 63.77,
-   "smaShort": 116.5728,
-   "smaLong": 150.6793,
-   "smaTrend": 170.2348,
+   "pctInRange": -104.6,
+   "distToBottomPct": -24.58,
+   "distToTopPct": 63.73,
+   "smaShort": 116.574,
+   "smaLong": 150.6798,
+   "smaTrend": 170.235,
    "trend": "down",
    "trend200DownDays": 60,
    "cross": null,
@@ -168783,13 +168784,13 @@
    "cycleHalfDays": 7,
    "rsi": 30.1,
    "atr": 8.5725,
-   "atrPct": 8.81,
+   "atrPct": 8.8,
    "high52w": 277.36,
    "drawdownPct": 64.9,
    "macroDriven": true,
    "topLong": 296.063,
    "bottomLong": 236.2212,
-   "pctInRangeLong": -232.1,
+   "pctInRangeLong": -232.0,
    "trendLong": "up",
    "longRangeAvailable": true,
    "longTermLow": true,
@@ -168817,7 +168818,7 @@
      "ok": false,
      "note": "🩸 底未確認(20日線下または下向き=下落継続の可能性)"
     },
-    "scorePrev": 72,
+    "scorePrev": 97,
     "streaks": {
      "65": 18,
      "80": 1,
@@ -168831,8 +168832,8 @@
     "relStrength3m": -43.2,
     "breakoutHigh": 199.21,
     "volConfirmed": true,
-    "trailStop": 75.9238,
-    "atrPct": 8.81,
+    "trailStop": 75.9487,
+    "atrPct": 8.8,
     "momState": "EXIT",
     "momStateLabel": "🔴 売り場(手仕舞い検討)",
     "momEmoji": "🔴",
@@ -169944,7 +169945,7 @@
     },
     {
      "d": "2026-12-03",
-     "c": 97.355
+     "c": 97.38
     }
    ],
    "quality": {
@@ -170648,20 +170649,20 @@
     },
     {
      "d": "2026-12-03",
-     "c": 175.184998
+     "c": 175.149994
     }
    ],
    "state": "SELL",
-   "price": 175.185,
+   "price": 175.15,
    "top": 157.5227,
    "bottom": 151.144,
    "band": 0.1914,
-   "pctInRange": 376.9,
-   "distToBottomPct": 15.91,
-   "distToTopPct": -10.08,
-   "smaShort": 170.4938,
-   "smaLong": 160.9887,
-   "smaTrend": 150.8058,
+   "pctInRange": 376.3,
+   "distToBottomPct": 15.88,
+   "distToTopPct": -10.06,
+   "smaShort": 170.492,
+   "smaLong": 160.988,
+   "smaTrend": 150.8057,
    "trend": "up",
    "trend200DownDays": 0,
    "cross": null,
@@ -170669,15 +170670,15 @@
    "brokeBelowRecently": true,
    "trendMethod": "pivot",
    "cycleHalfDays": 5,
-   "rsi": 68.3,
-   "atr": 2.8271,
-   "atrPct": 1.61,
-   "high52w": 175.185,
+   "rsi": 68.2,
+   "atr": 2.831,
+   "atrPct": 1.62,
+   "high52w": 175.15,
    "drawdownPct": 0.0,
    "macroDriven": null,
    "topLong": 159.3328,
    "bottomLong": 152.153,
-   "pctInRangeLong": 320.8,
+   "pctInRangeLong": 320.3,
    "trendLong": "up",
    "longRangeAvailable": true,
    "longTermLow": false,
@@ -170714,8 +170715,8 @@
     "relStrength3m": 23.7,
     "breakoutHigh": 174.32,
     "volConfirmed": false,
-    "trailStop": 168.1172,
-    "atrPct": 1.61,
+    "trailStop": 168.0725,
+    "atrPct": 1.62,
     "momState": "HOLD",
     "momStateLabel": "🟡 保有継続(新規は押し目待ち)",
     "momEmoji": "🟡",
@@ -171827,7 +171828,7 @@
     },
     {
      "d": "2026-12-03",
-     "c": 175.185
+     "c": 175.15
     }
    ],
    "quality": {
@@ -172542,20 +172543,20 @@
     },
     {
      "d": "2026-12-03",
-     "c": 94.945
+     "c": 94.849998
     }
    ],
    "state": "UP",
-   "price": 94.945,
+   "price": 94.85,
    "top": 97.6494,
    "bottom": 91.6338,
    "band": 0.1805,
-   "pctInRange": 55.0,
-   "distToBottomPct": 3.61,
-   "distToTopPct": 2.85,
-   "smaShort": 96.7988,
-   "smaLong": 93.0443,
-   "smaTrend": 84.5779,
+   "pctInRange": 53.5,
+   "distToBottomPct": 3.51,
+   "distToTopPct": 2.95,
+   "smaShort": 96.794,
+   "smaLong": 93.0424,
+   "smaTrend": 84.5775,
    "trend": "up",
    "trend200DownDays": 0,
    "cross": null,
@@ -172563,15 +172564,15 @@
    "brokeBelowRecently": true,
    "trendMethod": "pivot",
    "cycleHalfDays": 9,
-   "rsi": 47.8,
+   "rsi": 47.4,
    "atr": 1.7829,
    "atrPct": 1.88,
    "high52w": 99.48,
-   "drawdownPct": 4.6,
+   "drawdownPct": 4.7,
    "macroDriven": null,
    "topLong": 82.0147,
    "bottomLong": 77.8299,
-   "pctInRangeLong": 409.0,
+   "pctInRangeLong": 406.7,
    "trendLong": "up",
    "longRangeAvailable": true,
    "longTermLow": false,
@@ -172582,7 +172583,7 @@
    "side": "none",
    "actionable": false,
    "value": {
-    "score": 21,
+    "score": 22,
     "tier": "none",
     "tierLabel": "-",
     "factors": [
@@ -172594,7 +172595,7 @@
      "ok": false,
      "note": "🩸 底未確認(20日線下または下向き=下落継続の可能性)"
     },
-    "scorePrev": 19,
+    "scorePrev": 21,
     "streaks": {
      "65": 0,
      "80": 0,
@@ -172605,10 +172606,10 @@
    "momentum": {
     "signal": "none",
     "note": " [hold銘柄: 短期動向の参考表示のみ]",
-    "relStrength3m": 11.9,
+    "relStrength3m": 11.7,
     "breakoutHigh": 99.48,
     "volConfirmed": false,
-    "trailStop": 90.4877,
+    "trailStop": 90.3927,
     "atrPct": 1.88,
     "momState": "HOLD",
     "momStateLabel": "🟡 保有継続(新規は押し目待ち)",
@@ -172632,7 +172633,7 @@
     "note": ""
    },
    "rec": {
-    "score": 21,
+    "score": 22,
     "stars": 2,
     "level": "-",
     "action": "hold",
@@ -173721,7 +173722,7 @@
     },
     {
      "d": "2026-12-03",
-     "c": 94.945
+     "c": 94.85
     }
    ],
    "quality": {
@@ -174436,20 +174437,20 @@
     },
     {
      "d": "2026-12-03",
-     "c": 126.050003
+     "c": 126.040001
     }
    ],
    "state": "SELL",
-   "price": 126.05,
+   "price": 126.04,
    "top": 113.7209,
    "bottom": 109.5303,
    "band": 0.1257,
-   "pctInRange": 394.2,
-   "distToBottomPct": 15.08,
-   "distToTopPct": -9.78,
-   "smaShort": 127.9355,
-   "smaLong": 120.0602,
-   "smaTrend": 118.983,
+   "pctInRange": 394.0,
+   "distToBottomPct": 15.07,
+   "distToTopPct": -9.77,
+   "smaShort": 127.935,
+   "smaLong": 120.06,
+   "smaTrend": 118.9829,
    "trend": "up",
    "trend200DownDays": 2,
    "cross": null,
@@ -174465,7 +174466,7 @@
    "macroDriven": null,
    "topLong": 126.223,
    "bottomLong": 121.0734,
-   "pctInRangeLong": 96.6,
+   "pctInRangeLong": 96.4,
    "trendLong": "up",
    "longRangeAvailable": true,
    "longTermLow": false,
@@ -174489,7 +174490,7 @@
      "ok": false,
      "note": "🩸 底未確認(20日線下または下向き=下落継続の可能性)"
     },
-    "scorePrev": 0,
+    "scorePrev": 1,
     "streaks": {
      "65": 0,
      "80": 0,
@@ -174503,7 +174504,7 @@
     "relStrength3m": 21.7,
     "breakoutHigh": 133.13,
     "volConfirmed": false,
-    "trailStop": 119.0328,
+    "trailStop": 119.0228,
     "atrPct": 2.23,
     "momState": "HOLD",
     "momStateLabel": "🟡 保有継続(新規は押し目待ち)",
@@ -175616,7 +175617,7 @@
     },
     {
      "d": "2026-12-03",
-     "c": 126.05
+     "c": 126.04
     }
    ],
    "quality": {
@@ -176352,7 +176353,7 @@
    "trendMethod": "pivot",
    "cycleHalfDays": 6,
    "rsi": 59.0,
-   "atr": 9.5819,
+   "atr": 9.5855,
    "atrPct": 1.81,
    "high52w": 546.64,
    "drawdownPct": 3.4,
@@ -176382,7 +176383,7 @@
      "ok": true,
      "note": "🟢 底確認(20日線上・上向き)"
     },
-    "scorePrev": 29,
+    "scorePrev": 25,
     "streaks": {
      "65": 0,
      "80": 0,
@@ -176396,7 +176397,7 @@
     "relStrength3m": 14.6,
     "breakoutHigh": 532.61,
     "volConfirmed": false,
-    "trailStop": 504.1853,
+    "trailStop": 504.1763,
     "atrPct": 1.81,
     "momState": "HOLD",
     "momStateLabel": "🟡 保有継続(新規は押し目待ち)",
@@ -178224,20 +178225,20 @@
     },
     {
      "d": "2026-12-03",
-     "c": 53.895
+     "c": 53.82
     }
    ],
    "state": "BUY",
-   "price": 53.895,
+   "price": 53.82,
    "top": 80.1438,
    "bottom": 63.5757,
    "band": 0.497,
-   "pctInRange": -58.4,
-   "distToBottomPct": -15.23,
-   "distToTopPct": 48.7,
-   "smaShort": 54.2847,
-   "smaLong": 63.0377,
-   "smaTrend": 64.4777,
+   "pctInRange": -58.9,
+   "distToBottomPct": -15.35,
+   "distToTopPct": 48.91,
+   "smaShort": 54.281,
+   "smaLong": 63.0362,
+   "smaTrend": 64.4774,
    "trend": "down",
    "trend200DownDays": 16,
    "cross": null,
@@ -178245,7 +178246,7 @@
    "brokeBelowRecently": true,
    "trendMethod": "pivot",
    "cycleHalfDays": 6,
-   "rsi": 44.6,
+   "rsi": 44.4,
    "atr": 2.7626,
    "atrPct": 5.13,
    "high52w": 79.91,
@@ -178253,7 +178254,7 @@
    "macroDriven": true,
    "topLong": 61.6409,
    "bottomLong": 55.6408,
-   "pctInRangeLong": -29.1,
+   "pctInRangeLong": -30.3,
    "trendLong": "up",
    "longRangeAvailable": true,
    "longTermLow": true,
@@ -178281,7 +178282,7 @@
      "ok": false,
      "note": "🩸 底未確認(20日線下または下向き=下落継続の可能性)"
     },
-    "scorePrev": 63,
+    "scorePrev": 94,
     "streaks": {
      "65": 1,
      "80": 1,
@@ -178292,10 +178293,10 @@
    "momentum": {
     "signal": "none",
     "note": " [hold銘柄: 短期動向の参考表示のみ]",
-    "relStrength3m": -21.8,
+    "relStrength3m": -22.0,
     "breakoutHigh": 73.69,
     "volConfirmed": false,
-    "trailStop": 46.9885,
+    "trailStop": 46.9135,
     "atrPct": 5.13,
     "momState": "WAIT",
     "momStateLabel": "⚪ 待機(モメンタム対象外)",
@@ -178323,10 +178324,10 @@
     "stars": 5,
     "level": "S",
     "action": "buy",
-    "expReturnPct": 48.7,
+    "expReturnPct": 48.91,
     "expDays": 6,
     "expPeriodLabel": "約6営業日",
-    "annualizedPct": 2045.4,
+    "annualizedPct": 2054.2,
     "note": "🔥強い買い"
    },
    "histW": [
@@ -179408,7 +179409,7 @@
     },
     {
      "d": "2026-12-03",
-     "c": 53.895
+     "c": 53.82
     }
    ],
    "quality": {
@@ -180121,20 +180122,20 @@
     },
     {
      "d": "2026-12-03",
-     "c": 212.309998
+     "c": 212.330002
     }
    ],
    "state": "SUPER_SELL",
-   "price": 212.31,
+   "price": 212.33,
    "top": 228.8987,
    "bottom": 210.5166,
    "band": 0.5515,
-   "pctInRange": 9.8,
-   "distToBottomPct": 0.85,
-   "distToTopPct": 7.81,
-   "smaShort": 212.148,
-   "smaLong": 215.7358,
-   "smaTrend": 197.7674,
+   "pctInRange": 9.9,
+   "distToBottomPct": 0.86,
+   "distToTopPct": 7.8,
+   "smaShort": 212.149,
+   "smaLong": 215.7362,
+   "smaTrend": 197.7675,
    "trend": "up",
    "trend200DownDays": 0,
    "cross": "dead",
@@ -180146,11 +180147,11 @@
    "atr": 4.6957,
    "atrPct": 2.21,
    "high52w": 235.52,
-   "drawdownPct": 9.9,
+   "drawdownPct": 9.8,
    "macroDriven": null,
    "topLong": 178.7341,
    "bottomLong": 173.5012,
-   "pctInRangeLong": 741.6,
+   "pctInRangeLong": 742.0,
    "trendLong": "up",
    "longRangeAvailable": true,
    "longTermLow": false,
@@ -180175,7 +180176,7 @@
      "ok": false,
      "note": "🩸 底未確認(20日線下または下向き=下落継続の可能性)"
     },
-    "scorePrev": 13,
+    "scorePrev": 20,
     "streaks": {
      "65": 0,
      "80": 0,
@@ -180189,7 +180190,7 @@
     "relStrength3m": 5.8,
     "breakoutHigh": 235.52,
     "volConfirmed": false,
-    "trailStop": 200.5707,
+    "trailStop": 200.5908,
     "atrPct": 2.21,
     "momState": "EXIT",
     "momStateLabel": "🔴 売り場(手仕舞い検討)",
@@ -181302,7 +181303,7 @@
     },
     {
      "d": "2026-12-03",
-     "c": 212.31
+     "c": 212.33
     }
    ],
    "quality": {
@@ -181376,10 +181377,6 @@
    "tradePolicy": "accumulate",
    "noAlloc": false,
    "history": [
-    {
-     "d": "2026-06-27",
-     "c": 59940.097656
-    },
     {
      "d": "2026-06-28",
      "c": 59532.339844
@@ -182014,36 +182011,40 @@
     },
     {
      "d": "2026-12-03",
-     "c": 52367.738281
+     "c": 52760.890625
+    },
+    {
+     "d": "2026-12-04",
+     "c": 51376.488281
     }
    ],
    "state": "BUY",
-   "price": 52367.7383,
-   "top": 83392.1685,
-   "bottom": 71057.1494,
-   "band": 370.0506,
-   "pctInRange": -151.5,
-   "distToBottomPct": -26.3,
-   "distToTopPct": 59.24,
-   "smaShort": 60774.9439,
-   "smaLong": 71324.6612,
-   "smaTrend": 71182.136,
+   "price": 51376.4883,
+   "top": 83448.633,
+   "bottom": 71068.4612,
+   "band": 371.4052,
+   "pctInRange": -159.1,
+   "distToBottomPct": -27.71,
+   "distToTopPct": 62.43,
+   "smaShort": 60157.0234,
+   "smaLong": 70717.2248,
+   "smaTrend": 71056.2133,
    "trend": "down",
-   "trend200DownDays": 25,
+   "trend200DownDays": 26,
    "cross": null,
    "brokeAboveRecently": true,
    "brokeBelowRecently": true,
    "trendMethod": "pivot",
    "cycleHalfDays": 7,
-   "rsi": 17.8,
-   "atr": 3132.4471,
-   "atrPct": 5.98,
+   "rsi": 16.8,
+   "atr": 3160.9089,
+   "atrPct": 6.15,
    "high52w": 86602.9141,
-   "drawdownPct": 39.5,
+   "drawdownPct": 40.7,
    "macroDriven": false,
-   "topLong": 106508.5547,
-   "bottomLong": 93491.3898,
-   "pctInRangeLong": -315.9,
+   "topLong": 106556.523,
+   "bottomLong": 93096.8052,
+   "pctInRangeLong": -310.0,
    "trendLong": "up",
    "longRangeAvailable": true,
    "longTermLow": true,
@@ -182060,8 +182061,8 @@
     "factors": [
      "1年レンジ下限圏(0%位置) +25",
      "5年レンジ下段(0%位置) +20",
-     "高値-40%の暴落水準 +20",
-     "RSI18 売られ過ぎ +15",
+     "高値-41%の暴落水準 +20",
+     "RSI17 売られ過ぎ +15",
      "個別要因の下落の疑い(falling knife) -15",
      "5年トレンド上向き +6",
      "買い場帯 +5",
@@ -182073,11 +182074,11 @@
     },
     "scorePrev": 81,
     "streaks": {
-     "65": 28,
-     "80": 2,
+     "65": 29,
+     "80": 3,
      "90": 0
     },
-    "streakBar": "2026-12-03"
+    "streakBar": "2026-12-04"
    },
    "momentum": {
     "signal": "none",
@@ -182094,10 +182095,10 @@
     "stars": 5,
     "level": "A",
     "action": "buy",
-    "expReturnPct": 59.24,
+    "expReturnPct": 62.43,
     "expDays": 7,
     "expPeriodLabel": "約7営業日",
-    "annualizedPct": 2132.6,
+    "annualizedPct": 2247.5,
     "note": "🟦購入検討"
    },
    "histW": [
@@ -183178,8 +183179,8 @@
      "c": 59959.4844
     },
     {
-     "d": "2026-12-03",
-     "c": 52367.7383
+     "d": "2026-12-04",
+     "c": 51376.4883
     }
    ]
   },
@@ -183195,10 +183196,6 @@
    "tradePolicy": "accumulate",
    "noAlloc": false,
    "history": [
-    {
-     "d": "2026-06-27",
-     "c": 1571.588257
-    },
     {
      "d": "2026-06-28",
      "c": 1570.361206
@@ -183833,36 +183830,40 @@
     },
     {
      "d": "2026-12-03",
-     "c": 1612.560059
+     "c": 1610.954956
+    },
+    {
+     "d": "2026-12-04",
+     "c": 1573.660034
     }
    ],
    "state": "BUY",
-   "price": 1612.5601,
-   "top": 2569.3242,
-   "bottom": 1966.9255,
-   "band": 18.072,
-   "pctInRange": -58.8,
-   "distToBottomPct": -18.02,
-   "distToTopPct": 59.33,
-   "smaShort": 1705.4296,
-   "smaLong": 2050.9507,
-   "smaTrend": 2088.9314,
+   "price": 1573.66,
+   "top": 2605.4839,
+   "bottom": 1966.9718,
+   "band": 19.1554,
+   "pctInRange": -61.6,
+   "distToBottomPct": -20.0,
+   "distToTopPct": 65.57,
+   "smaShort": 1695.5763,
+   "smaLong": 2033.5822,
+   "smaTrend": 2086.1491,
    "trend": "down",
-   "trend200DownDays": 33,
+   "trend200DownDays": 34,
    "cross": null,
    "brokeAboveRecently": true,
    "brokeBelowRecently": true,
    "trendMethod": "pivot",
    "cycleHalfDays": 7,
-   "rsi": 26.5,
-   "atr": 97.7351,
-   "atrPct": 6.06,
+   "rsi": 24.2,
+   "atr": 97.5542,
+   "atrPct": 6.2,
    "high52w": 2776.4683,
-   "drawdownPct": 41.9,
-   "macroDriven": false,
-   "topLong": 2959.7502,
-   "bottomLong": 2531.1342,
-   "pctInRangeLong": -214.3,
+   "drawdownPct": 43.3,
+   "macroDriven": null,
+   "topLong": 2959.8929,
+   "bottomLong": 2513.0081,
+   "pctInRangeLong": -210.2,
    "trendLong": "up",
    "longRangeAvailable": true,
    "longTermLow": true,
@@ -183873,15 +183874,14 @@
    "side": "buy",
    "actionable": true,
    "value": {
-    "score": 81,
-    "tier": "strong",
-    "tierLabel": "🔥強い買い",
+    "score": 96,
+    "tier": "absolute",
+    "tierLabel": "🚨絶対的買い場",
     "factors": [
      "1年レンジ下限圏(0%位置) +25",
      "5年レンジ下段(0%位置) +20",
-     "高値-42%の暴落水準 +20",
-     "RSI26 売られ過ぎ +15",
-     "個別要因の下落の疑い(falling knife) -15",
+     "高値-43%の暴落水準 +20",
+     "RSI24 売られ過ぎ +15",
      "5年トレンド上向き +6",
      "買い場帯 +5",
      "半減期サイクル: 底形成ウィンドウ +5"
@@ -183890,13 +183890,13 @@
      "ok": false,
      "note": "🩸 底未確認(20日線下または下向き=下落継続の可能性)"
     },
-    "scorePrev": 74,
+    "scorePrev": 81,
     "streaks": {
-     "65": 28,
-     "80": 1,
-     "90": 0
+     "65": 29,
+     "80": 2,
+     "90": 1
     },
-    "streakBar": "2026-12-03"
+    "streakBar": "2026-12-04"
    },
    "momentum": {
     "signal": "none",
@@ -183909,15 +183909,15 @@
     "note": "5年チャネル下抜け+200日線が下向き継続。前提(テーゼ)の再検証を推奨"
    },
    "rec": {
-    "score": 81,
+    "score": 96,
     "stars": 5,
-    "level": "A",
+    "level": "S",
     "action": "buy",
-    "expReturnPct": 59.33,
+    "expReturnPct": 65.57,
     "expDays": 7,
     "expPeriodLabel": "約7営業日",
-    "annualizedPct": 2135.9,
-    "note": "🟦購入検討"
+    "annualizedPct": 2360.5,
+    "note": "🚨絶対的買い場"
    },
    "histW": [
     {
@@ -184997,8 +184997,8 @@
      "c": 1654.6525
     },
     {
-     "d": "2026-12-03",
-     "c": 1612.5601
+     "d": "2026-12-04",
+     "c": 1573.66
     }
    ]
   },
@@ -185014,10 +185014,6 @@
    "tradePolicy": "accumulate",
    "noAlloc": false,
    "history": [
-    {
-     "d": "2026-04-17",
-     "c": 4879.600098
-    },
     {
      "d": "2026-04-20",
      "c": 4828.799805
@@ -185652,36 +185648,40 @@
     },
     {
      "d": "2026-12-03",
-     "c": 3772.0
+     "c": 3770.899902
+    },
+    {
+     "d": "2026-12-04",
+     "c": 3667.100098
     }
    ],
    "state": "BUY",
-   "price": 3772.0,
-   "top": 4030.5156,
-   "bottom": 3807.589,
-   "band": 6.6878,
-   "pctInRange": -16.0,
-   "distToBottomPct": -0.93,
-   "distToTopPct": 6.85,
-   "smaShort": 3794.945,
-   "smaLong": 3994.026,
-   "smaTrend": 4389.855,
+   "price": 3667.1001,
+   "top": 4025.7054,
+   "bottom": 3803.4676,
+   "band": 6.6671,
+   "pctInRange": -61.4,
+   "distToBottomPct": -3.59,
+   "distToTopPct": 9.78,
+   "smaShort": 3772.57,
+   "smaLong": 3981.386,
+   "smaTrend": 4383.198,
    "trend": "down",
-   "trend200DownDays": 46,
+   "trend200DownDays": 47,
    "cross": null,
    "brokeAboveRecently": true,
    "brokeBelowRecently": true,
    "trendMethod": "pivot",
    "cycleHalfDays": 7,
-   "rsi": 47.0,
-   "atr": 113.8659,
-   "atrPct": 3.02,
+   "rsi": 41.7,
+   "atr": 114.6464,
+   "atrPct": 3.13,
    "high52w": 5318.3999,
-   "drawdownPct": 29.1,
-   "macroDriven": true,
-   "topLong": 4634.2685,
-   "bottomLong": 4272.6516,
-   "pctInRangeLong": -138.4,
+   "drawdownPct": 31.0,
+   "macroDriven": null,
+   "topLong": 4637.0802,
+   "bottomLong": 4275.1005,
+   "pctInRangeLong": -168.0,
    "trendLong": "up",
    "longRangeAvailable": true,
    "longTermLow": true,
@@ -185692,14 +185692,13 @@
    "side": "buy",
    "actionable": true,
    "value": {
-    "score": 80,
-    "tier": "strong",
-    "tierLabel": "🔥強い買い",
+    "score": 76,
+    "tier": "consider",
+    "tierLabel": "🟦購入検討",
     "factors": [
      "1年レンジ下限圏(0%位置) +25",
      "5年レンジ下段(0%位置) +20",
-     "高値-29% +14",
-     "マクロ要因の下落(Value好機) +10",
+     "高値-31%の暴落水準 +20",
      "5年トレンド上向き +6",
      "買い場帯 +5"
     ],
@@ -185707,13 +185706,13 @@
      "ok": false,
      "note": "🩸 底未確認(20日線下または下向き=下落継続の可能性)"
     },
-    "scorePrev": 76,
+    "scorePrev": 80,
     "streaks": {
-     "65": 17,
-     "80": 1,
+     "65": 18,
+     "80": 0,
      "90": 0
     },
-    "streakBar": "2026-12-03"
+    "streakBar": "2026-12-04"
    },
    "momentum": {
     "signal": "none",
@@ -185726,15 +185725,15 @@
     "note": "5年チャネル下抜け+200日線が下向き継続。前提(テーゼ)の再検証を推奨"
    },
    "rec": {
-    "score": 80,
-    "stars": 5,
-    "level": "A",
+    "score": 76,
+    "stars": 4,
+    "level": "B",
     "action": "buy",
-    "expReturnPct": 6.85,
+    "expReturnPct": 9.78,
     "expDays": 7,
     "expPeriodLabel": "約7営業日",
-    "annualizedPct": 246.6,
-    "note": "🔥強い買い"
+    "annualizedPct": 352.1,
+    "note": "🟦購入検討"
    },
    "histW": [
     {
@@ -186814,8 +186813,8 @@
      "c": 3639.6001
     },
     {
-     "d": "2026-12-03",
-     "c": 3772.0
+     "d": "2026-12-04",
+     "c": 3667.1001
     }
    ]
   },
@@ -186831,10 +186830,6 @@
    "tradePolicy": "accumulate",
    "noAlloc": false,
    "history": [
-    {
-     "d": "2026-04-17",
-     "c": 81.737999
-    },
     {
      "d": "2026-04-20",
      "c": 79.950996
@@ -187469,36 +187464,40 @@
     },
     {
      "d": "2026-12-03",
-     "c": 46.279999
+     "c": 45.925999
+    },
+    {
+     "d": "2026-12-04",
+     "c": 43.5
     }
    ],
    "state": "BUY",
-   "price": 46.28,
-   "top": 47.5735,
-   "bottom": 47.5303,
-   "band": 0.0013,
-   "pctInRange": -2896.9,
-   "distToBottomPct": -2.63,
-   "distToTopPct": 2.79,
-   "smaShort": 46.3184,
-   "smaLong": 52.8653,
-   "smaTrend": 66.091,
+   "price": 43.5,
+   "top": 47.3867,
+   "bottom": 47.3265,
+   "band": 0.0018,
+   "pctInRange": -6363.4,
+   "distToBottomPct": -8.09,
+   "distToTopPct": 8.93,
+   "smaShort": 45.8641,
+   "smaLong": 52.459,
+   "smaTrend": 65.9189,
    "trend": "down",
-   "trend200DownDays": 44,
+   "trend200DownDays": 45,
    "cross": null,
    "brokeAboveRecently": true,
    "brokeBelowRecently": true,
    "trendMethod": "pivot",
    "cycleHalfDays": 7,
-   "rsi": 46.5,
-   "atr": 1.9349,
-   "atrPct": 4.18,
+   "rsi": 40.2,
+   "atr": 1.9952,
+   "atrPct": 4.59,
    "high52w": 115.08,
-   "drawdownPct": 59.8,
-   "macroDriven": true,
-   "topLong": 64.8752,
-   "bottomLong": 55.1268,
-   "pctInRangeLong": -90.8,
+   "drawdownPct": 62.2,
+   "macroDriven": false,
+   "topLong": 64.9199,
+   "bottomLong": 55.1621,
+   "pctInRangeLong": -119.5,
    "trendLong": "up",
    "longRangeAvailable": true,
    "longTermLow": true,
@@ -187509,14 +187508,14 @@
    "side": "buy",
    "actionable": true,
    "value": {
-    "score": 86,
-    "tier": "strong",
-    "tierLabel": "🔥強い買い",
+    "score": 61,
+    "tier": "watch",
+    "tierLabel": "👀監視",
     "factors": [
      "1年レンジ下限圏(0%位置) +25",
      "5年レンジ下段(0%位置) +20",
-     "高値-60%の暴落水準 +20",
-     "マクロ要因の下落(Value好機) +10",
+     "高値-62%の暴落水準 +20",
+     "個別要因の下落の疑い(falling knife) -15",
      "5年トレンド上向き +6",
      "買い場帯 +5"
     ],
@@ -187524,13 +187523,13 @@
      "ok": false,
      "note": "🩸 底未確認(20日線下または下向き=下落継続の可能性)"
     },
-    "scorePrev": 76,
+    "scorePrev": 86,
     "streaks": {
-     "65": 17,
-     "80": 1,
+     "65": 0,
+     "80": 0,
      "90": 0
     },
-    "streakBar": "2026-12-03"
+    "streakBar": "2026-12-04"
    },
    "momentum": {
     "signal": "none",
@@ -187543,15 +187542,15 @@
     "note": "5年チャネル下抜け+200日線が下向き継続。前提(テーゼ)の再検証を推奨"
    },
    "rec": {
-    "score": 86,
-    "stars": 5,
-    "level": "A",
-    "action": "buy",
-    "expReturnPct": 2.79,
-    "expDays": 7,
-    "expPeriodLabel": "約7営業日",
-    "annualizedPct": 100.4,
-    "note": "🔥強い買い"
+    "score": 61,
+    "stars": 4,
+    "level": "C",
+    "action": "hold",
+    "expReturnPct": null,
+    "expDays": null,
+    "expPeriodLabel": null,
+    "annualizedPct": null,
+    "note": ""
    },
    "histW": [
     {
@@ -188631,8 +188630,8 @@
      "c": 43.167
     },
     {
-     "d": "2026-12-03",
-     "c": 46.28
+     "d": "2026-12-04",
+     "c": 43.5
     }
    ]
   }
@@ -188665,7 +188664,7 @@
    },
    "lockupDays": 180,
    "phaseLabel": "S-1機密提出済",
-   "daysToListing": -49,
+   "daysToListing": -50,
    "beneficiaries": [
     {
      "ticker": "GOOGL",
@@ -188676,7 +188675,7 @@
      "emoji": "🟦",
      "valueTier": "🟦購入検討",
      "valueScore": 78,
-     "price": 291.55,
+     "price": 291.71,
      "inWatchlist": true
     },
     {
@@ -188688,7 +188687,7 @@
      "emoji": "🟢",
      "valueTier": "-",
      "valueScore": 35,
-     "price": 258.66,
+     "price": 258.78,
      "inWatchlist": true
     },
     {
@@ -188700,7 +188699,7 @@
      "emoji": "🟦",
      "valueTier": "🚨絶対的買い場",
      "valueScore": 96,
-     "price": 150.475,
+     "price": 150.57,
      "inWatchlist": true
     },
     {
@@ -188711,8 +188710,8 @@
      "state": "買い場",
      "emoji": "🟦",
      "valueTier": "🟦購入検討",
-     "valueScore": 76,
-     "price": 375.09,
+     "valueScore": 65,
+     "price": 376.05,
      "inWatchlist": true
     },
     {
@@ -188724,7 +188723,7 @@
      "emoji": "🟦",
      "valueTier": "🟦購入検討",
      "valueScore": 67,
-     "price": 343.46,
+     "price": 344.08,
      "inWatchlist": true
     },
     {
@@ -188736,7 +188735,7 @@
      "emoji": "🟦",
      "valueTier": "🔥強い買い",
      "valueScore": 84,
-     "price": 205.77,
+     "price": 205.54,
      "inWatchlist": true
     },
     {
@@ -188747,15 +188746,15 @@
      "state": "下落中",
      "emoji": "🔻",
      "valueTier": "-",
-     "valueScore": 27,
-     "price": 200.76,
+     "valueScore": 26,
+     "price": 201.15,
      "inWatchlist": true
     }
    ],
    "alerts": [
     "GOOGL: 🟦購入検討(スコア78) — イベント仕込み好機",
     "NVDA: 🚨絶対的買い場(スコア96) — イベント仕込み好機",
-    "TSM: 🟦購入検討(スコア76) — イベント仕込み好機",
+    "TSM: 🟦購入検討(スコア65) — イベント仕込み好機",
     "AVGO: 🟦購入検討(スコア67) — イベント仕込み好機",
     "VRT: 🔥強い買い(スコア84) — イベント仕込み好機"
    ]
@@ -188787,7 +188786,7 @@
    },
    "lockupDays": 180,
    "phaseLabel": "S-1機密提出済",
-   "daysToListing": 118,
+   "daysToListing": 117,
    "beneficiaries": [
     {
      "ticker": "MSFT",
@@ -188798,7 +188797,7 @@
      "emoji": "⭐🔴",
      "valueTier": "🔥強い買い",
      "valueScore": 83,
-     "price": 467.0,
+     "price": 467.11,
      "inWatchlist": true
     },
     {
@@ -188824,7 +188823,7 @@
      "emoji": "🟦",
      "valueTier": "🚨絶対的買い場",
      "valueScore": 96,
-     "price": 150.475,
+     "price": 150.57,
      "inWatchlist": true
     },
     {
@@ -188836,7 +188835,7 @@
      "emoji": "🟦",
      "valueTier": "🟦購入検討",
      "valueScore": 67,
-     "price": 343.46,
+     "price": 344.08,
      "inWatchlist": true
     },
     {
@@ -188848,7 +188847,7 @@
      "emoji": "🟦",
      "valueTier": "🔥強い買い",
      "valueScore": 84,
-     "price": 205.77,
+     "price": 205.54,
      "inWatchlist": true
     }
    ],
@@ -188861,13 +188860,6 @@
   }
  ],
  "alerts": [
-  {
-   "type": "THESIS_REVIEW",
-   "ticker": "GOOGL",
-   "priority": 2,
-   "title": "🧐 GOOGL テーゼ見直し(新規)",
-   "detail": "5年チャネル下抜け+200日線が下向き継続。前提(テーゼ)の再検証を推奨"
-  },
   {
    "type": "BUY_ABSOLUTE",
    "ticker": "NVDA",
@@ -188897,6 +188889,20 @@
    "detail": "🩸 底未確認(20日線下または下向き=下落継続の可能性) / 1年レンジ下限圏(0%位置) +25 / 5年レンジ下段(0%位置) +20 / 高値-33%の暴落水準 +20"
   },
   {
+   "type": "BUY_STRONG",
+   "ticker": "btc",
+   "priority": 2,
+   "title": "🔥 btc 強い買い (スコア81) ✅確定(3日連続) 🩸",
+   "detail": "🩸 底未確認(20日線下または下向き=下落継続の可能性) / 1年レンジ下限圏(0%位置) +25 / 5年レンジ下段(0%位置) +20"
+  },
+  {
+   "type": "BUY_ABSOLUTE",
+   "ticker": "eth",
+   "priority": 2,
+   "title": "🚨 eth 絶対的買い場 (スコア96) ⏳速報(1/3日) 🩸",
+   "detail": "🩸 底未確認(20日線下または下向き=下落継続の可能性) / 1年レンジ下限圏(0%位置) +25 / 5年レンジ下段(0%位置) +20 / 高値-43%の暴落水準 +20"
+  },
+  {
    "type": "IPO_EVENT",
    "ticker": "Anthropic IPO",
    "priority": 2,
@@ -188915,7 +188921,7 @@
    "ticker": "Anthropic IPO",
    "priority": 2,
    "title": "🔔 Anthropic IPO",
-   "detail": "TSM: 🟦購入検討(スコア76) — イベント仕込み好機"
+   "detail": "TSM: 🟦購入検討(スコア65) — イベント仕込み好機"
   },
   {
    "type": "IPO_EVENT",
@@ -188991,8 +188997,8 @@
    "type": "BUY_CONSIDER",
    "ticker": "TSM",
    "priority": 3,
-   "title": "🟦 TSM 購入検討 (スコア76)",
-   "detail": "1年レンジ下限圏(0%位置) +25 / 高値-23% +14 / マクロ要因の下落(Value好機) +10"
+   "title": "🟦 TSM 購入検討 (スコア65)",
+   "detail": "1年レンジ下限圏(0%位置) +25 / 高値-23% +14 / 5年トレンド上向き +6"
   },
   {
    "type": "BUY_STRONG",
@@ -189030,11 +189036,11 @@
    "detail": "🩸 底未確認(20日線下または下向き=下落継続の可能性) / 1年レンジ下限圏(0%位置) +25 / 5年レンジ下段(0%位置) +20"
   },
   {
-   "type": "BUY_CONSIDER",
+   "type": "BUY_STRONG",
    "ticker": "CCJ",
    "priority": 3,
-   "title": "🟦 CCJ 購入検討 (スコア73)",
-   "detail": "1年レンジ下限圏(0%位置) +25 / 5年レンジ下段(0%位置) +20 / 高値-49%の暴落水準 +20"
+   "title": "🔥 CCJ 強い買い (スコア83) ⏳速報(1/3日) 🩸",
+   "detail": "🩸 底未確認(20日線下または下向き=下落継続の可能性) / 1年レンジ下限圏(0%位置) +25 / 5年レンジ下段(0%位置) +20"
   },
   {
    "type": "TRIM",
@@ -189093,45 +189099,24 @@
    "detail": "🩸 底未確認(20日線下または下向き=下落継続の可能性) / 1年レンジ下限圏(0%位置) +25 / 5年レンジ下段(0%位置) +20"
   },
   {
-   "type": "BUY_STRONG",
-   "ticker": "btc",
-   "priority": 3,
-   "title": "🔥 btc 強い買い (スコア81) ⏳速報(2/3日) 🩸",
-   "detail": "🩸 底未確認(20日線下または下向き=下落継続の可能性) / 1年レンジ下限圏(0%位置) +25 / 5年レンジ下段(0%位置) +20"
-  },
-  {
-   "type": "BUY_STRONG",
-   "ticker": "eth",
-   "priority": 3,
-   "title": "🔥 eth 強い買い (スコア81) ⏳速報(1/3日) 🩸",
-   "detail": "🩸 底未確認(20日線下または下向き=下落継続の可能性) / 1年レンジ下限圏(0%位置) +25 / 5年レンジ下段(0%位置) +20"
-  },
-  {
-   "type": "BUY_STRONG",
+   "type": "BUY_CONSIDER",
    "ticker": "gold",
    "priority": 3,
-   "title": "🔥 gold 強い買い (スコア80) ⏳速報(1/3日) 🩸",
-   "detail": "🩸 底未確認(20日線下または下向き=下落継続の可能性) / 1年レンジ下限圏(0%位置) +25 / 5年レンジ下段(0%位置) +20"
-  },
-  {
-   "type": "BUY_STRONG",
-   "ticker": "silver",
-   "priority": 3,
-   "title": "🔥 silver 強い買い (スコア86) ⏳速報(1/3日) 🩸",
-   "detail": "🩸 底未確認(20日線下または下向き=下落継続の可能性) / 1年レンジ下限圏(0%位置) +25 / 5年レンジ下段(0%位置) +20"
+   "title": "🟦 gold 購入検討 (スコア76)",
+   "detail": "1年レンジ下限圏(0%位置) +25 / 5年レンジ下段(0%位置) +20 / 高値-31%の暴落水準 +20"
   },
   {
    "type": "MACRO_EVENT",
    "ticker": "雇用統計",
    "priority": 2,
-   "title": "👷 雇用統計まであと1日(2026-12-04)",
+   "title": "👷 雇用統計まであと0日(2026-12-04)",
    "detail": "毎月第1金曜(米東部8:30)。強すぎる雇用=利下げ観測後退=グロース逆風、弱すぎ=景気後退懸念。どちらに転んでもボラが出るため、前日までにtrade銘柄の損切りラインを確認…"
   }
  ],
  "plannerWeights": {
   "AAPL": 0.81,
   "MSFT": 0.64,
-  "GOOGL": 2.11,
+  "GOOGL": 2.12,
   "AMZN": 1.28,
   "AVGO": 2.03,
   "NVDA": 2.63,
@@ -189141,25 +189126,25 @@
   "PLTR": 0.78,
   "IBM": 0.83,
   "ASML": 2.12,
-  "TSM": 2.09,
-  "MRVL": 1.41,
+  "TSM": 2.02,
+  "MRVL": 1.42,
   "CLMB": 0.4,
   "DELL": 0.91,
-  "ADBE": 0.96,
+  "ADBE": 0.97,
   "AMAT": 1.81,
   "LRCX": 1.5,
-  "SNPS": 1.42,
-  "MU": 1.42,
+  "SNPS": 1.43,
+  "MU": 1.43,
   "ARM": 1.19,
-  "IONQ": 0.85,
-  "CEVA": 0.86,
+  "IONQ": 0.86,
+  "CEVA": 0.87,
   "SMH": 0.97,
   "SNDK": 0.94,
   "DRAM": 0.84,
-  "HOOD": 1.19,
-  "XOM": 4.89,
-  "CCJ": 3.98,
-  "CVX": 1.13,
+  "HOOD": 1.2,
+  "XOM": 4.49,
+  "CCJ": 4.46,
+  "CVX": 1.04,
   "LMT": 0.95,
   "RKLB": 2.51,
   "CACI": 1.02,
@@ -189167,9 +189152,9 @@
   "RTX": 1.5,
   "NOC": 1.62,
   "KTOS": 1.81,
-  "ANET": 1.66,
+  "ANET": 1.65,
   "VRT": 2.44,
-  "TLN": 1.19,
+  "TLN": 1.2,
   "CEG": 1.72,
   "GEV": 1.45,
   "VST": 0.83,
@@ -189188,7 +189173,7 @@
   "ISRG": 0.23,
   "AEM": 0.11,
   "XERS": 0.06,
-  "BSX": 0.11,
+  "BSX": 0.12,
   "AXP": 0.11,
   "SPGI": 0.23,
   "BDX": 0.09,
@@ -189238,8 +189223,8 @@
   ],
   "sectors": {
    "情報技術": {
-    "rs63": -5.76,
-    "rs21": -3.2,
+    "rs63": -5.74,
+    "rs21": -3.18,
     "trend": "outflow"
    },
    "コミュニケーション": {
@@ -189248,64 +189233,65 @@
     "trend": "inflow"
    },
    "一般消費財": {
-    "rs63": 8.1,
-    "rs21": 5.07,
+    "rs63": 8.11,
+    "rs21": 5.08,
     "trend": "inflow"
    },
    "生活必需品": {
-    "rs63": 12.0,
-    "rs21": 5.28,
+    "rs63": 11.96,
+    "rs21": 5.24,
     "trend": "inflow"
    },
    "ヘルスケア": {
-    "rs63": 9.78,
-    "rs21": 1.36,
+    "rs63": 9.76,
+    "rs21": 1.34,
     "trend": "neutral"
    },
    "金融": {
-    "rs63": 1.09,
-    "rs21": 1.15,
+    "rs63": 1.06,
+    "rs21": 1.12,
     "trend": "inflow"
    },
    "資本財": {
-    "rs63": 3.16,
-    "rs21": 2.76,
+    "rs63": 3.12,
+    "rs21": 2.72,
     "trend": "inflow"
    },
    "エネルギー": {
-    "rs63": 1.67,
-    "rs21": -3.6,
+    "rs63": 1.64,
+    "rs21": -3.62,
     "trend": "outflow"
    },
    "素材": {
-    "rs63": 3.63,
-    "rs21": 1.43,
+    "rs63": 3.61,
+    "rs21": 1.41,
     "trend": "inflow"
    },
    "公益": {
-    "rs63": 8.15,
-    "rs21": 4.96,
+    "rs63": 8.18,
+    "rs21": 4.99,
     "trend": "inflow"
    },
    "AI・半導体/クラウド": {
-    "rs63": -18.09,
-    "rs21": -6.05,
+    "rs63": -18.15,
+    "rs21": -6.11,
     "trend": "outflow"
    },
    "インデックス": {
-    "rs63": 0.01,
-    "rs21": 0.12,
+    "rs63": 0.02,
+    "rs21": 0.13,
     "trend": "neutral"
    },
    "その他モート": {
-    "rs63": 49.98,
-    "rs21": 38.6,
+    "rs63": 49.99,
+    "rs21": 38.61,
     "trend": "inflow"
    }
   },
   "riskOff": {
-   "score": 20,
+   "score": 40,
    "factors": [
+    "VIX 21(警戒水準)",
     "ディフェンシブ優位(グロースから資金退避)"
    ]
   },
@@ -189317,10 +189303,10 @@
     "timing": "目安: この兆候が2〜3週間継続したら本格シフト(1週間だけの動きは追わない)"
    },
    {
-    "icon": "🟢",
-    "title": "通常運転",
-    "note": "リスクオフ度20/100。シグナル通りの運用で問題なし",
-    "timing": ""
+    "icon": "⚠️",
+    "title": "警戒モード",
+    "note": "リスクオフ度40/100。新規買いのペースを落とし、trade銘柄の利確・損切りラインを厳格運用。戦略キャッシュは使い切らない",
+    "timing": "目安: 2〜4週間かけて緩やかにシフト。悪化が続けばリスクオフ体制へ"
    }
   ],
   "timeline": [],
@@ -189374,8 +189360,8 @@
     "peakPrice": 124753,
     "peakDate": "2025-10-06",
     "peakMonths": 17.6,
-    "currentPrice": 52368,
-    "ddFromPeakPct": -58.0
+    "currentPrice": 51376,
+    "ddFromPeakPct": -58.8
    },
    "action": "現在は半減期+31.5ヶ月。過去3サイクル中3回、底はこの時間帯(+26〜30ヶ月)に出現し、底値から次サイクル天井までの上昇は最小でも約8倍だった(逓減傾向あり: 95→30→7.9倍)。次の天井が過去パターン通りなら推定2029年後半(次半減期+12〜18ヶ月)。→ 段階買い(40/30/30)の実行を検討する歴史的ウィンドウ。ただし標本3回の傾向であり保証ではない"
   },
@@ -189384,7 +189370,7 @@
     "type": "雇用統計",
     "icon": "👷",
     "date": "2026-12-04",
-    "daysTo": 1,
+    "daysTo": 0,
     "phase": "imminent",
     "guide": "毎月第1金曜(米東部8:30)。強すぎる雇用=利下げ観測後退=グロース逆風、弱すぎ=景気後退懸念。どちらに転んでもボラが出るため、前日までにtrade銘柄の損切りラインを確認",
     "approx": false
@@ -189393,7 +189379,7 @@
     "type": "FOMC",
     "icon": "🏛️",
     "date": "2026-12-09",
-    "daysTo": 6,
+    "daysTo": 5,
     "phase": "upcoming",
     "guide": "政策金利決定+会見。金・BTC・グロース株が最も動くイベント。発表2日前〜当日は新規の大口買いを控える。発表直後30分の値動きはダマシが多く、追いかけない。ドットチャート(金利見通し)が想定よりタカ派ならグロース逆風/ハト派なら追い風",
     "approx": false
@@ -189402,7 +189388,7 @@
     "type": "CPI",
     "icon": "📊",
     "date": "2026-12-13",
-    "daysTo": 10,
+    "daysTo": 9,
     "phase": "upcoming",
     "guide": "消費者物価(月中旬・目安)。インフレ再加速→金利高止まり→ハイテクPER圧縮の経路に注意。発表前の新規買いは控えめに、Valueの押し目リストを準備(下振れ時は好機になりやすい)",
     "approx": true
@@ -189411,7 +189397,7 @@
     "type": "雇用統計",
     "icon": "👷",
     "date": "2027-01-01",
-    "daysTo": 29,
+    "daysTo": 28,
     "phase": "upcoming",
     "guide": "毎月第1金曜(米東部8:30)。強すぎる雇用=利下げ観測後退=グロース逆風、弱すぎ=景気後退懸念。どちらに転んでもボラが出るため、前日までにtrade銘柄の損切りラインを確認",
     "approx": false
@@ -189420,7 +189406,7 @@
     "type": "CPI",
     "icon": "📊",
     "date": "2027-01-13",
-    "daysTo": 41,
+    "daysTo": 40,
     "phase": "upcoming",
     "guide": "消費者物価(月中旬・目安)。インフレ再加速→金利高止まり→ハイテクPER圧縮の経路に注意。発表前の新規買いは控えめに、Valueの押し目リストを準備(下振れ時は好機になりやすい)",
     "approx": true
@@ -189428,7 +189414,7 @@
   ]
  },
  "modelPortfolio": {
-  "generatedAt": "2026-12-03",
+  "generatedAt": "2026-12-04",
   "assets": {
    "stocks": 60,
    "btc": 12,
@@ -189449,6 +189435,7 @@
   },
   "tilts": [
    "⚖️ 巡航 — 基準配分どおりで運用",
+   "⚠️ リスクオフ度40 → 配分は維持しつつ新規投入ペースを減速",
    "₿ 半減期底ウィンドウ → BTC+2pt/ETH+1pt(現金から振替)"
   ],
   "tickers": [
@@ -189468,7 +189455,16 @@
     "tier": "-",
     "sec": "エネルギー",
     "flow": "outflow",
-    "wPct": 4.0
+    "wPct": 3.7
+   },
+   {
+    "ticker": "CCJ",
+    "conviction": 4,
+    "q": 63,
+    "tier": "🔥強い買い",
+    "sec": "エネルギー",
+    "flow": "outflow",
+    "wPct": 3.7
    },
    {
     "ticker": "VRT",
@@ -189477,15 +189473,6 @@
     "tier": "🔥強い買い",
     "sec": "電力・DCインフラ",
     "flow": "inflow",
-    "wPct": 3.3
-   },
-   {
-    "ticker": "CCJ",
-    "conviction": 4,
-    "q": 63,
-    "tier": "🟦購入検討",
-    "sec": "エネルギー",
-    "flow": "outflow",
     "wPct": 3.3
    },
    {
@@ -189543,15 +189530,6 @@
     "wPct": 1.9
    },
    {
-    "ticker": "TSM",
-    "conviction": 5,
-    "q": 100,
-    "tier": "🟦購入検討",
-    "sec": "AI・半導体/クラウド",
-    "flow": "outflow",
-    "wPct": 1.9
-   },
-   {
     "ticker": "KTOS",
     "conviction": 4,
     "q": 26,
@@ -189559,6 +189537,15 @@
     "sec": "宇宙・防衛",
     "flow": "inflow",
     "wPct": 1.9
+   },
+   {
+    "ticker": "TSM",
+    "conviction": 5,
+    "q": 100,
+    "tier": "🟦購入検討",
+    "sec": "AI・半導体/クラウド",
+    "flow": "outflow",
+    "wPct": 1.8
    },
    {
     "ticker": "CEG",
@@ -189597,7 +189584,7 @@
    "btc": 43.9,
    "eth": 60.8,
    "gold": 22.4,
-   "silver": 46.5
+   "silver": 46.4
   },
   "corr": {
    "stocks": {
@@ -189626,13 +189613,13 @@
     "btc": 0.14,
     "eth": 0.12,
     "gold": 1.0,
-    "silver": 0.78
+    "silver": 0.77
    },
    "silver": {
     "stocks": 0.3,
     "btc": 0.17,
     "eth": 0.17,
-    "gold": 0.78,
+    "gold": 0.77,
     "silver": 1.0
    }
   },
@@ -190844,8 +190831,8 @@
    "c": 159.281
   },
   {
-   "d": "2026-12-03",
-   "c": 160.846
+   "d": "2026-12-04",
+   "c": 160.984
   }
  ],
  "discovery": [

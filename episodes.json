@@ -14,7 +14,9 @@
    "regime": "neutral",
    "riskOff": 20,
    "rotSector": null,
-   "sectorTrend": null
+   "sectorTrend": null,
+   "confirmDate": "2026-12-04",
+   "confirmPrice": 51376.4883
   },
   {
    "id": "MSFT-value80-2026-12-04",
@@ -361,7 +363,7 @@
    "startPrice": 1612.5601,
    "startScore": 81,
    "startStreak": 1,
-   "maxScore": 81,
+   "maxScore": 96,
    "q": null,
    "regime": "neutral",
    "riskOff": 20,
@@ -369,50 +371,66 @@
    "sectorTrend": null
   },
   {
-   "id": "gold-value80-2026-12-04",
-   "ticker": "gold",
+   "id": "CCJ-value80-2026-12-04",
+   "ticker": "CCJ",
    "strat": "value80",
    "arm": "champion",
    "startDate": "2026-12-04",
-   "startPrice": 3772.0,
-   "startScore": 80,
+   "startPrice": 68.07,
+   "startScore": 83,
    "startStreak": 1,
-   "maxScore": 80,
-   "q": null,
+   "maxScore": 83,
+   "q": 63,
    "regime": "neutral",
-   "riskOff": 20,
-   "rotSector": null,
-   "sectorTrend": null
+   "riskOff": 40,
+   "rotSector": "エネルギー",
+   "sectorTrend": "outflow"
   },
   {
-   "id": "silver-value80-2026-12-04",
-   "ticker": "silver",
-   "strat": "value80",
+   "id": "eth-value90-2026-12-04",
+   "ticker": "eth",
+   "strat": "value90",
    "arm": "champion",
    "startDate": "2026-12-04",
-   "startPrice": 46.28,
-   "startScore": 86,
+   "startPrice": 1573.66,
+   "startScore": 96,
    "startStreak": 1,
-   "maxScore": 86,
+   "maxScore": 96,
    "q": null,
    "regime": "neutral",
-   "riskOff": 20,
+   "riskOff": 40,
    "rotSector": null,
    "sectorTrend": null
   },
   {
-   "id": "silver-value80-chal-2026-12-04",
-   "ticker": "silver",
+   "id": "eth-value80-chal-2026-12-04",
+   "ticker": "eth",
    "strat": "value80",
    "arm": "challenger",
    "startDate": "2026-12-04",
-   "startPrice": 46.28,
-   "startScore": 86,
+   "startPrice": 1573.66,
+   "startScore": 96,
    "startStreak": 1,
-   "maxScore": 86,
+   "maxScore": 96,
    "q": null,
    "regime": "neutral",
-   "riskOff": 20,
+   "riskOff": 40,
+   "rotSector": null,
+   "sectorTrend": null
+  },
+  {
+   "id": "eth-value90-chal-2026-12-04",
+   "ticker": "eth",
+   "strat": "value90",
+   "arm": "challenger",
+   "startDate": "2026-12-04",
+   "startPrice": 1573.66,
+   "startScore": 96,
+   "startStreak": 1,
+   "maxScore": 96,
+   "q": null,
+   "regime": "neutral",
+   "riskOff": 40,
    "rotSector": null,
    "sectorTrend": null
   }
@@ -9304,6 +9322,63 @@
    "endDate": "2026-12-04",
    "endPrice": 841.64,
    "endReason": "tierExit"
+  },
+  {
+   "id": "gold-value80-2026-12-04",
+   "ticker": "gold",
+   "strat": "value80",
+   "arm": "champion",
+   "startDate": "2026-12-04",
+   "startPrice": 3772.0,
+   "startScore": 80,
+   "startStreak": 1,
+   "maxScore": 80,
+   "q": null,
+   "regime": "neutral",
+   "riskOff": 20,
+   "rotSector": null,
+   "sectorTrend": null,
+   "endDate": "2026-12-04",
+   "endPrice": 3667.1001,
+   "endReason": "tierExit"
+  },
+  {
+   "id": "silver-value80-2026-12-04",
+   "ticker": "silver",
+   "strat": "value80",
+   "arm": "champion",
+   "startDate": "2026-12-04",
+   "startPrice": 46.28,
+   "startScore": 86,
+   "startStreak": 1,
+   "maxScore": 86,
+   "q": null,
+   "regime": "neutral",
+   "riskOff": 20,
+   "rotSector": null,
+   "sectorTrend": null,
+   "endDate": "2026-12-04",
+   "endPrice": 43.5,
+   "endReason": "tierExit"
+  },
+  {
+   "id": "silver-value80-chal-2026-12-04",
+   "ticker": "silver",
+   "strat": "value80",
+   "arm": "challenger",
+   "startDate": "2026-12-04",
+   "startPrice": 46.28,
+   "startScore": 86,
+   "startStreak": 1,
+   "maxScore": 86,
+   "q": null,
+   "regime": "neutral",
+   "riskOff": 20,
+   "rotSector": null,
+   "sectorTrend": null,
+   "endDate": "2026-12-04",
+   "endPrice": 43.5,
+   "endReason": "tierExit"
   }
  ],
  "chalStreaks": {
@@ -9775,22 +9850,22 @@
   "btc": {
    "80": 0,
    "90": 0,
-   "_bar": "2026-12-03"
+   "_bar": "2026-12-04"
   },
   "eth": {
-   "80": 0,
-   "90": 0,
-   "_bar": "2026-12-03"
+   "80": 1,
+   "90": 1,
+   "_bar": "2026-12-04"
   },
   "gold": {
    "80": 0,
    "90": 0,
-   "_bar": "2026-12-03"
+   "_bar": "2026-12-04"
   },
   "silver": {
-   "80": 1,
+   "80": 0,
    "90": 0,
-   "_bar": "2026-12-03"
+   "_bar": "2026-12-04"
   },
   "CEVA": {
    "80": 0,
