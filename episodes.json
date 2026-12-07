@@ -51,24 +51,6 @@
    "sectorTrend": "inflow"
   },
   {
-   "id": "eth-value80-2026-12-04",
-   "ticker": "eth",
-   "strat": "value80",
-   "arm": "champion",
-   "startDate": "2026-12-04",
-   "startPrice": 1612.5601,
-   "startScore": 81,
-   "startStreak": 1,
-   "maxScore": 96,
-   "q": null,
-   "regime": "neutral",
-   "riskOff": 20,
-   "rotSector": null,
-   "sectorTrend": null,
-   "confirmDate": "2026-12-05",
-   "confirmPrice": 1373.83
-  },
-  {
    "id": "SMH-value80-2026-12-05",
    "ticker": "SMH",
    "strat": "value80",
@@ -9514,6 +9496,27 @@
    "endDate": "2026-12-05",
    "endPrice": 1373.83,
    "endReason": "tierExit"
+  },
+  {
+   "id": "eth-value80-2026-12-04",
+   "ticker": "eth",
+   "strat": "value80",
+   "arm": "champion",
+   "startDate": "2026-12-04",
+   "startPrice": 1612.5601,
+   "startScore": 81,
+   "startStreak": 1,
+   "maxScore": 96,
+   "q": null,
+   "regime": "neutral",
+   "riskOff": 20,
+   "rotSector": null,
+   "sectorTrend": null,
+   "confirmDate": "2026-12-05",
+   "confirmPrice": 1373.83,
+   "endDate": "2026-12-07",
+   "endPrice": 1454.77,
+   "endReason": "tierExit"
   }
  ],
  "chalStreaks": {
@@ -9985,22 +9988,22 @@
   "btc": {
    "80": 0,
    "90": 0,
-   "_bar": "2026-12-06"
+   "_bar": "2026-12-07"
   },
   "eth": {
    "80": 0,
    "90": 0,
-   "_bar": "2026-12-06"
+   "_bar": "2026-12-07"
   },
   "gold": {
    "80": 0,
    "90": 0,
-   "_bar": "2026-12-04"
+   "_bar": "2026-12-07"
   },
   "silver": {
    "80": 0,
    "90": 0,
-   "_bar": "2026-12-04"
+   "_bar": "2026-12-07"
   },
   "CEVA": {
    "80": 0,
