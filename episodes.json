@@ -1011,7 +1011,7 @@
    "startPrice": 225.93,
    "startScore": 84,
    "startStreak": 1,
-   "maxScore": 84,
+   "maxScore": 94,
    "q": 38,
    "regime": "neutral",
    "riskOff": 60,
@@ -1131,22 +1131,6 @@
    "sectorTrend": null
   },
   {
-   "id": "silver-value90-2026-12-12",
-   "ticker": "silver",
-   "strat": "value90",
-   "arm": "champion",
-   "startDate": "2026-12-12",
-   "startPrice": 43.292,
-   "startScore": 94,
-   "startStreak": 1,
-   "maxScore": 94,
-   "q": null,
-   "regime": "neutral",
-   "riskOff": 60,
-   "rotSector": null,
-   "sectorTrend": null
-  },
-  {
    "id": "silver-value80-chal-2026-12-12",
    "ticker": "silver",
    "strat": "value80",
@@ -1163,20 +1147,68 @@
    "sectorTrend": null
   },
   {
-   "id": "silver-value90-chal-2026-12-12",
-   "ticker": "silver",
-   "strat": "value90",
+   "id": "AMAT-value80-chal-2026-12-13",
+   "ticker": "AMAT",
+   "strat": "value80",
    "arm": "challenger",
-   "startDate": "2026-12-12",
-   "startPrice": 43.292,
+   "startDate": "2026-12-13",
+   "startPrice": 309.87,
+   "startScore": 88,
+   "startStreak": 1,
+   "maxScore": 88,
+   "q": 83,
+   "regime": "neutral",
+   "riskOff": 60,
+   "rotSector": "情報技術",
+   "sectorTrend": "outflow"
+  },
+  {
+   "id": "CEG-value90-2026-12-13",
+   "ticker": "CEG",
+   "strat": "value90",
+   "arm": "champion",
+   "startDate": "2026-12-13",
+   "startPrice": 225.93,
    "startScore": 94,
    "startStreak": 1,
    "maxScore": 94,
-   "q": null,
+   "q": 44,
    "regime": "neutral",
    "riskOff": 60,
-   "rotSector": null,
-   "sectorTrend": null
+   "rotSector": "公益",
+   "sectorTrend": "inflow"
+  },
+  {
+   "id": "CEG-value80-chal-2026-12-13",
+   "ticker": "CEG",
+   "strat": "value80",
+   "arm": "challenger",
+   "startDate": "2026-12-13",
+   "startPrice": 225.93,
+   "startScore": 94,
+   "startStreak": 1,
+   "maxScore": 94,
+   "q": 44,
+   "regime": "neutral",
+   "riskOff": 60,
+   "rotSector": "公益",
+   "sectorTrend": "inflow"
+  },
+  {
+   "id": "CEG-value90-chal-2026-12-13",
+   "ticker": "CEG",
+   "strat": "value90",
+   "arm": "challenger",
+   "startDate": "2026-12-13",
+   "startPrice": 225.93,
+   "startScore": 94,
+   "startStreak": 1,
+   "maxScore": 94,
+   "q": 44,
+   "regime": "neutral",
+   "riskOff": 60,
+   "rotSector": "公益",
+   "sectorTrend": "inflow"
   }
  ],
  "closed": [
@@ -11176,6 +11208,44 @@
    "endDate": "2026-12-12",
    "endPrice": 1462.86,
    "endReason": "tierExit"
+  },
+  {
+   "id": "silver-value90-2026-12-12",
+   "ticker": "silver",
+   "strat": "value90",
+   "arm": "champion",
+   "startDate": "2026-12-12",
+   "startPrice": 43.292,
+   "startScore": 94,
+   "startStreak": 1,
+   "maxScore": 94,
+   "q": null,
+   "regime": "neutral",
+   "riskOff": 60,
+   "rotSector": null,
+   "sectorTrend": null,
+   "endDate": "2026-12-13",
+   "endPrice": 43.682,
+   "endReason": "tierExit"
+  },
+  {
+   "id": "silver-value90-chal-2026-12-12",
+   "ticker": "silver",
+   "strat": "value90",
+   "arm": "challenger",
+   "startDate": "2026-12-12",
+   "startPrice": 43.292,
+   "startScore": 94,
+   "startStreak": 1,
+   "maxScore": 94,
+   "q": null,
+   "regime": "neutral",
+   "riskOff": 60,
+   "rotSector": null,
+   "sectorTrend": null,
+   "endDate": "2026-12-13",
+   "endPrice": 43.682,
+   "endReason": "tierExit"
   }
  ],
  "chalStreaks": {
@@ -11390,7 +11460,7 @@
    "_bar": "2026-12-11"
   },
   "AMAT": {
-   "80": 0,
+   "80": 1,
    "90": 0,
    "_bar": "2026-12-11"
   },
@@ -11525,8 +11595,8 @@
    "_bar": "2026-12-11"
   },
   "CEG": {
-   "80": 0,
-   "90": 0,
+   "80": 1,
+   "90": 1,
    "_bar": "2026-12-11"
   },
   "GEV": {
@@ -11647,12 +11717,12 @@
   "btc": {
    "80": 0,
    "90": 0,
-   "_bar": "2026-12-12"
+   "_bar": "2026-12-13"
   },
   "eth": {
    "80": 0,
    "90": 0,
-   "_bar": "2026-12-12"
+   "_bar": "2026-12-13"
   },
   "gold": {
    "80": 0,
@@ -11661,7 +11731,7 @@
   },
   "silver": {
    "80": 1,
-   "90": 1,
+   "90": 0,
    "_bar": "2026-12-11"
   },
   "CEVA": {

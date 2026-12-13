@@ -1,7 +1,7 @@
 {
  "version": 2,
- "updated": "2026-12-12T10:59:57.936058+00:00",
- "updatedJST": "2026-12-12 19:59 JST",
+ "updated": "2026-12-13T09:04:30.449256+00:00",
+ "updatedJST": "2026-12-13 18:04 JST",
  "settings": {
   "lookbackDays": 252,
   "lookbackLongDays": 1260,
@@ -126,7 +126,7 @@
   },
   "source": "田中貴金属",
   "url": "https://gold.tanaka.co.jp/commodity/souba/index.php",
-  "fetchedAt": "2026-12-12 19:59 JST"
+  "fetchedAt": "2026-12-13 18:04 JST"
  },
  "instruments": [
   {
@@ -834,7 +834,7 @@
      "ok": false,
      "note": "🩸 底未確認(20日線下または下向き=下落継続の可能性)"
     },
-    "scorePrev": 45,
+    "scorePrev": 42,
     "streaks": {
      "65": 0,
      "80": 0,
@@ -1973,8 +1973,8 @@
      "revGrowth": 0.1506,
      "epsGrowth": 0.18,
      "fcfMargin": 0.2841,
-     "trailPE": 38.5156,
-     "psr": 10.4968,
+     "trailPE": 37.7116,
+     "psr": 10.2777,
      "fyEnd": "2026-09-26",
      "netDebtEbitda": 0.186,
      "netCash": false,
@@ -2019,8 +2019,8 @@
      "fairBase": 336.89,
      "fairHigh": 606.75,
      "buyCeiling": 252.67,
-     "safetyMarginPct": -2.7,
-     "impliedGrowthPct": 15.4,
+     "safetyMarginPct": -0.5,
+     "impliedGrowthPct": 15.1,
      "assumedBaseGrowthPct": 15.1,
      "note": "簡易DCF(割引率10%・終端3%・実績成長ベース)。仮定に強く依存する参考値であり、精密な企業価値評価の代替ではない"
     }
@@ -2735,7 +2735,7 @@
      "ok": false,
      "note": "🩸 底未確認(20日線下または下向き=下落継続の可能性)"
     },
-    "scorePrev": 97,
+    "scorePrev": 94,
     "streaks": {
      "65": 4,
      "80": 3,
@@ -3874,8 +3874,8 @@
      "revGrowth": 0.1779,
      "epsGrowth": 0.3134,
      "fcfMargin": 0.2019,
-     "trailPE": 25.0696,
-     "psr": 10.0705,
+     "trailPE": 24.5075,
+     "psr": 9.8447,
      "fyEnd": "2026-06-30",
      "netDebtEbitda": 0.0653,
      "netCash": false,
@@ -3920,8 +3920,8 @@
      "fairBase": 397.03,
      "fairHigh": 769.48,
      "buyCeiling": 297.78,
-     "safetyMarginPct": -13.3,
-     "impliedGrowthPct": 19.5,
+     "safetyMarginPct": -10.8,
+     "impliedGrowthPct": 19.2,
      "assumedBaseGrowthPct": 17.8,
      "note": "簡易DCF(割引率10%・終端3%・実績成長ベース)。仮定に強く依存する参考値であり、精密な企業価値評価の代替ではない"
     }
@@ -5774,7 +5774,7 @@
      "revGrowth": 0.1509,
      "epsGrowth": 0.3201,
      "fcfMargin": 0.1819,
-     "trailPE": 26.4006,
+     "trailPE": 24.8705,
      "fyEnd": "2025-12-31",
      "netDebtEbitda": 0.1227,
      "netCash": false,
@@ -6519,7 +6519,7 @@
      "ok": false,
      "note": "🩸 底未確認(20日線下または下向き=下落継続の可能性)"
     },
-    "scorePrev": 69,
+    "scorePrev": 57,
     "streaks": {
      "65": 0,
      "80": 0,
@@ -7658,8 +7658,8 @@
      "revGrowth": 0.1238,
      "epsGrowth": 0.3109,
      "fcfMargin": 0.1852,
-     "trailPE": 35.4979,
-     "psr": 3.8388,
+     "trailPE": 35.2008,
+     "psr": 3.8067,
      "fyEnd": "2025-12-31",
      "netDebtEbitda": -0.1452,
      "netCash": true,
@@ -7704,8 +7704,8 @@
      "fairBase": 380.52,
      "fairHigh": 635.93,
      "buyCeiling": 285.39,
-     "safetyMarginPct": 33.1,
-     "impliedGrowthPct": 7.0,
+     "safetyMarginPct": 33.7,
+     "impliedGrowthPct": 6.9,
      "assumedBaseGrowthPct": 12.4,
      "note": "簡易DCF(割引率10%・終端3%・実績成長ベース)。仮定に強く依存する参考値であり、精密な企業価値評価の代替ではない"
     }
@@ -8414,7 +8414,7 @@
      "ok": false,
      "note": "🩸 底未確認(20日線下または下向き=下落継続の可能性)"
     },
-    "scorePrev": 86,
+    "scorePrev": 58,
     "streaks": {
      "65": 0,
      "80": 0,
@@ -9553,8 +9553,8 @@
      "revGrowth": 0.2387,
      "epsGrowth": -0.5814,
      "fcfMargin": 0.4213,
-     "trailPE": 66.4948,
-     "psr": 23.6997,
+     "trailPE": 73.543,
+     "psr": 26.2117,
      "fyEnd": "2025-11-02",
      "netDebtEbitda": 1.7974,
      "netCash": false,
@@ -9594,13 +9594,13 @@
      "FCF創出の一貫性": 4
     },
     "money": {
-     "score": 2,
+     "score": 0,
      "fairLow": 139.34,
      "fairBase": 291.89,
      "fairHigh": 599.07,
      "buyCeiling": 218.92,
-     "safetyMarginPct": -8.7,
-     "impliedGrowthPct": 21.1,
+     "safetyMarginPct": -20.2,
+     "impliedGrowthPct": 22.5,
      "assumedBaseGrowthPct": 20.0,
      "note": "簡易DCF(割引率10%・終端3%・実績成長ベース)。仮定に強く依存する参考値であり、精密な企業価値評価の代替ではない"
     }
@@ -10314,7 +10314,7 @@
      "ok": false,
      "note": "🩸 底未確認(20日線下または下向き=下落継続の可能性)"
     },
-    "scorePrev": 99,
+    "scorePrev": 96,
     "streaks": {
      "65": 24,
      "80": 4,
@@ -11453,8 +11453,8 @@
      "revGrowth": 0.6547,
      "epsGrowth": 0.6475,
      "fcfMargin": 0.475,
-     "trailPE": 28.3286,
-     "psr": 15.492,
+     "trailPE": 26.0265,
+     "psr": 14.1741,
      "fyEnd": "2026-01-25",
      "netDebtEbitda": -0.0235,
      "netCash": true,
@@ -11494,13 +11494,13 @@
      "FCF創出の一貫性": 4
     },
     "money": {
-     "score": 20,
-     "fairLow": 105.34,
-     "fairBase": 220.66,
-     "fairHigh": 452.87,
-     "buyCeiling": 165.49,
-     "safetyMarginPct": 37.1,
-     "impliedGrowthPct": 13.7,
+     "score": 25,
+     "fairLow": 105.78,
+     "fairBase": 221.58,
+     "fairHigh": 454.76,
+     "buyCeiling": 166.18,
+     "safetyMarginPct": 42.4,
+     "impliedGrowthPct": 12.5,
      "assumedBaseGrowthPct": 20.0,
      "note": "簡易DCF(割引率10%・終端3%・実績成長ベース)。仮定に強く依存する参考値であり、精密な企業価値評価の代替ではない"
     }
@@ -12209,7 +12209,7 @@
      "ok": true,
      "note": "🟢 底確認(20日線上・上向き)"
     },
-    "scorePrev": 51,
+    "scorePrev": 34,
     "streaks": {
      "65": 0,
      "80": 0,
@@ -13348,7 +13348,7 @@
      "revGrowth": 0.2217,
      "epsGrowth": -0.0305,
      "fcfMargin": 0.2294,
-     "trailPE": 26.6369,
+     "trailPE": 29.261,
      "fyEnd": "2025-12-31",
      "netDebtEbitda": 0.2245,
      "netCash": false,
@@ -15236,8 +15236,8 @@
      "revGrowth": -0.0293,
      "epsGrowth": -0.465,
      "fcfMargin": 0.0656,
-     "trailPE": 380.2315,
-     "psr": 17.1175,
+     "trailPE": 323.3056,
+     "psr": 14.5548,
      "fyEnd": "2025-12-31",
      "netDebtEbitda": -1.9376,
      "netCash": true,
@@ -15281,8 +15281,8 @@
      "fairBase": 18.6,
      "fairHigh": 21.52,
      "buyCeiling": 13.95,
-     "safetyMarginPct": -2108.3,
-     "impliedGrowthPct": 43.2,
+     "safetyMarginPct": -1777.7,
+     "impliedGrowthPct": 40.7,
      "assumedBaseGrowthPct": 0.0,
      "note": "簡易DCF(割引率10%・終端3%・実績成長ベース)。仮定に強く依存する参考値であり、精密な企業価値評価の代替ではない"
     }
@@ -15994,7 +15994,7 @@
      "ok": false,
      "note": "🩸 底未確認(20日線下または下向き=下落継続の可能性)"
     },
-    "scorePrev": 70,
+    "scorePrev": 67,
     "streaks": {
      "65": 4,
      "80": 0,
@@ -17133,8 +17133,8 @@
      "revGrowth": 0.3434,
      "epsGrowth": 1.6417,
      "fcfMargin": 0.1944,
-     "trailPE": 170.2415,
-     "psr": 21.3606,
+     "trailPE": 158.5962,
+     "psr": 19.8994,
      "fyEnd": "2025-12-27",
      "netDebtEbitda": -0.8149,
      "netCash": true,
@@ -17179,8 +17179,8 @@
      "fairBase": 212.6,
      "fairHigh": 436.33,
      "buyCeiling": 159.45,
-     "safetyMarginPct": -112.2,
-     "impliedGrowthPct": 30.5,
+     "safetyMarginPct": -97.7,
+     "impliedGrowthPct": 29.5,
      "assumedBaseGrowthPct": 20.0,
      "note": "簡易DCF(割引率10%・終端3%・実績成長ベース)。仮定に強く依存する参考値であり、精密な企業価値評価の代替ではない"
     }
@@ -17890,7 +17890,7 @@
      "ok": true,
      "note": "🟢 底確認(20日線上・上向き)"
     },
-    "scorePrev": 26,
+    "scorePrev": 25,
     "streaks": {
      "65": 0,
      "80": 0,
@@ -19029,7 +19029,7 @@
      "revGrowth": 0.5618,
      "epsGrowth": 2.5159,
      "fcfMargin": 0.4694,
-     "trailPE": 282.4127,
+     "trailPE": 285.4444,
      "fyEnd": "2025-12-31",
      "netDebtEbitda": -0.9886,
      "netCash": true,
@@ -19776,7 +19776,7 @@
      "ok": false,
      "note": "🩸 底未確認(20日線下または下向き=下落継続の可能性)"
     },
-    "scorePrev": 51,
+    "scorePrev": 56,
     "streaks": {
      "65": 0,
      "80": 0,
@@ -22766,8 +22766,8 @@
      "revGrowth": 0.0564,
      "epsGrowth": -0.0598,
      "fcfMargin": 0.1015,
-     "trailPE": 29.1815,
-     "psr": 1.9303,
+     "trailPE": 28.4011,
+     "psr": 1.8787,
      "fyEnd": "2025-12-31",
      "netDebtEbitda": 1.7425,
      "netCash": false,
@@ -22812,8 +22812,8 @@
      "fairBase": 662.17,
      "fairHigh": 908.19,
      "buyCeiling": 496.63,
-     "safetyMarginPct": 5.3,
-     "impliedGrowthPct": 4.9,
+     "safetyMarginPct": 7.8,
+     "impliedGrowthPct": 4.5,
      "assumedBaseGrowthPct": 5.6,
      "note": "簡易DCF(割引率10%・終端3%・実績成長ベース)。仮定に強く依存する参考値であり、精密な企業価値評価の代替ではない"
     }
@@ -23525,7 +23525,7 @@
      "ok": false,
      "note": "🩸 底未確認(20日線下または下向き=下落継続の可能性)"
     },
-    "scorePrev": 72,
+    "scorePrev": 70,
     "streaks": {
      "65": 3,
      "80": 0,
@@ -24668,7 +24668,7 @@
      "revGrowth": 0.3796,
      "epsGrowth": 0.0422,
      "fcfMargin": -0.5347,
-     "psr": 58.7388,
+     "psr": 58.6442,
      "fyEnd": "2025-12-31",
      "netCash": true,
      "interestCoverage": -8.639,
@@ -25412,7 +25412,7 @@
      "ok": true,
      "note": "🟢 底確認(20日線上・上向き)"
     },
-    "scorePrev": 38,
+    "scorePrev": 36,
     "streaks": {
      "65": 0,
      "80": 0,
@@ -26550,8 +26550,8 @@
      "revGrowth": 0.0762,
      "epsGrowth": 0.7588,
      "fcfMargin": 0.1792,
-     "trailPE": 24.2265,
-     "psr": 3.7871,
+     "trailPE": 24.6464,
+     "psr": 3.8527,
      "fyEnd": "2025-12-31",
      "netCash": false,
      "currentRatio": 0.9557,
@@ -26593,8 +26593,8 @@
      "fairBase": 265.16,
      "fairHigh": 385.88,
      "buyCeiling": 198.87,
-     "safetyMarginPct": -2.1,
-     "impliedGrowthPct": 7.9,
+     "safetyMarginPct": -3.8,
+     "impliedGrowthPct": 8.1,
      "assumedBaseGrowthPct": 7.6,
      "note": "簡易DCF(割引率10%・終端3%・実績成長ベース)。仮定に強く依存する参考値であり、精密な企業価値評価の代替ではない"
     }
@@ -27307,7 +27307,7 @@
      "ok": false,
      "note": "🩸 底未確認(20日線下または下向き=下落継続の可能性)"
     },
-    "scorePrev": 99,
+    "scorePrev": 85,
     "streaks": {
      "65": 15,
      "80": 4,
@@ -28446,8 +28446,8 @@
      "revGrowth": 0.1558,
      "epsGrowth": 0.2691,
      "fcfMargin": 0.3393,
-     "trailPE": 53.5552,
-     "psr": 15.6132,
+     "trailPE": 53.1408,
+     "psr": 15.4924,
      "fyEnd": "2025-12-31",
      "netDebtEbitda": -0.828,
      "netCash": true,
@@ -28492,8 +28492,8 @@
      "fairBase": 1075.81,
      "fairHigh": 1965.47,
      "buyCeiling": 806.86,
-     "safetyMarginPct": -23.0,
-     "impliedGrowthPct": 18.4,
+     "safetyMarginPct": -22.1,
+     "impliedGrowthPct": 18.3,
      "assumedBaseGrowthPct": 15.6,
      "note": "簡易DCF(割引率10%・終端3%・実績成長ベース)。仮定に強く依存する参考値であり、精密な企業価値評価の代替ではない"
     }
@@ -29207,7 +29207,7 @@
      "ok": false,
      "note": "🩸 底未確認(20日線下または下向き=下落継続の可能性)"
     },
-    "scorePrev": 100,
+    "scorePrev": 96,
     "streaks": {
      "65": 18,
      "80": 4,
@@ -30346,8 +30346,8 @@
      "revGrowth": 0.3389,
      "epsGrowth": 0.36,
      "fcfMargin": 0.3006,
-     "trailPE": 8.0235,
-     "psr": 3.2113,
+     "trailPE": 7.4092,
+     "psr": 2.9654,
      "fyEnd": "2024-12-31",
      "netDebtEbitda": -1.6093,
      "netCash": true,
@@ -30389,8 +30389,8 @@
      "fairBase": 1737.21,
      "fairHigh": 3565.4,
      "buyCeiling": 1302.91,
-     "safetyMarginPct": 79.4,
-     "impliedGrowthPct": -1.4,
+     "safetyMarginPct": 80.9,
+     "impliedGrowthPct": -2.5,
      "assumedBaseGrowthPct": 20.0,
      "note": "簡易DCF(割引率10%・終端3%・実績成長ベース)。仮定に強く依存する参考値であり、精密な企業価値評価の代替ではない"
     }
@@ -31102,7 +31102,7 @@
      "ok": false,
      "note": "🩸 底未確認(20日線下または下向き=下落継続の可能性)"
     },
-    "scorePrev": 82,
+    "scorePrev": 77,
     "streaks": {
      "65": 6,
      "80": 0,
@@ -32241,8 +32241,8 @@
      "revGrowth": 0.4209,
      "epsGrowth": -4.0171,
      "fcfMargin": 0.1704,
-     "trailPE": 49.4821,
-     "psr": 16.2799,
+     "trailPE": 48.4886,
+     "psr": 15.953,
      "fyEnd": "2026-01-31",
      "netDebtEbitda": 0.8183,
      "netCash": false,
@@ -32287,8 +32287,8 @@
      "fairBase": 82.32,
      "fairHigh": 168.95,
      "buyCeiling": 61.74,
-     "safetyMarginPct": -84.5,
-     "impliedGrowthPct": 28.5,
+     "safetyMarginPct": -80.8,
+     "impliedGrowthPct": 28.2,
      "assumedBaseGrowthPct": 20.0,
      "note": "簡易DCF(割引率10%・終端3%・実績成長ベース)。仮定に強く依存する参考値であり、精密な企業価値評価の代替ではない"
     }
@@ -33001,7 +33001,7 @@
      "ok": true,
      "note": "🟢 底確認(20日線上・上向き)"
     },
-    "scorePrev": 53,
+    "scorePrev": 60,
     "streaks": {
      "65": 0,
      "80": 0,
@@ -34140,8 +34140,8 @@
      "revGrowth": 0.286,
      "epsGrowth": 0.2312,
      "fcfMargin": 0.4837,
-     "trailPE": 71.2909,
-     "psr": 27.5037,
+     "trailPE": 68.9309,
+     "psr": 26.5932,
      "fyEnd": "2025-12-31",
      "netDebtEbitda": -0.4999,
      "netCash": true,
@@ -34186,8 +34186,8 @@
      "fairBase": 179.15,
      "fairHigh": 367.69,
      "buyCeiling": 134.36,
-     "safetyMarginPct": -9.4,
-     "impliedGrowthPct": 21.2,
+     "safetyMarginPct": -5.8,
+     "impliedGrowthPct": 20.8,
      "assumedBaseGrowthPct": 20.0,
      "note": "簡易DCF(割引率10%・終端3%・実績成長ベース)。仮定に強く依存する参考値であり、精密な企業価値評価の代替ではない"
     }
@@ -36039,8 +36039,8 @@
      "revGrowth": 0.2769,
      "epsGrowth": 1.6882,
      "fcfMargin": 0.1851,
-     "trailPE": 56.1701,
-     "psr": 7.2097,
+     "trailPE": 50.5249,
+     "psr": 6.4851,
      "fyEnd": "2025-12-31",
      "netDebtEbitda": 0.5442,
      "netCash": false,
@@ -36080,13 +36080,13 @@
      "FCF創出の一貫性": 4
     },
     "money": {
-     "score": 15,
+     "score": 20,
      "fairLow": 121.55,
      "fairBase": 254.62,
      "fairHigh": 522.58,
      "buyCeiling": 190.97,
-     "safetyMarginPct": 24.8,
-     "impliedGrowthPct": 16.1,
+     "safetyMarginPct": 32.3,
+     "impliedGrowthPct": 14.7,
      "assumedBaseGrowthPct": 20.0,
      "note": "簡易DCF(割引率10%・終端3%・実績成長ベース)。仮定に強く依存する参考値であり、精密な企業価値評価の代替ではない"
     }
@@ -36794,7 +36794,7 @@
      "ok": false,
      "note": "🩸 底未確認(20日線下または下向き=下落継続の可能性)"
     },
-    "scorePrev": 10,
+    "scorePrev": 7,
     "streaks": {
      "65": 0,
      "80": 0,
@@ -37933,8 +37933,8 @@
      "revGrowth": 0.4014,
      "epsGrowth": 0.1462,
      "fcfMargin": 0.0254,
-     "trailPE": 9.8513,
-     "psr": 1.307,
+     "trailPE": 9.1832,
+     "psr": 1.2184,
      "fyEnd": "2025-12-31",
      "netDebtEbitda": -0.9905,
      "netCash": true,
@@ -37978,8 +37978,8 @@
      "fairBase": 46.07,
      "fairHigh": 94.56,
      "buyCeiling": 34.55,
-     "safetyMarginPct": 0.8,
-     "impliedGrowthPct": 19.9,
+     "safetyMarginPct": 7.5,
+     "impliedGrowthPct": 18.9,
      "assumedBaseGrowthPct": 20.0,
      "note": "簡易DCF(割引率10%・終端3%・実績成長ベース)。仮定に強く依存する参考値であり、精密な企業価値評価の代替ではない"
     }
@@ -39825,8 +39825,8 @@
      "revGrowth": 0.0587,
      "epsGrowth": -0.0095,
      "fcfMargin": 0.1627,
-     "trailPE": 33.824,
-     "psr": 2.6794,
+     "trailPE": 32.6199,
+     "psr": 2.5841,
      "fyEnd": "2025-12-31",
      "netDebtEbitda": 3.5791,
      "netCash": false,
@@ -39866,13 +39866,13 @@
      "FCF創出の一貫性": 4
     },
     "money": {
-     "score": 5,
+     "score": 10,
      "fairLow": 235.88,
      "fairBase": 292.99,
      "fairHigh": 404.71,
      "buyCeiling": 219.74,
-     "safetyMarginPct": 9.5,
-     "impliedGrowthPct": 4.5,
+     "safetyMarginPct": 12.7,
+     "impliedGrowthPct": 4.0,
      "assumedBaseGrowthPct": 5.9,
      "note": "簡易DCF(割引率10%・終端3%・実績成長ベース)。仮定に強く依存する参考値であり、精密な企業価値評価の代替ではない"
     }
@@ -40580,7 +40580,7 @@
      "ok": true,
      "note": "🟢 底確認(20日線上・上向き)"
     },
-    "scorePrev": 23,
+    "scorePrev": 13,
     "streaks": {
      "65": 0,
      "80": 0,
@@ -41721,8 +41721,8 @@
      "revGrowth": 0.1089,
      "epsGrowth": 0.072,
      "fcfMargin": 0.0927,
-     "trailPE": 29.5352,
-     "psr": 1.6566,
+     "trailPE": 29.9214,
+     "psr": 1.6782,
      "fyEnd": "2026-06-30",
      "netDebtEbitda": 4.6751,
      "netCash": false,
@@ -41767,8 +41767,8 @@
      "fairBase": 1054.46,
      "fairHigh": 1689.04,
      "buyCeiling": 790.84,
-     "safetyMarginPct": 32.3,
-     "impliedGrowthPct": 5.6,
+     "safetyMarginPct": 31.4,
+     "impliedGrowthPct": 5.8,
      "assumedBaseGrowthPct": 10.9,
      "note": "簡易DCF(割引率10%・終端3%・実績成長ベース)。仮定に強く依存する参考値であり、精密な企業価値評価の代替ではない"
     }
@@ -42343,7 +42343,7 @@
      "ok": false,
      "note": "🩸 底未確認(20日線下または下向き=下落継続の可能性)"
     },
-    "scorePrev": 29,
+    "scorePrev": 23,
     "streaks": {
      "65": 0,
      "80": 0,
@@ -43225,7 +43225,7 @@
      "ok": false,
      "note": "🩸 底未確認(20日線下または下向き=下落継続の可能性)"
     },
-    "scorePrev": 51,
+    "scorePrev": 60,
     "streaks": {
      "65": 0,
      "80": 0,
@@ -44366,8 +44366,8 @@
      "revGrowth": 0.0889,
      "epsGrowth": 0.1948,
      "fcfMargin": 0.3336,
-     "trailPE": 35.9598,
-     "psr": 10.9804,
+     "trailPE": 34.7469,
+     "psr": 10.61,
      "fyEnd": "2025-12-31",
      "netDebtEbitda": 1.2033,
      "netCash": false,
@@ -44409,8 +44409,8 @@
      "fairBase": 339.85,
      "fairHigh": 513.47,
      "buyCeiling": 254.89,
-     "safetyMarginPct": -44.6,
-     "impliedGrowthPct": 13.9,
+     "safetyMarginPct": -39.8,
+     "impliedGrowthPct": 13.4,
      "assumedBaseGrowthPct": 8.9,
      "note": "簡易DCF(割引率10%・終端3%・実績成長ベース)。仮定に強く依存する参考値であり、精密な企業価値評価の代替ではない"
     }
@@ -45123,7 +45123,7 @@
      "ok": false,
      "note": "🩸 底未確認(20日線下または下向き=下落継続の可能性)"
     },
-    "scorePrev": 70,
+    "scorePrev": 84,
     "streaks": {
      "65": 2,
      "80": 1,
@@ -46262,7 +46262,7 @@
      "revGrowth": 3.7444,
      "epsGrowth": 2.8721,
      "fcfMargin": 0.0753,
-     "trailPE": 40.9182,
+     "trailPE": 34.6544,
      "fyEnd": "2026-01-30",
      "netDebtEbitda": 1.0722,
      "netCash": false,
@@ -47010,7 +47010,7 @@
      "ok": false,
      "note": "🩸 底未確認(20日線下または下向き=下落継続の可能性)"
     },
-    "scorePrev": 83,
+    "scorePrev": 80,
     "streaks": {
      "65": 3,
      "80": 3,
@@ -48149,8 +48149,8 @@
      "revGrowth": 0.1053,
      "epsGrowth": 0.2824,
      "fcfMargin": 0.4145,
-     "trailPE": 13.0898,
-     "psr": 3.5794,
+     "trailPE": 12.4485,
+     "psr": 3.404,
      "fyEnd": "2025-11-28",
      "netDebtEbitda": 0.0818,
      "netCash": false,
@@ -48195,8 +48195,8 @@
      "fairBase": 650.64,
      "fairHigh": 1031.22,
      "buyCeiling": 487.98,
-     "safetyMarginPct": 66.4,
-     "impliedGrowthPct": -4.4,
+     "safetyMarginPct": 68.0,
+     "impliedGrowthPct": -5.1,
      "assumedBaseGrowthPct": 10.5,
      "note": "簡易DCF(割引率10%・終端3%・実績成長ベース)。仮定に強く依存する参考値であり、精密な企業価値評価の代替ではない"
     }
@@ -48904,7 +48904,7 @@
      "ok": true,
      "note": "🟢 底確認(20日線上・上向き)"
     },
-    "scorePrev": 17,
+    "scorePrev": 20,
     "streaks": {
      "65": 0,
      "80": 0,
@@ -50045,8 +50045,8 @@
      "revGrowth": 0.0747,
      "epsGrowth": 0.2037,
      "fcfMargin": 0.3393,
-     "trailPE": 30.5875,
-     "psr": 7.8032,
+     "trailPE": 31.2028,
+     "psr": 7.9602,
      "fyEnd": "2025-12-31",
      "netDebtEbitda": 2.7388,
      "netCash": false,
@@ -50089,8 +50089,8 @@
      "fairBase": 157.21,
      "fairHigh": 227.78,
      "buyCeiling": 117.9,
-     "safetyMarginPct": -12.3,
-     "impliedGrowthPct": 9.0,
+     "safetyMarginPct": -14.5,
+     "impliedGrowthPct": 9.3,
      "assumedBaseGrowthPct": 7.5,
      "note": "簡易DCF(割引率10%・終端3%・実績成長ベース)。仮定に強く依存する参考値であり、精密な企業価値評価の代替ではない"
     }
@@ -51939,7 +51939,7 @@
      "revGrowth": 0.1476,
      "epsGrowth": 0.1718,
      "fcfMargin": 0.5169,
-     "psr": 4.4059,
+     "psr": 4.3899,
      "fyEnd": "2026-09-30",
      "netDebtEbitda": 0.2174,
      "netCash": false,
@@ -51981,7 +51981,7 @@
      "fairBase": 1779.13,
      "fairHigh": 3177.77,
      "buyCeiling": 1334.35,
-     "safetyMarginPct": 75.8,
+     "safetyMarginPct": 75.9,
      "impliedGrowthPct": -4.6,
      "assumedBaseGrowthPct": 14.8,
      "note": "簡易DCF(割引率10%・終端3%・実績成長ベース)。仮定に強く依存する参考値であり、精密な企業価値評価の代替ではない"
@@ -54528,7 +54528,7 @@
    "side": "buy",
    "actionable": true,
    "value": {
-    "score": 83,
+    "score": 88,
     "tier": "strong",
     "tierLabel": "🔥強い買い",
     "factors": [
@@ -54538,13 +54538,14 @@
      "マクロ要因の下落(Value好機) +10",
      "5年トレンド上向き +6",
      "買い場帯 +5",
+     "品質スコア83(高) +5",
      "セクター資金流出 -3"
     ],
     "bottom": {
      "ok": false,
      "note": "🩸 底未確認(20日線下または下向き=下落継続の可能性)"
     },
-    "scorePrev": 94,
+    "scorePrev": 83,
     "streaks": {
      "65": 7,
      "80": 5,
@@ -54582,7 +54583,7 @@
     "note": ""
    },
    "rec": {
-    "score": 83,
+    "score": 88,
     "stars": 5,
     "level": "A",
     "action": "buy",
@@ -55675,35 +55676,35 @@
     }
    ],
    "quality": {
-    "score": 61,
+    "score": 83,
     "warnings": [],
     "metrics": {
-     "roe": 0.3428,
-     "opMargin": 0.2922,
-     "revGrowth": 0.0439,
-     "epsGrowth": -0.0249,
-     "fcfMargin": 0.2009,
-     "trailPE": 37.1363,
-     "psr": 8.9968,
-     "fyEnd": "2025-10-26",
-     "netDebtEbitda": -0.0901,
+     "roe": 0.3864,
+     "opMargin": 0.3219,
+     "revGrowth": 0.2143,
+     "epsGrowth": 0.4416,
+     "fcfMargin": 0.1799,
+     "trailPE": 24.5539,
+     "psr": 7.0809,
+     "fyEnd": "2026-10-25",
+     "netDebtEbitda": -0.1721,
      "netCash": true,
-     "interestCoverage": 30.8141,
-     "currentRatio": 2.6105,
+     "interestCoverage": 40.4635,
+     "currentRatio": 2.3436,
      "fcfPosYears": 5,
      "fcfYears": 5,
-     "fcfLatest": 5698000000,
-     "sharesChg5yPct": -13.2774,
-     "sbcToRev": 0.0235,
-     "goodwillToAssets": 0.1021,
-     "buybackToRev": 0.1726,
-     "roicApprox": 0.2437
+     "fcfLatest": 6196000000,
+     "sharesChg5yPct": -11.4107,
+     "sbcToRev": 0.0209,
+     "goodwillToAssets": 0.0854,
+     "buybackToRev": 0.0922,
+     "roicApprox": 0.2795
     },
     "parts": {
      "profit": 25.0,
-     "growth": 4.8,
-     "health": 25.0,
-     "valuation": 6
+     "growth": 23.5,
+     "health": 22.5,
+     "valuation": 12
     }
    },
    "alphas": {
@@ -55715,23 +55716,23 @@
      "流動比率": 3,
      "FCFマージン": 3
     },
-    "mgmtQuant": 23.0,
+    "mgmtQuant": 24.0,
     "mgmtParts": {
      "自社株買いvs希薄化(5年)": 7,
      "ROIC(資本効率)": 6,
      "株式報酬の節度": 3,
-     "買収規律(のれん比率)": 3,
+     "買収規律(のれん比率)": 4,
      "FCF創出の一貫性": 4
     },
     "money": {
-     "score": 0,
-     "fairLow": 99.57,
-     "fairBase": 117.01,
-     "fairHigh": 154.54,
-     "buyCeiling": 87.76,
-     "safetyMarginPct": -174.9,
-     "impliedGrowthPct": 18.0,
-     "assumedBaseGrowthPct": 4.4,
+     "score": 15,
+     "fairLow": 194.54,
+     "fairBase": 407.53,
+     "fairHigh": 836.4,
+     "buyCeiling": 305.65,
+     "safetyMarginPct": 24.0,
+     "impliedGrowthPct": 16.3,
+     "assumedBaseGrowthPct": 20.0,
      "note": "簡易DCF(割引率10%・終端3%・実績成長ベース)。仮定に強く依存する参考値であり、精密な企業価値評価の代替ではない"
     }
    }
@@ -56437,14 +56438,14 @@
      "マクロ要因の下落(Value好機) +10",
      "5年トレンド上向き +6",
      "買い場帯 +5",
-     "品質スコア81(高) +5",
+     "品質スコア87(高) +5",
      "セクター資金流出 -3"
     ],
     "bottom": {
      "ok": false,
      "note": "🩸 底未確認(20日線下または下向き=下落継続の可能性)"
     },
-    "scorePrev": 99,
+    "scorePrev": 96,
     "streaks": {
      "65": 7,
      "80": 5,
@@ -57575,7 +57576,7 @@
     }
    ],
    "quality": {
-    "score": 81,
+    "score": 87,
     "warnings": [],
     "metrics": {
      "roe": 0.5826,
@@ -57583,8 +57584,8 @@
      "revGrowth": 0.2602,
      "epsGrowth": 0.3559,
      "fcfMargin": 0.2521,
-     "trailPE": 34.1146,
-     "psr": 10.5654,
+     "trailPE": 31.6233,
+     "psr": 9.7938,
      "fyEnd": "2026-06-28",
      "netDebtEbitda": -0.2149,
      "netCash": true,
@@ -57603,7 +57604,7 @@
      "profit": 25.0,
      "growth": 25.0,
      "health": 25.0,
-     "valuation": 6
+     "valuation": 12
     }
    },
    "alphas": {
@@ -57624,13 +57625,13 @@
      "FCF創出の一貫性": 4
     },
     "money": {
-     "score": 10,
+     "score": 15,
      "fairLow": 115.89,
      "fairBase": 242.77,
      "fairHigh": 498.25,
      "buyCeiling": 182.08,
-     "safetyMarginPct": 19.1,
-     "impliedGrowthPct": 17.1,
+     "safetyMarginPct": 25.0,
+     "impliedGrowthPct": 16.1,
      "assumedBaseGrowthPct": 20.0,
      "note": "簡易DCF(割引率10%・終端3%・実績成長ベース)。仮定に強く依存する参考値であり、精密な企業価値評価の代替ではない"
     }
@@ -58335,13 +58336,13 @@
      "RSI31 +8",
      "5年トレンド上向き +6",
      "200日線上向き +4",
-     "品質スコア78(高) +5"
+     "品質スコア85(高) +5"
     ],
     "bottom": {
      "ok": false,
      "note": "🩸 底未確認(20日線下または下向き=下落継続の可能性)"
     },
-    "scorePrev": 49,
+    "scorePrev": 64,
     "streaks": {
      "65": 0,
      "80": 0,
@@ -59472,7 +59473,7 @@
     }
    ],
    "quality": {
-    "score": 78,
+    "score": 85,
     "warnings": [
      "金融業: 簡易モデル(負債指標は業種特性上評価対象外)"
     ],
@@ -59481,8 +59482,8 @@
      "revGrowth": 0.0633,
      "epsGrowth": 0.1665,
      "fcfMargin": 0.3234,
-     "trailPE": 15.2494,
-     "psr": 3.2474,
+     "trailPE": 14.3272,
+     "psr": 3.051,
      "fyEnd": "2025-12-31",
      "netCash": false,
      "fcfPosYears": 5,
@@ -59496,7 +59497,7 @@
      "profit": 22.7,
      "growth": 12.5,
      "health": 25.0,
-     "valuation": 18
+     "valuation": 25
     }
    },
    "alphas": {
@@ -59520,8 +59521,8 @@
      "fairBase": 124.86,
      "fairHigh": 174.85,
      "buyCeiling": 93.65,
-     "safetyMarginPct": 46.6,
-     "impliedGrowthPct": -2.3,
+     "safetyMarginPct": 49.9,
+     "impliedGrowthPct": -3.1,
      "assumedBaseGrowthPct": 6.3,
      "note": "簡易DCF(割引率10%・終端3%・実績成長ベース)。仮定に強く依存する参考値であり、精密な企業価値評価の代替ではない"
     }
@@ -60231,7 +60232,7 @@
      "ok": false,
      "note": "🩸 底未確認(20日線下または下向き=下落継続の可能性)"
     },
-    "scorePrev": 49,
+    "scorePrev": 39,
     "streaks": {
      "65": 0,
      "80": 0,
@@ -61372,8 +61373,8 @@
      "revGrowth": 0.4453,
      "epsGrowth": 1.3316,
      "fcfMargin": -0.135,
-     "trailPE": 38.9435,
-     "psr": 7.306,
+     "trailPE": 39.0065,
+     "psr": 7.3178,
      "fyEnd": "2025-12-31",
      "netCash": false,
      "currentRatio": 5.283,
@@ -62117,7 +62118,7 @@
      "ok": false,
      "note": "🩸 底未確認(20日線下または下向き=下落継続の可能性)"
     },
-    "scorePrev": 49,
+    "scorePrev": 64,
     "streaks": {
      "65": 0,
      "80": 0,
@@ -63256,8 +63257,8 @@
      "revGrowth": 0.1647,
      "epsGrowth": 0.062,
      "fcfMargin": 0.3685,
-     "trailPE": 23.7812,
-     "psr": 6.5698,
+     "trailPE": 22.6217,
+     "psr": 6.2495,
      "fyEnd": "2026-05-31",
      "netDebtEbitda": 1.1743,
      "netCash": false,
@@ -63302,8 +63303,8 @@
      "fairBase": 260.51,
      "fairHigh": 487.5,
      "buyCeiling": 195.38,
-     "safetyMarginPct": 55.4,
-     "impliedGrowthPct": 5.6,
+     "safetyMarginPct": 57.5,
+     "impliedGrowthPct": 4.9,
      "assumedBaseGrowthPct": 16.5,
      "note": "簡易DCF(割引率10%・終端3%・実績成長ベース)。仮定に強く依存する参考値であり、精密な企業価値評価の代替ではない"
     }
@@ -64816,7 +64817,7 @@
      "revGrowth": 0.5997,
      "epsGrowth": -1.2194,
      "fcfMargin": 0.2407,
-     "psr": 6.579,
+     "psr": 6.234,
      "fyEnd": "2025-12-31",
      "netDebtEbitda": 32.2381,
      "netCash": false,
@@ -64861,8 +64862,8 @@
      "fairBase": 721.15,
      "fairHigh": 1480.06,
      "buyCeiling": 540.86,
-     "safetyMarginPct": 47.2,
-     "impliedGrowthPct": 11.4,
+     "safetyMarginPct": 50.0,
+     "impliedGrowthPct": 10.6,
      "assumedBaseGrowthPct": 20.0,
      "note": "簡易DCF(割引率10%・終端3%・実績成長ベース)。仮定に強く依存する参考値であり、精密な企業価値評価の代替ではない"
     }
@@ -66713,8 +66714,8 @@
      "revGrowth": -0.2431,
      "epsGrowth": -0.5728,
      "fcfMargin": -0.0709,
-     "trailPE": 13.1429,
-     "psr": 1.955,
+     "trailPE": 12.4286,
+     "psr": 1.8487,
      "fyEnd": "2025-12-31",
      "netDebtEbitda": 6.5705,
      "netCash": false,
@@ -67454,7 +67455,7 @@
      "ok": false,
      "note": "🩸 底未確認(20日線下または下向き=下落継続の可能性)"
     },
-    "scorePrev": 62,
+    "scorePrev": 46,
     "streaks": {
      "65": 0,
      "80": 0,
@@ -68593,8 +68594,8 @@
      "revGrowth": 0.1327,
      "epsGrowth": 0.1261,
      "fcfMargin": 0.1322,
-     "trailPE": 21.2919,
-     "psr": 2.2761,
+     "trailPE": 20.7946,
+     "psr": 2.223,
      "fyEnd": "2025-12-31",
      "netDebtEbitda": -0.8046,
      "netCash": true,
@@ -68639,8 +68640,8 @@
      "fairBase": 72.08,
      "fairHigh": 123.55,
      "buyCeiling": 54.06,
-     "safetyMarginPct": 45.4,
-     "impliedGrowthPct": 5.1,
+     "safetyMarginPct": 46.6,
+     "impliedGrowthPct": 4.8,
      "assumedBaseGrowthPct": 13.3,
      "note": "簡易DCF(割引率10%・終端3%・実績成長ベース)。仮定に強く依存する参考値であり、精密な企業価値評価の代替ではない"
     }
@@ -69350,7 +69351,7 @@
      "ok": true,
      "note": "🟢 底確認(20日線上・上向き)"
     },
-    "scorePrev": 39,
+    "scorePrev": 36,
     "streaks": {
      "65": 0,
      "80": 0,
@@ -70493,7 +70494,7 @@
      "revGrowth": -0.8578,
      "epsGrowth": 1.5318,
      "fcfMargin": -0.3825,
-     "psr": 77.3892,
+     "psr": 78.2615,
      "fyEnd": "2025-12-31",
      "netCash": false,
      "interestCoverage": -8.1345,
@@ -71235,7 +71236,7 @@
      "ok": false,
      "note": "🩸 底未確認(20日線下または下向き=下落継続の可能性)"
     },
-    "scorePrev": 54,
+    "scorePrev": 46,
     "streaks": {
      "65": 0,
      "80": 0,
@@ -72374,8 +72375,8 @@
      "revGrowth": 0.2051,
      "epsGrowth": 0.2297,
      "fcfMargin": 0.3011,
-     "trailPE": 53.5743,
-     "psr": 14.5216,
+     "trailPE": 51.1652,
+     "psr": 13.8686,
      "fyEnd": "2025-12-31",
      "netDebtEbitda": -1.1434,
      "netCash": true,
@@ -72414,13 +72415,13 @@
      "FCF創出の一貫性": 4
     },
     "money": {
-     "score": 5,
+     "score": 10,
      "fairLow": 216.06,
      "fairBase": 452.61,
      "fairHigh": 928.92,
      "buyCeiling": 339.46,
-     "safetyMarginPct": 6.8,
-     "impliedGrowthPct": 19.0,
+     "safetyMarginPct": 11.0,
+     "impliedGrowthPct": 18.4,
      "assumedBaseGrowthPct": 20.0,
      "note": "簡易DCF(割引率10%・終端3%・実績成長ベース)。仮定に強く依存する参考値であり、精密な企業価値評価の代替ではない"
     }
@@ -73130,7 +73131,7 @@
      "ok": false,
      "note": "🩸 底未確認(20日線下または下向き=下落継続の可能性)"
     },
-    "scorePrev": 41,
+    "scorePrev": 51,
     "streaks": {
      "65": 0,
      "80": 0,
@@ -74271,8 +74272,8 @@
      "revGrowth": 0.1512,
      "epsGrowth": -0.4114,
      "fcfMargin": 0.1913,
-     "trailPE": 50.5535,
-     "psr": 11.0418,
+     "trailPE": 54.1045,
+     "psr": 11.8174,
      "fyEnd": "2025-10-31",
      "netDebtEbitda": 6.7124,
      "netCash": false,
@@ -74317,8 +74318,8 @@
      "fairBase": 254.54,
      "fairHigh": 459.25,
      "buyCeiling": 190.91,
-     "safetyMarginPct": -59.7,
-     "impliedGrowthPct": 21.5,
+     "safetyMarginPct": -70.9,
+     "impliedGrowthPct": 22.4,
      "assumedBaseGrowthPct": 15.1,
      "note": "簡易DCF(割引率10%・終端3%・実績成長ベース)。仮定に強く依存する参考値であり、精密な企業価値評価の代替ではない"
     }
@@ -75014,9 +75015,9 @@
    "side": "buy",
    "actionable": true,
    "value": {
-    "score": 84,
-    "tier": "strong",
-    "tierLabel": "🔥強い買い(質↓)",
+    "score": 94,
+    "tier": "absolute",
+    "tierLabel": "🚨絶対的買い場",
     "factors": [
      "1年レンジ下限圏(0%位置) +25",
      "5年レンジ下段(0%位置) +20",
@@ -75025,18 +75026,17 @@
      "マクロ要因の下落(Value好機) +10",
      "5年トレンド上向き +6",
      "買い場帯 +5",
-     "品質スコア38(低) -10",
      "ディフェンシブ銘柄: サイクル補正なし(純チャート判定・実測に基づく)"
     ],
     "bottom": {
      "ok": false,
      "note": "🩸 底未確認(20日線下または下向き=下落継続の可能性)"
     },
-    "scorePrev": 77,
+    "scorePrev": 84,
     "streaks": {
      "65": 2,
      "80": 1,
-     "90": 0
+     "90": 1
     },
     "streakBar": "2026-12-11"
    },
@@ -75070,9 +75070,9 @@
     "note": "5年チャネル下抜け+200日線が下向き継続。前提(テーゼ)の再検証を推奨 / 財務面の警告: FCF赤字が常態(生存力に疑問)"
    },
    "rec": {
-    "score": 84,
+    "score": 94,
     "stars": 5,
-    "level": "A",
+    "level": "S",
     "action": "buy",
     "expReturnPct": 15.28,
     "expDays": 6,
@@ -76107,7 +76107,7 @@
     }
    ],
    "quality": {
-    "score": 38,
+    "score": 44,
     "warnings": [
      "FCF赤字が常態(生存力に疑問)"
     ],
@@ -76117,8 +76117,8 @@
      "revGrowth": 0.1951,
      "epsGrowth": -0.3814,
      "fcfMargin": 0.0568,
-     "trailPE": 33.5203,
-     "psr": 3.8779,
+     "trailPE": 30.5311,
+     "psr": 3.5321,
      "fyEnd": "2025-12-31",
      "netDebtEbitda": 1.1695,
      "netCash": false,
@@ -76136,7 +76136,7 @@
      "profit": 14.8,
      "growth": 10.2,
      "health": 7.1,
-     "valuation": 6
+     "valuation": 12
     }
    },
    "alphas": {
@@ -76162,8 +76162,8 @@
      "fairBase": 181.51,
      "fairHigh": 367.84,
      "buyCeiling": 136.13,
-     "safetyMarginPct": -36.7,
-     "impliedGrowthPct": 23.8,
+     "safetyMarginPct": -24.5,
+     "impliedGrowthPct": 22.5,
      "assumedBaseGrowthPct": 19.5,
      "note": "簡易DCF(割引率10%・終端3%・実績成長ベース)。仮定に強く依存する参考値であり、精密な企業価値評価の代替ではない"
     }
@@ -76876,7 +76876,7 @@
      "ok": false,
      "note": "🩸 底未確認(20日線下または下向き=下落継続の可能性)"
     },
-    "scorePrev": 75,
+    "scorePrev": 72,
     "streaks": {
      "65": 5,
      "80": 0,
@@ -78015,8 +78015,8 @@
      "revGrowth": 2.5633,
      "epsGrowth": 8.9507,
      "fcfMargin": 0.4427,
-     "trailPE": 9.7818,
-     "psr": 6.1765,
+     "trailPE": 10.1809,
+     "psr": 6.4285,
      "fyEnd": "2026-09-03",
      "netDebtEbitda": -0.3268,
      "netCash": true,
@@ -78061,8 +78061,8 @@
      "fairBase": 2698.04,
      "fairHigh": 5537.36,
      "buyCeiling": 2023.53,
-     "safetyMarginPct": 73.1,
-     "impliedGrowthPct": 2.3,
+     "safetyMarginPct": 72.0,
+     "impliedGrowthPct": 2.8,
      "assumedBaseGrowthPct": 20.0,
      "note": "簡易DCF(割引率10%・終端3%・実績成長ベース)。仮定に強く依存する参考値であり、精密な企業価値評価の代替ではない"
     }
@@ -78775,7 +78775,7 @@
      "ok": false,
      "note": "🩸 底未確認(20日線下または下向き=下落継続の可能性)"
     },
-    "scorePrev": 98,
+    "scorePrev": 87,
     "streaks": {
      "65": 7,
      "80": 5,
@@ -79514,8 +79514,8 @@
      "revGrowth": 0.2279,
      "epsGrowth": 0.1414,
      "fcfMargin": 0.199,
-     "trailPE": 189.8706,
-     "psr": 34.904,
+     "trailPE": 184.6471,
+     "psr": 33.9438,
      "fyEnd": "2026-03-31",
      "netDebtEbitda": -2.3943,
      "netCash": true,
@@ -79558,8 +79558,8 @@
      "fairBase": 47.63,
      "fairHigh": 97.76,
      "buyCeiling": 35.73,
-     "safetyMarginPct": -238.8,
-     "impliedGrowthPct": 37.2,
+     "safetyMarginPct": -229.5,
+     "impliedGrowthPct": 36.8,
      "assumedBaseGrowthPct": 20.0,
      "note": "簡易DCF(割引率10%・終端3%・実績成長ベース)。仮定に強く依存する参考値であり、精密な企業価値評価の代替ではない"
     }
@@ -80267,7 +80267,7 @@
      "ok": false,
      "note": "🩸 底未確認(20日線下または下向き=下落継続の可能性)"
     },
-    "scorePrev": 63,
+    "scorePrev": 61,
     "streaks": {
      "65": 0,
      "80": 0,
@@ -81406,8 +81406,8 @@
      "revGrowth": 0.4371,
      "epsGrowth": 1.3536,
      "fcfMargin": 0.3694,
-     "trailPE": 20.6219,
-     "psr": 7.6725,
+     "trailPE": 19.6163,
+     "psr": 7.2984,
      "fyEnd": "2025-12-31",
      "netDebtEbitda": -0.6083,
      "netCash": true,
@@ -81452,8 +81452,8 @@
      "fairBase": 455.44,
      "fairHigh": 934.72,
      "buyCeiling": 341.58,
-     "safetyMarginPct": 59.9,
-     "impliedGrowthPct": 7.7,
+     "safetyMarginPct": 61.8,
+     "impliedGrowthPct": 7.0,
      "assumedBaseGrowthPct": 20.0,
      "note": "簡易DCF(割引率10%・終端3%・実績成長ベース)。仮定に強く依存する参考値であり、精密な企業価値評価の代替ではない"
     },
@@ -83317,7 +83317,7 @@
      "revGrowth": 2.0185,
      "epsGrowth": 0.5389,
      "fcfMargin": -2.3044,
-     "psr": 103.0798,
+     "psr": 96.4606,
      "fyEnd": "2025-12-31",
      "netCash": true,
      "currentRatio": 15.5039,
@@ -85898,7 +85898,7 @@
      "ok": false,
      "note": "🩸 底未確認(20日線下または下向き=下落継続の可能性)"
     },
-    "scorePrev": 63,
+    "scorePrev": 49,
     "streaks": {
      "65": 0,
      "80": 0,
@@ -87039,7 +87039,7 @@
      "revGrowth": 0.2045,
      "epsGrowth": 0.2108,
      "fcfMargin": -0.0717,
-     "psr": 8.2119,
+     "psr": 8.3097,
      "fyEnd": "2017-12-31",
      "netCash": true,
      "currentRatio": 9.9305,
@@ -87784,7 +87784,7 @@
      "ok": false,
      "note": "🩸 底未確認(20日線下または下向き=下落継続の可能性)"
     },
-    "scorePrev": 97,
+    "scorePrev": 86,
     "streaks": {
      "65": 42,
      "80": 4,
@@ -88923,8 +88923,8 @@
      "revGrowth": 0.1104,
      "epsGrowth": 2.4307,
      "fcfMargin": 0.3089,
-     "trailPE": 48.9259,
-     "psr": 8.2604,
+     "trailPE": 47.0593,
+     "psr": 7.9452,
      "fyEnd": "2025-12-31",
      "netDebtEbitda": -1.2235,
      "netCash": true,
@@ -88961,13 +88961,13 @@
      "FCF創出の一貫性": 4
     },
     "money": {
-     "score": 2,
+     "score": 5,
      "fairLow": 43.76,
      "fairBase": 65.94,
      "fairHigh": 106.06,
      "buyCeiling": 49.45,
-     "safetyMarginPct": -0.2,
-     "impliedGrowthPct": 11.1,
+     "safetyMarginPct": 3.7,
+     "impliedGrowthPct": 10.5,
      "assumedBaseGrowthPct": 11.0,
      "note": "簡易DCF(割引率10%・終端3%・実績成長ベース)。仮定に強く依存する参考値であり、精密な企業価値評価の代替ではない"
     }
@@ -90818,7 +90818,7 @@
      "revGrowth": 0.4372,
      "epsGrowth": -1.0101,
      "fcfMargin": 0.0944,
-     "psr": 11.8568,
+     "psr": 11.3935,
      "fyEnd": "2025-12-31",
      "netDebtEbitda": 4.1701,
      "netCash": false,
@@ -90862,8 +90862,8 @@
      "fairBase": 8.11,
      "fairHigh": 16.65,
      "buyCeiling": 6.08,
-     "safetyMarginPct": -133.5,
-     "impliedGrowthPct": 31.8,
+     "safetyMarginPct": -124.4,
+     "impliedGrowthPct": 31.3,
      "assumedBaseGrowthPct": 20.0,
      "note": "簡易DCF(割引率10%・終端3%・実績成長ベース)。仮定に強く依存する参考値であり、精密な企業価値評価の代替ではない"
     }
@@ -91576,7 +91576,7 @@
      "ok": false,
      "note": "🩸 底未確認(20日線下または下向き=下落継続の可能性)"
     },
-    "scorePrev": 98,
+    "scorePrev": 87,
     "streaks": {
      "65": 18,
      "80": 6,
@@ -94547,8 +94547,8 @@
      "opMargin": 0.18,
      "revGrowth": 0.1987,
      "fcfMargin": 0.1822,
-     "trailPE": 23.1804,
-     "psr": 3.2471,
+     "trailPE": 22.6598,
+     "psr": 3.1742,
      "fyEnd": "2025-12-31",
      "netDebtEbitda": 1.8414,
      "netCash": false,
@@ -94593,8 +94593,8 @@
      "fairBase": 129.38,
      "fairHigh": 264.64,
      "buyCeiling": 97.04,
-     "safetyMarginPct": 65.2,
-     "impliedGrowthPct": 5.6,
+     "safetyMarginPct": 66.0,
+     "impliedGrowthPct": 5.3,
      "assumedBaseGrowthPct": 19.9,
      "note": "簡易DCF(割引率10%・終端3%・実績成長ベース)。仮定に強く依存する参考値であり、精密な企業価値評価の代替ではない"
     }
@@ -95307,7 +95307,7 @@
      "ok": false,
      "note": "🩸 底未確認(20日線下または下向き=下落継続の可能性)"
     },
-    "scorePrev": 77,
+    "scorePrev": 74,
     "streaks": {
      "65": 4,
      "80": 0,
@@ -95752,8 +95752,8 @@
      "revGrowth": 1.753,
      "epsGrowth": -7.9671,
      "fcfMargin": 0.5677,
-     "trailPE": 1.3891,
-     "psr": 0.72,
+     "trailPE": 1.1604,
+     "psr": 0.6015,
      "fyEnd": "2026-07-03",
      "netDebtEbitda": -0.3798,
      "netCash": true,
@@ -95797,8 +95797,8 @@
      "fairBase": 4182.08,
      "fairHigh": 8583.16,
      "buyCeiling": 3136.56,
-     "safetyMarginPct": 97.6,
-     "impliedGrowthPct": -39.3,
+     "safetyMarginPct": 98.0,
+     "impliedGrowthPct": -43.8,
      "assumedBaseGrowthPct": 20.0,
      "note": "簡易DCF(割引率10%・終端3%・実績成長ベース)。仮定に強く依存する参考値であり、精密な企業価値評価の代替ではない"
     }
@@ -96508,7 +96508,7 @@
      "ok": false,
      "note": "🩸 底未確認(20日線下または下向き=下落継続の可能性)"
     },
-    "scorePrev": 60,
+    "scorePrev": 57,
     "streaks": {
      "65": 0,
      "80": 0,
@@ -97415,7 +97415,7 @@
      "ok": false,
      "note": "🩸 底未確認(20日線下または下向き=下落継続の可能性)"
     },
-    "scorePrev": 91,
+    "scorePrev": 96,
     "streaks": {
      "65": 30,
      "80": 4,
@@ -98555,7 +98555,7 @@
      "revGrowth": 0.5158,
      "epsGrowth": 0.3345,
      "fcfMargin": 0.3662,
-     "trailPE": 33.6878,
+     "trailPE": 32.7463,
      "fyEnd": "2025-12-31",
      "netCash": true,
      "currentRatio": 1.2619,
@@ -99295,7 +99295,7 @@
      "ok": true,
      "note": "🟢 底確認(20日線上・上向き)"
     },
-    "scorePrev": 15,
+    "scorePrev": 12,
     "streaks": {
      "65": 0,
      "80": 0,
@@ -100434,8 +100434,8 @@
      "revGrowth": 0.0974,
      "epsGrowth": 0.4101,
      "fcfMargin": 0.0896,
-     "trailPE": 41.5847,
-     "psr": 3.1414,
+     "trailPE": 41.5403,
+     "psr": 3.138,
      "fyEnd": "2025-12-31",
      "netDebtEbitda": 1.9632,
      "netCash": false,
@@ -100480,7 +100480,7 @@
      "fairBase": 142.65,
      "fairHigh": 220.98,
      "buyCeiling": 106.99,
-     "safetyMarginPct": -44.6,
+     "safetyMarginPct": -44.4,
      "impliedGrowthPct": 14.7,
      "assumedBaseGrowthPct": 9.7,
      "note": "簡易DCF(割引率10%・終端3%・実績成長ベース)。仮定に強く依存する参考値であり、精密な企業価値評価の代替ではない"
@@ -101190,7 +101190,7 @@
      "ok": true,
      "note": "🟢 底確認(20日線上・上向き)"
     },
-    "scorePrev": 37,
+    "scorePrev": 39,
     "streaks": {
      "65": 0,
      "80": 0,
@@ -102329,8 +102329,8 @@
      "revGrowth": 0.0224,
      "epsGrowth": 0.0019,
      "fcfMargin": 0.0788,
-     "trailPE": 20.1788,
-     "psr": 1.987,
+     "trailPE": 19.5492,
+     "psr": 1.925,
      "fyEnd": "2025-12-31",
      "netDebtEbitda": 1.7983,
      "netCash": false,
@@ -102374,8 +102374,8 @@
      "fairBase": 324.04,
      "fairHigh": 401.15,
      "buyCeiling": 243.03,
-     "safetyMarginPct": -81.1,
-     "impliedGrowthPct": 10.3,
+     "safetyMarginPct": -75.4,
+     "impliedGrowthPct": 9.8,
      "assumedBaseGrowthPct": 2.2,
      "note": "簡易DCF(割引率10%・終端3%・実績成長ベース)。仮定に強く依存する参考値であり、精密な企業価値評価の代替ではない"
     }
@@ -103715,8 +103715,8 @@
      "revGrowth": 0.0897,
      "epsGrowth": 2.1469,
      "fcfMargin": 0.131,
-     "trailPE": 44.385,
-     "psr": 5.4591,
+     "trailPE": 38.7185,
+     "psr": 4.7621,
      "fyEnd": "2025-12-31",
      "netDebtEbitda": -6.3746,
      "netCash": true,
@@ -103759,8 +103759,8 @@
      "fairBase": 431.27,
      "fairHigh": 653.13,
      "buyCeiling": 323.45,
-     "safetyMarginPct": -82.1,
-     "impliedGrowthPct": 17.0,
+     "safetyMarginPct": -58.8,
+     "impliedGrowthPct": 15.2,
      "assumedBaseGrowthPct": 9.0,
      "note": "簡易DCF(割引率10%・終端3%・実績成長ベース)。仮定に強く依存する参考値であり、精密な企業価値評価の代替ではない"
     }
@@ -104472,7 +104472,7 @@
      "ok": false,
      "note": "🩸 底未確認(20日線下または下向き=下落継続の可能性)"
     },
-    "scorePrev": 46,
+    "scorePrev": 68,
     "streaks": {
      "65": 1,
      "80": 0,
@@ -105614,8 +105614,8 @@
      "revGrowth": 0.1914,
      "epsGrowth": -0.645,
      "fcfMargin": 0.0749,
-     "trailPE": 59.1972,
-     "psr": 2.4906,
+     "trailPE": 57.5459,
+     "psr": 2.4211,
      "fyEnd": "2025-12-31",
      "netDebtEbitda": 4.1773,
      "netCash": false,
@@ -105660,8 +105660,8 @@
      "fairBase": 188.75,
      "fairHigh": 378.92,
      "buyCeiling": 141.56,
-     "safetyMarginPct": 31.6,
-     "impliedGrowthPct": 14.0,
+     "safetyMarginPct": 33.5,
+     "impliedGrowthPct": 13.6,
      "assumedBaseGrowthPct": 19.1,
      "note": "簡易DCF(割引率10%・終端3%・実績成長ベース)。仮定に強く依存する参考値であり、精密な企業価値評価の代替ではない"
     }
@@ -106372,7 +106372,7 @@
      "ok": false,
      "note": "🩸 底未確認(20日線下または下向き=下落継続の可能性)"
     },
-    "scorePrev": 48,
+    "scorePrev": 65,
     "streaks": {
      "65": 1,
      "80": 0,
@@ -107514,8 +107514,8 @@
      "revGrowth": -0.1218,
      "epsGrowth": -0.016,
      "fcfMargin": 3.6993,
-     "trailPE": 26.497,
-     "psr": 54.0273,
+     "trailPE": 24.2545,
+     "psr": 49.455,
      "fyEnd": "2012-12-31",
      "netDebtEbitda": 5.8374,
      "netCash": false,
@@ -107553,13 +107553,13 @@
      "FCF創出の一貫性": 4
     },
     "money": {
-     "score": 0,
+     "score": 2,
      "fairLow": 70.75,
      "fairBase": 70.75,
      "fairHigh": 81.86,
      "buyCeiling": 53.06,
-     "safetyMarginPct": -23.6,
-     "impliedGrowthPct": 2.9,
+     "safetyMarginPct": -13.1,
+     "impliedGrowthPct": 1.7,
      "assumedBaseGrowthPct": 0.0,
      "note": "簡易DCF(割引率10%・終端3%・実績成長ベース)。仮定に強く依存する参考値であり、精密な企業価値評価の代替ではない"
     }
@@ -108269,7 +108269,7 @@
      "ok": false,
      "note": "🩸 底未確認(20日線下または下向き=下落継続の可能性)"
     },
-    "scorePrev": 75,
+    "scorePrev": 77,
     "streaks": {
      "65": 2,
      "80": 0,
@@ -109410,8 +109410,8 @@
      "revGrowth": 0.0639,
      "epsGrowth": 0.0695,
      "fcfMargin": 0.3874,
-     "trailPE": 20.0936,
-     "psr": 5.0171,
+     "trailPE": 19.5397,
+     "psr": 4.8788,
      "fyEnd": "2025-12-31",
      "netDebtEbitda": 3.0253,
      "netCash": false,
@@ -109453,8 +109453,8 @@
      "fairBase": 450.92,
      "fairHigh": 632.47,
      "buyCeiling": 338.19,
-     "safetyMarginPct": 31.5,
-     "impliedGrowthPct": 1.3,
+     "safetyMarginPct": 33.4,
+     "impliedGrowthPct": 0.9,
      "assumedBaseGrowthPct": 6.4,
      "note": "簡易DCF(割引率10%・終端3%・実績成長ベース)。仮定に強く依存する参考値であり、精密な企業価値評価の代替ではない"
     }
@@ -110150,13 +110150,14 @@
    "side": "none",
    "actionable": false,
    "value": {
-    "score": 30,
+    "score": 35,
     "tier": "none",
     "tierLabel": "-",
     "factors": [
      "5年レンジ下段(0%位置) +20",
      "5年トレンド上向き +6",
-     "200日線上向き +4"
+     "200日線上向き +4",
+     "品質スコア70(高) +5"
     ],
     "bottom": {
      "ok": false,
@@ -110200,7 +110201,7 @@
     "note": ""
    },
    "rec": {
-    "score": 30,
+    "score": 35,
     "stars": 2,
     "level": "-",
     "action": "hold",
@@ -111293,7 +111294,7 @@
     }
    ],
    "quality": {
-    "score": 64,
+    "score": 70,
     "warnings": [
      "金融業: 簡易モデル(負債指標は業種特性上評価対象外)"
     ],
@@ -111303,8 +111304,8 @@
      "revGrowth": 0.0794,
      "epsGrowth": 0.1607,
      "fcfMargin": 0.364,
-     "trailPE": 32.0027,
-     "psr": 8.8686,
+     "trailPE": 31.3704,
+     "psr": 8.6934,
      "fyEnd": "2025-12-31",
      "netDebtEbitda": 1.3876,
      "netCash": false,
@@ -111323,7 +111324,7 @@
      "profit": 19.7,
      "growth": 12.9,
      "health": 25.0,
-     "valuation": 6
+     "valuation": 12
     }
    },
    "alphas": {
@@ -111347,8 +111348,8 @@
      "fairBase": 413.33,
      "fairHigh": 607.23,
      "buyCeiling": 310.0,
-     "safetyMarginPct": -13.5,
-     "impliedGrowthPct": 9.6,
+     "safetyMarginPct": -11.3,
+     "impliedGrowthPct": 9.4,
      "assumedBaseGrowthPct": 7.9,
      "note": "簡易DCF(割引率10%・終端3%・実績成長ベース)。仮定に強く依存する参考値であり、精密な企業価値評価の代替ではない"
     }
@@ -113195,8 +113196,8 @@
      "revGrowth": 0.0492,
      "epsGrowth": -0.3176,
      "fcfMargin": 0.1507,
-     "trailPE": 53.198,
-     "psr": 3.0316,
+     "trailPE": 51.2787,
+     "psr": 2.9223,
      "fyEnd": "2026-09-30",
      "netDebtEbitda": 2.8247,
      "netCash": false,
@@ -113236,13 +113237,13 @@
      "FCF創出の一貫性": 4
     },
     "money": {
-     "score": 0,
+     "score": 2,
      "fairLow": 153.02,
      "fairBase": 183.45,
      "fairHigh": 246.25,
      "buyCeiling": 137.58,
-     "safetyMarginPct": -18.6,
-     "impliedGrowthPct": 7.2,
+     "safetyMarginPct": -14.3,
+     "impliedGrowthPct": 6.7,
      "assumedBaseGrowthPct": 4.9,
      "note": "簡易DCF(割引率10%・終端3%・実績成長ベース)。仮定に強く依存する参考値であり、精密な企業価値評価の代替ではない"
     }
@@ -115090,8 +115091,8 @@
      "revGrowth": 0.1642,
      "epsGrowth": -0.2912,
      "fcfMargin": 0.5233,
-     "trailPE": 40.4395,
-     "psr": 2.4963,
+     "trailPE": 40.0321,
+     "psr": 2.4712,
      "fyEnd": "2025-12-31",
      "netDebtEbitda": 0.3835,
      "netCash": false,
@@ -115134,8 +115135,8 @@
      "fairBase": 5570.71,
      "fairHigh": 10409.27,
      "buyCeiling": 4178.04,
-     "safetyMarginPct": 88.0,
-     "impliedGrowthPct": -13.2,
+     "safetyMarginPct": 88.1,
+     "impliedGrowthPct": -13.4,
      "assumedBaseGrowthPct": 16.4,
      "note": "簡易DCF(割引率10%・終端3%・実績成長ベース)。仮定に強く依存する参考値であり、精密な企業価値評価の代替ではない"
     }
@@ -115843,7 +115844,7 @@
      "ok": true,
      "note": "🟢 底確認(20日線上・上向き)"
     },
-    "scorePrev": 27,
+    "scorePrev": 25,
     "streaks": {
      "65": 0,
      "80": 0,
@@ -116982,7 +116983,7 @@
      "revGrowth": 0.034,
      "epsGrowth": -1.063,
      "fcfMargin": 0.5556,
-     "psr": 7.5694,
+     "psr": 7.4074,
      "fyEnd": "2025-12-31",
      "netDebtEbitda": 1.7403,
      "netCash": false,
@@ -117026,8 +117027,8 @@
      "fairBase": 258.93,
      "fairHigh": 331.96,
      "buyCeiling": 194.19,
-     "safetyMarginPct": 10.1,
-     "impliedGrowthPct": 1.9,
+     "safetyMarginPct": 12.0,
+     "impliedGrowthPct": 1.7,
      "assumedBaseGrowthPct": 3.4,
      "note": "簡易DCF(割引率10%・終端3%・実績成長ベース)。仮定に強く依存する参考値であり、精密な企業価値評価の代替ではない"
     }
@@ -118872,8 +118873,8 @@
      "revGrowth": 0.0019,
      "epsGrowth": -0.0345,
      "fcfMargin": 0.0471,
-     "trailPE": 16.5429,
-     "psr": 0.6404,
+     "trailPE": 16.2667,
+     "psr": 0.6297,
      "fyEnd": "2026-05-31",
      "netCash": true,
      "currentRatio": 1.9609,
@@ -118915,8 +118916,8 @@
      "fairBase": 30.6,
      "fairHigh": 35.61,
      "buyCeiling": 22.95,
-     "safetyMarginPct": -13.5,
-     "impliedGrowthPct": 1.9,
+     "safetyMarginPct": -11.6,
+     "impliedGrowthPct": 1.7,
      "assumedBaseGrowthPct": 0.2,
      "note": "簡易DCF(割引率10%・終端3%・実績成長ベース)。仮定に強く依存する参考値であり、精密な企業価値評価の代替ではない"
     }
@@ -120767,8 +120768,8 @@
      "revGrowth": -0.1166,
      "epsGrowth": -0.292,
      "fcfMargin": 0.1335,
-     "trailPE": 36.2249,
-     "psr": 3.9553,
+     "trailPE": 34.0119,
+     "psr": 3.7136,
      "fyEnd": "2025-11-02",
      "netDebtEbitda": 2.1842,
      "netCash": false,
@@ -120812,8 +120813,8 @@
      "fairBase": 267.32,
      "fairHigh": 309.29,
      "buyCeiling": 200.49,
-     "safetyMarginPct": -150.7,
-     "impliedGrowthPct": 12.4,
+     "safetyMarginPct": -135.4,
+     "impliedGrowthPct": 11.6,
      "assumedBaseGrowthPct": 0.0,
      "note": "簡易DCF(割引率10%・終端3%・実績成長ベース)。仮定に強く依存する参考値であり、精密な企業価値評価の代替ではない"
     }
@@ -121521,7 +121522,7 @@
      "ok": false,
      "note": "🩸 底未確認(20日線下または下向き=下落継続の可能性)"
     },
-    "scorePrev": 16,
+    "scorePrev": 14,
     "streaks": {
      "65": 0,
      "80": 0,
@@ -122662,8 +122663,8 @@
      "revGrowth": -0.0021,
      "epsGrowth": -0.1487,
      "fcfMargin": 0.6221,
-     "trailPE": 78.003,
-     "psr": 8.7519,
+     "trailPE": 72.6231,
+     "psr": 8.1483,
      "fyEnd": "2026-08-31",
      "netDebtEbitda": -0.6578,
      "netCash": true,
@@ -122703,13 +122704,13 @@
      "FCF創出の一貫性": 4
     },
     "money": {
-     "score": 0,
+     "score": 2,
      "fairLow": 215.58,
      "fairBase": 215.58,
      "fairHigh": 249.43,
      "buyCeiling": 161.68,
-     "safetyMarginPct": -19.0,
-     "impliedGrowthPct": 2.4,
+     "safetyMarginPct": -10.8,
+     "impliedGrowthPct": 1.4,
      "assumedBaseGrowthPct": 0.0,
      "note": "簡易DCF(割引率10%・終端3%・実績成長ベース)。仮定に強く依存する参考値であり、精密な企業価値評価の代替ではない"
     }
@@ -123422,7 +123423,7 @@
      "ok": false,
      "note": "🩸 底未確認(20日線下または下向き=下落継続の可能性)"
     },
-    "scorePrev": 61,
+    "scorePrev": 63,
     "streaks": {
      "65": 0,
      "80": 0,
@@ -124561,8 +124562,8 @@
      "revGrowth": 0.1181,
      "epsGrowth": -0.1631,
      "fcfMargin": 0.0359,
-     "trailPE": 27.3741,
-     "psr": 0.725,
+     "trailPE": 25.8269,
+     "psr": 0.6841,
      "fyEnd": "2025-12-31",
      "netDebtEbitda": 2.0559,
      "netCash": false,
@@ -124602,13 +124603,13 @@
      "FCF創出の一貫性": 4
     },
     "money": {
-     "score": 15,
+     "score": 20,
      "fairLow": 327.17,
      "fairBase": 507.4,
      "fairHigh": 834.49,
      "buyCeiling": 380.55,
-     "safetyMarginPct": 28.6,
-     "impliedGrowthPct": 7.3,
+     "safetyMarginPct": 32.7,
+     "impliedGrowthPct": 6.5,
      "assumedBaseGrowthPct": 11.8,
      "note": "簡易DCF(割引率10%・終端3%・実績成長ベース)。仮定に強く依存する参考値であり、精密な企業価値評価の代替ではない"
     }
@@ -126460,8 +126461,8 @@
      "revGrowth": 0.2342,
      "epsGrowth": 0.2035,
      "fcfMargin": 6.4799,
-     "trailPE": 33.8018,
-     "psr": 1.2988,
+     "trailPE": 34.7387,
+     "psr": 1.3348,
      "fyEnd": "2025-12-31",
      "netCash": true,
      "fcfPosYears": 5,
@@ -127211,7 +127212,7 @@
      "ok": false,
      "note": "🩸 底未確認(20日線下または下向き=下落継続の可能性)"
     },
-    "scorePrev": 70,
+    "scorePrev": 50,
     "streaks": {
      "65": 0,
      "80": 0,
@@ -128350,8 +128351,8 @@
      "revGrowth": 0.0826,
      "epsGrowth": -0.0661,
      "fcfMargin": 0.3182,
-     "trailPE": 16.1768,
-     "psr": 2.4646,
+     "trailPE": 16.5354,
+     "psr": 2.5193,
      "fyEnd": "2025-12-31",
      "netDebtEbitda": 2.158,
      "netCash": false,
@@ -128395,8 +128396,8 @@
      "fairBase": 282.18,
      "fairHigh": 418.56,
      "buyCeiling": 211.64,
-     "safetyMarginPct": 64.3,
-     "impliedGrowthPct": -5.9,
+     "safetyMarginPct": 63.6,
+     "impliedGrowthPct": -5.6,
      "assumedBaseGrowthPct": 8.3,
      "note": "簡易DCF(割引率10%・終端3%・実績成長ベース)。仮定に強く依存する参考値であり、精密な企業価値評価の代替ではない"
     }
@@ -130248,8 +130249,8 @@
      "revGrowth": 0.1828,
      "epsGrowth": 0.02,
      "fcfMargin": 0.1877,
-     "trailPE": 13.649,
-     "psr": 2.5343,
+     "trailPE": 12.7632,
+     "psr": 2.3698,
      "fyEnd": "2025-12-31",
      "netDebtEbitda": 0.5436,
      "netCash": false,
@@ -130294,8 +130295,8 @@
      "fairBase": 218.19,
      "fairHigh": 428.36,
      "buyCeiling": 163.64,
-     "safetyMarginPct": 70.4,
-     "impliedGrowthPct": 1.8,
+     "safetyMarginPct": 72.3,
+     "impliedGrowthPct": 0.9,
      "assumedBaseGrowthPct": 18.3,
      "note": "簡易DCF(割引率10%・終端3%・実績成長ベース)。仮定に強く依存する参考値であり、精密な企業価値評価の代替ではない"
     }
@@ -131004,7 +131005,7 @@
      "ok": false,
      "note": "🩸 底未確認(20日線下または下向き=下落継続の可能性)"
     },
-    "scorePrev": 43,
+    "scorePrev": 51,
     "streaks": {
      "65": 0,
      "80": 0,
@@ -132144,8 +132145,8 @@
      "revGrowth": 0.1632,
      "epsGrowth": 0.3335,
      "fcfMargin": 0.1962,
-     "trailPE": 11.9168,
-     "psr": 1.5144,
+     "trailPE": 11.6084,
+     "psr": 1.4752,
      "fyEnd": "2025-12-31",
      "netCash": false,
      "fcfPosYears": 5,
@@ -132183,8 +132184,8 @@
      "fairBase": 1172.4,
      "fairHigh": 2184.91,
      "buyCeiling": 879.3,
-     "safetyMarginPct": 80.5,
-     "impliedGrowthPct": -6.0,
+     "safetyMarginPct": 81.0,
+     "impliedGrowthPct": -6.4,
      "assumedBaseGrowthPct": 16.3,
      "note": "簡易DCF(割引率10%・終端3%・実績成長ベース)。仮定に強く依存する参考値であり、精密な企業価値評価の代替ではない"
     }
@@ -132891,7 +132892,7 @@
      "ok": false,
      "note": "🩸 底未確認(20日線下または下向き=下落継続の可能性)"
     },
-    "scorePrev": 20,
+    "scorePrev": 9,
     "streaks": {
      "65": 0,
      "80": 0,
@@ -134029,8 +134030,8 @@
      "revGrowth": 0.0708,
      "epsGrowth": 0.1778,
      "fcfMargin": 0.1017,
-     "trailPE": 16.6124,
-     "psr": 1.3004,
+     "trailPE": 16.9891,
+     "psr": 1.3299,
      "fyEnd": "2025-12-31",
      "netCash": false,
      "currentRatio": 0.9653,
@@ -134071,8 +134072,8 @@
      "fairBase": 732.41,
      "fairHigh": 1048.79,
      "buyCeiling": 549.31,
-     "safetyMarginPct": 35.7,
-     "impliedGrowthPct": 1.1,
+     "safetyMarginPct": 34.3,
+     "impliedGrowthPct": 1.4,
      "assumedBaseGrowthPct": 7.1,
      "note": "簡易DCF(割引率10%・終端3%・実績成長ベース)。仮定に強く依存する参考値であり、精密な企業価値評価の代替ではない"
     }
@@ -134782,7 +134783,7 @@
      "ok": false,
      "note": "🩸 底未確認(20日線下または下向き=下落継続の可能性)"
     },
-    "scorePrev": 83,
+    "scorePrev": 63,
     "streaks": {
      "65": 0,
      "80": 0,
@@ -135923,7 +135924,7 @@
      "revGrowth": -0.1104,
      "epsGrowth": -0.2294,
      "fcfMargin": 0.0145,
-     "psr": 4.3437,
+     "psr": 4.1297,
      "fyEnd": "2025-12-31",
      "netCash": false,
      "fcfPosYears": 2,
@@ -135962,8 +135963,8 @@
      "fairBase": 6.33,
      "fairHigh": 7.32,
      "buyCeiling": 4.75,
-     "safetyMarginPct": -1397.5,
-     "impliedGrowthPct": 37.4,
+     "safetyMarginPct": -1323.7,
+     "impliedGrowthPct": 36.6,
      "assumedBaseGrowthPct": 0.0,
      "note": "簡易DCF(割引率10%・終端3%・実績成長ベース)。仮定に強く依存する参考値であり、精密な企業価値評価の代替ではない"
     }
@@ -136675,7 +136676,7 @@
      "ok": false,
      "note": "🩸 底未確認(20日線下または下向き=下落継続の可能性)"
     },
-    "scorePrev": 63,
+    "scorePrev": 94,
     "streaks": {
      "65": 1,
      "80": 1,
@@ -137815,7 +137816,7 @@
      "revGrowth": 1.0431,
      "epsGrowth": -0.9715,
      "fcfMargin": 0.8616,
-     "psr": 1.2336,
+     "psr": 1.0873,
      "fyEnd": "2025-12-31",
      "netCash": true,
      "fcfPosYears": 5,
@@ -137853,8 +137854,8 @@
      "fairBase": 4512.66,
      "fairHigh": 9261.62,
      "buyCeiling": 3384.49,
-     "safetyMarginPct": 97.2,
-     "impliedGrowthPct": -36.3,
+     "safetyMarginPct": 97.6,
+     "impliedGrowthPct": -39.4,
      "assumedBaseGrowthPct": 20.0,
      "note": "簡易DCF(割引率10%・終端3%・実績成長ベース)。仮定に強く依存する参考値であり、精密な企業価値評価の代替ではない"
     }
@@ -138561,7 +138562,7 @@
      "ok": false,
      "note": "🩸 底未確認(20日線下または下向き=下落継続の可能性)"
     },
-    "scorePrev": 38,
+    "scorePrev": 20,
     "streaks": {
      "65": 0,
      "80": 0,
@@ -139700,8 +139701,8 @@
      "revGrowth": 0.038,
      "epsGrowth": 0.0697,
      "fcfMargin": 0.062,
-     "trailPE": 27.7715,
-     "psr": 1.6294,
+     "trailPE": 26.6449,
+     "psr": 1.5633,
      "fyEnd": "2025-07-31",
      "netDebtEbitda": 1.0332,
      "netCash": false,
@@ -139745,8 +139746,8 @@
      "fairBase": 153.81,
      "fairHigh": 199.59,
      "buyCeiling": 115.35,
-     "safetyMarginPct": -68.3,
-     "impliedGrowthPct": 10.8,
+     "safetyMarginPct": -61.5,
+     "impliedGrowthPct": 10.3,
      "assumedBaseGrowthPct": 3.8,
      "note": "簡易DCF(割引率10%・終端3%・実績成長ベース)。仮定に強く依存する参考値であり、精密な企業価値評価の代替ではない"
     }
@@ -140455,7 +140456,7 @@
      "ok": true,
      "note": "🟢 底確認(20日線上・上向き)"
     },
-    "scorePrev": 6,
+    "scorePrev": 5,
     "streaks": {
      "65": 0,
      "80": 0,
@@ -141594,8 +141595,8 @@
      "revGrowth": 0.0408,
      "epsGrowth": 0.3684,
      "fcfMargin": 0.0243,
-     "trailPE": 38.8299,
-     "psr": 0.6217,
+     "trailPE": 38.3707,
+     "psr": 0.6143,
      "fyEnd": "2025-12-27",
      "netDebtEbitda": 3.0235,
      "netCash": false,
@@ -141640,8 +141641,8 @@
      "fairBase": 71.19,
      "fairHigh": 93.17,
      "buyCeiling": 53.39,
-     "safetyMarginPct": -60.4,
-     "impliedGrowthPct": 10.5,
+     "safetyMarginPct": -58.5,
+     "impliedGrowthPct": 10.3,
      "assumedBaseGrowthPct": 4.1,
      "note": "簡易DCF(割引率10%・終端3%・実績成長ベース)。仮定に強く依存する参考値であり、精密な企業価値評価の代替ではない"
     }
@@ -142337,21 +142338,20 @@
    "side": "none",
    "actionable": true,
    "value": {
-    "score": 39,
+    "score": 49,
     "tier": "none",
     "tierLabel": "-",
     "factors": [
      "5年レンジ下段(0%位置) +20",
      "高値-58%の暴落水準 +20",
      "5年トレンド上向き +6",
-     "品質スコア33(低) -10",
      "セクター資金流入 +3"
     ],
     "bottom": {
      "ok": false,
      "note": "🩸 底未確認(20日線下または下向き=下落継続の可能性)"
     },
-    "scorePrev": 47,
+    "scorePrev": 39,
     "streaks": {
      "65": 0,
      "80": 0,
@@ -142389,8 +142389,8 @@
     "note": "5年チャネル下抜け+200日線が下向き継続。前提(テーゼ)の再検証を推奨 / 財務面の警告: 売上成長マイナス"
    },
    "rec": {
-    "score": 39,
-    "stars": 2,
+    "score": 49,
+    "stars": 3,
     "level": "-",
     "action": "hold",
     "expReturnPct": null,
@@ -143482,7 +143482,7 @@
     }
    ],
    "quality": {
-    "score": 33,
+    "score": 40,
     "warnings": [
      "売上成長マイナス"
     ],
@@ -143492,8 +143492,8 @@
      "revGrowth": -0.0738,
      "epsGrowth": -0.5963,
      "fcfMargin": 0.0562,
-     "trailPE": 15.1979,
-     "psr": 0.4188,
+     "trailPE": 13.9049,
+     "psr": 0.3832,
      "fyEnd": "2025-12-31",
      "netDebtEbitda": 3.0814,
      "netCash": false,
@@ -143512,7 +143512,7 @@
      "profit": 7.6,
      "growth": 0.0,
      "health": 7.0,
-     "valuation": 18
+     "valuation": 25
     }
    },
    "alphas": {
@@ -143533,13 +143533,13 @@
      "FCF創出の一貫性": 4
     },
     "money": {
-     "score": 20,
+     "score": 25,
      "fairLow": 93.71,
      "fairBase": 93.71,
      "fairHigh": 108.42,
      "buyCeiling": 70.28,
-     "safetyMarginPct": 36.9,
-     "impliedGrowthPct": -6.5,
+     "safetyMarginPct": 42.3,
+     "impliedGrowthPct": -7.8,
      "assumedBaseGrowthPct": 0.0,
      "note": "簡易DCF(割引率10%・終端3%・実績成長ベース)。仮定に強く依存する参考値であり、精密な企業価値評価の代替ではない"
     }
@@ -144235,15 +144235,14 @@
    "side": "none",
    "actionable": false,
    "value": {
-    "score": 41,
-    "tier": "none",
-    "tierLabel": "-",
+    "score": 51,
+    "tier": "watch",
+    "tierLabel": "👀監視",
     "factors": [
      "5年レンジ下段(0%位置) +20",
      "高値-24% +14",
      "RSI32 +8",
      "5年トレンド上向き +6",
-     "品質スコア36(低) -10",
      "セクター資金流入 +3"
     ],
     "bottom": {
@@ -144288,9 +144287,9 @@
     "note": ""
    },
    "rec": {
-    "score": 41,
+    "score": 51,
     "stars": 3,
-    "level": "-",
+    "level": "C",
     "action": "hold",
     "expReturnPct": null,
     "expDays": null,
@@ -145381,7 +145380,7 @@
     }
    ],
    "quality": {
-    "score": 36,
+    "score": 42,
     "warnings": [],
     "metrics": {
      "roe": -0.2567,
@@ -145389,8 +145388,8 @@
      "revGrowth": 0.0119,
      "epsGrowth": -0.1587,
      "fcfMargin": 0.1106,
-     "trailPE": 22.64,
-     "psr": 2.0905,
+     "trailPE": 20.2714,
+     "psr": 1.8718,
      "fyEnd": "2025-12-31",
      "netDebtEbitda": 2.7211,
      "netCash": false,
@@ -145409,7 +145408,7 @@
      "profit": 7.4,
      "growth": 2.6,
      "health": 13.8,
-     "valuation": 12
+     "valuation": 18
     }
    },
    "alphas": {
@@ -145435,8 +145434,8 @@
      "fairBase": 54.03,
      "fairHigh": 64.8,
      "buyCeiling": 40.52,
-     "safetyMarginPct": -46.7,
-     "impliedGrowthPct": 6.4,
+     "safetyMarginPct": -31.3,
+     "impliedGrowthPct": 4.9,
      "assumedBaseGrowthPct": 1.2,
      "note": "簡易DCF(割引率10%・終端3%・実績成長ベース)。仮定に強く依存する参考値であり、精密な企業価値評価の代替ではない"
     }
@@ -146144,7 +146143,7 @@
      "ok": false,
      "note": "🩸 底未確認(20日線下または下向き=下落継続の可能性)"
     },
-    "scorePrev": 54,
+    "scorePrev": 46,
     "streaks": {
      "65": 0,
      "80": 0,
@@ -147283,8 +147282,8 @@
      "revGrowth": 0.0431,
      "epsGrowth": -0.0047,
      "fcfMargin": 0.0477,
-     "trailPE": 18.1505,
-     "psr": 1.249,
+     "trailPE": 17.1893,
+     "psr": 1.1829,
      "fyEnd": "2025-12-27",
      "netDebtEbitda": 0.8009,
      "netCash": false,
@@ -147329,8 +147328,8 @@
      "fairBase": 23.13,
      "fairHigh": 30.48,
      "buyCeiling": 17.35,
-     "safetyMarginPct": -61.6,
-     "impliedGrowthPct": 10.8,
+     "safetyMarginPct": -53.1,
+     "impliedGrowthPct": 10.0,
      "assumedBaseGrowthPct": 4.3,
      "note": "簡易DCF(割引率10%・終端3%・実績成長ベース)。仮定に強く依存する参考値であり、精密な企業価値評価の代替ではない"
     }
@@ -148038,7 +148037,7 @@
      "ok": true,
      "note": "🟢 底確認(20日線上・上向き)"
     },
-    "scorePrev": 24,
+    "scorePrev": 30,
     "streaks": {
      "65": 0,
      "80": 0,
@@ -149177,8 +149176,8 @@
      "revGrowth": 0.0907,
      "epsGrowth": 0.2488,
      "fcfMargin": 0.5782,
-     "trailPE": 84.5113,
-     "psr": 14.082,
+     "trailPE": 83.8959,
+     "psr": 13.9795,
      "fyEnd": "2025-12-31",
      "netDebtEbitda": 0.9193,
      "netCash": false,
@@ -149222,8 +149221,8 @@
      "fairBase": 176.82,
      "fairHigh": 268.55,
      "buyCeiling": 132.61,
-     "safetyMarginPct": -5.6,
-     "impliedGrowthPct": 9.8,
+     "safetyMarginPct": -4.9,
+     "impliedGrowthPct": 9.7,
      "assumedBaseGrowthPct": 9.1,
      "note": "簡易DCF(割引率10%・終端3%・実績成長ベース)。仮定に強く依存する参考値であり、精密な企業価値評価の代替ではない"
     }
@@ -149935,7 +149934,7 @@
      "ok": false,
      "note": "🩸 底未確認(20日線下または下向き=下落継続の可能性)"
     },
-    "scorePrev": 52,
+    "scorePrev": 69,
     "streaks": {
      "65": 1,
      "80": 0,
@@ -151073,8 +151072,8 @@
      "revGrowth": 2.667,
      "epsGrowth": -4.8717,
      "fcfMargin": 0.1675,
-     "trailPE": 17.9167,
-     "psr": 1.0779,
+     "trailPE": 17.3571,
+     "psr": 1.0443,
      "fyEnd": "2025-12-31",
      "netCash": false,
      "currentRatio": 0.711,
@@ -151116,8 +151115,8 @@
      "fairBase": 121.06,
      "fairHigh": 248.46,
      "buyCeiling": 90.8,
-     "safetyMarginPct": 87.6,
-     "impliedGrowthPct": -8.6,
+     "safetyMarginPct": 88.0,
+     "impliedGrowthPct": -9.1,
      "assumedBaseGrowthPct": 20.0,
      "note": "簡易DCF(割引率10%・終端3%・実績成長ベース)。仮定に強く依存する参考値であり、精密な企業価値評価の代替ではない"
     }
@@ -151831,7 +151830,7 @@
      "ok": false,
      "note": "🩸 底未確認(20日線下または下向き=下落継続の可能性)"
     },
-    "scorePrev": 99,
+    "scorePrev": 96,
     "streaks": {
      "65": 68,
      "80": 4,
@@ -152972,8 +152971,8 @@
      "revGrowth": 0.4542,
      "epsGrowth": 0.6193,
      "fcfMargin": 0.2484,
-     "trailPE": 17.311,
-     "psr": 3.0316,
+     "trailPE": 16.5552,
+     "psr": 2.8993,
      "fyEnd": "2023-12-31",
      "netDebtEbitda": -1.1823,
      "netCash": true,
@@ -153016,8 +153015,8 @@
      "fairBase": 252.57,
      "fairHigh": 518.36,
      "buyCeiling": 189.43,
-     "safetyMarginPct": 76.4,
-     "impliedGrowthPct": 0.4,
+     "safetyMarginPct": 77.5,
+     "impliedGrowthPct": -0.2,
      "assumedBaseGrowthPct": 20.0,
      "note": "簡易DCF(割引率10%・終端3%・実績成長ベース)。仮定に強く依存する参考値であり、精密な企業価値評価の代替ではない"
     }
@@ -154866,8 +154865,8 @@
      "revGrowth": 0.1121,
      "epsGrowth": -0.0332,
      "fcfMargin": 0.0794,
-     "trailPE": 40.8824,
-     "psr": 3.0669,
+     "trailPE": 38.4987,
+     "psr": 2.8881,
      "fyEnd": "2026-03-29",
      "netDebtEbitda": 1.3811,
      "netCash": false,
@@ -154910,8 +154909,8 @@
      "fairBase": 111.99,
      "fairHigh": 181.04,
      "buyCeiling": 83.99,
-     "safetyMarginPct": -42.7,
-     "impliedGrowthPct": 16.0,
+     "safetyMarginPct": -34.4,
+     "impliedGrowthPct": 15.2,
      "assumedBaseGrowthPct": 11.2,
      "note": "簡易DCF(割引率10%・終端3%・実績成長ベース)。仮定に強く依存する参考値であり、精密な企業価値評価の代替ではない"
     }
@@ -156762,8 +156761,8 @@
      "revGrowth": -0.0634,
      "epsGrowth": -0.0428,
      "fcfMargin": 0.7688,
-     "trailPE": 144.7368,
-     "psr": 21.3542,
+     "trailPE": 138.9474,
+     "psr": 20.5,
      "fyEnd": "2025-12-31",
      "netDebtEbitda": -0.4753,
      "netCash": true,
@@ -156807,8 +156806,8 @@
      "fairBase": 70.2,
      "fairHigh": 81.22,
      "buyCeiling": 52.65,
-     "safetyMarginPct": -135.0,
-     "impliedGrowthPct": 11.6,
+     "safetyMarginPct": -125.6,
+     "impliedGrowthPct": 11.0,
      "assumedBaseGrowthPct": 0.0,
      "note": "簡易DCF(割引率10%・終端3%・実績成長ベース)。仮定に強く依存する参考値であり、精密な企業価値評価の代替ではない"
     }
@@ -157518,7 +157517,7 @@
      "ok": true,
      "note": "🟢 底確認(20日線上・上向き)"
     },
-    "scorePrev": 55,
+    "scorePrev": 54,
     "streaks": {
      "65": 0,
      "80": 0,
@@ -158660,8 +158659,8 @@
      "revGrowth": 0.3347,
      "epsGrowth": -0.6694,
      "fcfMargin": 0.027,
-     "trailPE": 243.1391,
-     "psr": 10.7562,
+     "trailPE": 260.9801,
+     "psr": 11.5455,
      "fyEnd": "2025-12-31",
      "netDebtEbitda": 25.09,
      "netCash": false,
@@ -158706,8 +158705,8 @@
      "fairBase": 47.73,
      "fairHigh": 97.97,
      "buyCeiling": 35.8,
-     "safetyMarginPct": -669.1,
-     "impliedGrowthPct": 49.7,
+     "safetyMarginPct": -725.6,
+     "impliedGrowthPct": 50.8,
      "assumedBaseGrowthPct": 20.0,
      "note": "簡易DCF(割引率10%・終端3%・実績成長ベース)。仮定に強く依存する参考値であり、精密な企業価値評価の代替ではない"
     }
@@ -160560,8 +160559,8 @@
      "revGrowth": 0.1853,
      "epsGrowth": 0.3497,
      "fcfMargin": -0.0313,
-     "trailPE": 237.6154,
-     "psr": 4.3182,
+     "trailPE": 249.3077,
+     "psr": 4.5307,
      "fyEnd": "2025-12-28",
      "netDebtEbitda": -7.7111,
      "netCash": true,
@@ -162446,8 +162445,8 @@
      "revGrowth": 0.1014,
      "epsGrowth": 0.1392,
      "fcfMargin": 0.0309,
-     "trailPE": 53.2293,
-     "psr": 1.6153,
+     "trailPE": 50.5241,
+     "psr": 1.5332,
      "fyEnd": "2026-08-30",
      "netDebtEbitda": -1.1347,
      "netCash": true,
@@ -162492,8 +162491,8 @@
      "fairBase": 528.88,
      "fairHigh": 828.94,
      "buyCeiling": 396.66,
-     "safetyMarginPct": -108.9,
-     "impliedGrowthPct": 20.1,
+     "safetyMarginPct": -98.3,
+     "impliedGrowthPct": 19.4,
      "assumedBaseGrowthPct": 10.1,
      "note": "簡易DCF(割引率10%・終端3%・実績成長ベース)。仮定に強く依存する参考値であり、精密な企業価値評価の代替ではない"
     }
@@ -163202,7 +163201,7 @@
      "ok": false,
      "note": "🩸 底未確認(20日線下または下向き=下落継続の可能性)"
     },
-    "scorePrev": 27,
+    "scorePrev": 30,
     "streaks": {
      "65": 0,
      "80": 0,
@@ -164341,8 +164340,8 @@
      "revGrowth": 0.1424,
      "epsGrowth": -0.0138,
      "fcfMargin": 0.1283,
-     "trailPE": 36.4806,
-     "psr": 3.8561,
+     "trailPE": 35.9,
+     "psr": 3.7948,
      "fyEnd": "2025-12-31",
      "netDebtEbitda": 3.0672,
      "netCash": false,
@@ -164387,8 +164386,8 @@
      "fairBase": 514.5,
      "fairHigh": 905.84,
      "buyCeiling": 385.87,
-     "safetyMarginPct": 52.5,
-     "impliedGrowthPct": 4.2,
+     "safetyMarginPct": 53.2,
+     "impliedGrowthPct": 4.0,
      "assumedBaseGrowthPct": 14.2,
      "note": "簡易DCF(割引率10%・終端3%・実績成長ベース)。仮定に強く依存する参考値であり、精密な企業価値評価の代替ではない"
     }
@@ -165097,7 +165096,7 @@
      "ok": true,
      "note": "🟢 底確認(20日線上・上向き)"
     },
-    "scorePrev": 28,
+    "scorePrev": 26,
     "streaks": {
      "65": 0,
      "80": 0,
@@ -166236,8 +166235,8 @@
      "revGrowth": 0.245,
      "epsGrowth": -0.7293,
      "fcfMargin": 0.3966,
-     "trailPE": 1166.525,
-     "psr": 33.3699,
+     "trailPE": 1099.55,
+     "psr": 31.454,
      "fyEnd": "2026-07-31",
      "netDebtEbitda": -0.3371,
      "netCash": true,
@@ -166281,8 +166280,8 @@
      "fairBase": 287.11,
      "fairHigh": 589.25,
      "buyCeiling": 215.33,
-     "safetyMarginPct": -62.5,
-     "impliedGrowthPct": 26.7,
+     "safetyMarginPct": -53.2,
+     "impliedGrowthPct": 25.9,
      "assumedBaseGrowthPct": 20.0,
      "note": "簡易DCF(割引率10%・終端3%・実績成長ベース)。仮定に強く依存する参考値であり、精密な企業価値評価の代替ではない"
     }
@@ -166990,7 +166989,7 @@
      "ok": false,
      "note": "🩸 底未確認(20日線下または下向き=下落継続の可能性)"
     },
-    "scorePrev": 21,
+    "scorePrev": 23,
     "streaks": {
      "65": 0,
      "80": 0,
@@ -168129,8 +168128,8 @@
      "revGrowth": 0.1062,
      "epsGrowth": 1.0143,
      "fcfMargin": 2.2093,
-     "trailPE": 46.717,
-     "psr": 76.8596,
+     "trailPE": 43.4965,
+     "psr": 71.5612,
      "fyEnd": "2017-12-31",
      "netDebtEbitda": -0.4039,
      "netCash": true,
@@ -168171,8 +168170,8 @@
      "fairBase": 200.18,
      "fairHigh": 318.11,
      "buyCeiling": 150.13,
-     "safetyMarginPct": -34.4,
-     "impliedGrowthPct": 14.6,
+     "safetyMarginPct": -25.2,
+     "impliedGrowthPct": 13.6,
      "assumedBaseGrowthPct": 10.6,
      "note": "簡易DCF(割引率10%・終端3%・実績成長ベース)。仮定に強く依存する参考値であり、精密な企業価値評価の代替ではない"
     }
@@ -170025,7 +170024,7 @@
      "revGrowth": 0.094,
      "epsGrowth": -0.5113,
      "fcfMargin": 0.3375,
-     "trailPE": 20.5213,
+     "trailPE": 21.9169,
      "fyEnd": "2025-12-31",
      "netDebtEbitda": -3.2936,
      "netCash": true,
@@ -171906,8 +171905,8 @@
      "revGrowth": 0.0326,
      "epsGrowth": 0.0045,
      "fcfMargin": 0.174,
-     "trailPE": 26.568,
-     "psr": 4.6839,
+     "trailPE": 26.142,
+     "psr": 4.6088,
      "fyEnd": "2026-06-30",
      "netDebtEbitda": 0.5631,
      "netCash": false,
@@ -171952,8 +171951,8 @@
      "fairBase": 98.02,
      "fairHigh": 125.13,
      "buyCeiling": 73.51,
-     "safetyMarginPct": -79.4,
-     "impliedGrowthPct": 11.1,
+     "safetyMarginPct": -76.6,
+     "impliedGrowthPct": 10.9,
      "assumedBaseGrowthPct": 3.3,
      "note": "簡易DCF(割引率10%・終端3%・実績成長ベース)。仮定に強く依存する参考値であり、精密な企業価値評価の代替ではない"
     }
@@ -172661,7 +172660,7 @@
      "ok": false,
      "note": "🩸 底未確認(20日線下または下向き=下落継続の可能性)"
     },
-    "scorePrev": 23,
+    "scorePrev": 28,
     "streaks": {
      "65": 0,
      "80": 0,
@@ -173800,8 +173799,8 @@
      "revGrowth": 0.0187,
      "epsGrowth": 0.2329,
      "fcfMargin": 0.1105,
-     "trailPE": 31.4868,
-     "psr": 8.5893,
+     "trailPE": 30.9803,
+     "psr": 8.4511,
      "fyEnd": "2025-12-31",
      "netDebtEbitda": 2.1502,
      "netCash": false,
@@ -173846,8 +173845,8 @@
      "fairBase": 16.67,
      "fairHigh": 20.41,
      "buyCeiling": 12.5,
-     "safetyMarginPct": -474.1,
-     "impliedGrowthPct": 25.6,
+     "safetyMarginPct": -464.9,
+     "impliedGrowthPct": 25.4,
      "assumedBaseGrowthPct": 1.9,
      "note": "簡易DCF(割引率10%・終端3%・実績成長ベース)。仮定に強く依存する参考値であり、精密な企業価値評価の代替ではない"
     }
@@ -174556,7 +174555,7 @@
      "ok": false,
      "note": "🩸 底未確認(20日線下または下向き=下落継続の可能性)"
     },
-    "scorePrev": 8,
+    "scorePrev": 10,
     "streaks": {
      "65": 0,
      "80": 0,
@@ -175695,8 +175694,8 @@
      "revGrowth": 0.0473,
      "epsGrowth": 0.1264,
      "fcfMargin": 0.0211,
-     "trailPE": 46.4322,
-     "psr": 1.4209,
+     "trailPE": 45.4835,
+     "psr": 1.3919,
      "fyEnd": "2026-01-31",
      "netDebtEbitda": 0.59,
      "netCash": false,
@@ -175740,8 +175739,8 @@
      "fairBase": 31.49,
      "fairHigh": 42.02,
      "buyCeiling": 23.62,
-     "safetyMarginPct": -302.5,
-     "impliedGrowthPct": 23.6,
+     "safetyMarginPct": -294.3,
+     "impliedGrowthPct": 23.3,
      "assumedBaseGrowthPct": 4.7,
      "note": "簡易DCF(割引率10%・終端3%・実績成長ベース)。仮定に強く依存する参考値であり、精密な企業価値評価の代替ではない"
     }
@@ -176451,7 +176450,7 @@
      "ok": false,
      "note": "🩸 底未確認(20日線下または下向き=下落継続の可能性)"
     },
-    "scorePrev": 59,
+    "scorePrev": 60,
     "streaks": {
      "65": 0,
      "80": 0,
@@ -177590,8 +177589,8 @@
      "revGrowth": 0.0297,
      "epsGrowth": 0.0507,
      "fcfMargin": 0.1497,
-     "trailPE": 36.2026,
-     "psr": 7.1447,
+     "trailPE": 34.5352,
+     "psr": 6.8156,
      "fyEnd": "2025-12-31",
      "netDebtEbitda": 1.2318,
      "netCash": false,
@@ -177636,8 +177635,8 @@
      "fairBase": 162.78,
      "fairHigh": 206.0,
      "buyCeiling": 122.08,
-     "safetyMarginPct": -224.9,
-     "impliedGrowthPct": 18.9,
+     "safetyMarginPct": -210.0,
+     "impliedGrowthPct": 18.2,
      "assumedBaseGrowthPct": 3.0,
      "note": "簡易DCF(割引率10%・終端3%・実績成長ベース)。仮定に強く依存する参考値であり、精密な企業価値評価の代替ではない"
     }
@@ -178350,7 +178349,7 @@
      "ok": false,
      "note": "🩸 底未確認(20日線下または下向き=下落継続の可能性)"
     },
-    "scorePrev": 91,
+    "scorePrev": 99,
     "streaks": {
      "65": 7,
      "80": 7,
@@ -179487,8 +179486,8 @@
      "opMargin": 0.2588,
      "revGrowth": 0.0007,
      "fcfMargin": 0.2227,
-     "trailPE": 18.6414,
-     "psr": 3.08,
+     "trailPE": 17.6,
+     "psr": 2.9079,
      "fyEnd": "2025-12-31",
      "netDebtEbitda": 0.5808,
      "netCash": false,
@@ -179528,13 +179527,13 @@
      "FCF創出の一貫性": 4
     },
     "money": {
-     "score": 0,
+     "score": 2,
      "fairLow": 46.32,
      "fairBase": 46.43,
      "fairHigh": 53.83,
      "buyCeiling": 34.82,
-     "safetyMarginPct": -16.4,
-     "impliedGrowthPct": 2.2,
+     "safetyMarginPct": -9.9,
+     "impliedGrowthPct": 1.4,
      "assumedBaseGrowthPct": 0.1,
      "note": "簡易DCF(割引率10%・終端3%・実績成長ベース)。仮定に強く依存する参考値であり、精密な企業価値評価の代替ではない"
     }
@@ -180230,23 +180229,22 @@
    "side": "buy",
    "actionable": false,
    "value": {
-    "score": 53,
-    "tier": "none",
-    "tierLabel": "-(質↓)",
+    "score": 63,
+    "tier": "watch",
+    "tierLabel": "👀監視",
     "factors": [
      "1年レンジ下限圏(0%位置) +25",
      "高値-16% +8",
      "RSI30 売られ過ぎ +15",
      "5年トレンド上向き +6",
      "200日線上向き +4",
-     "買い場帯 +5",
-     "品質スコア36(低) -10"
+     "買い場帯 +5"
     ],
     "bottom": {
      "ok": false,
      "note": "🩸 底未確認(20日線下または下向き=下落継続の可能性)"
     },
-    "scorePrev": 26,
+    "scorePrev": 53,
     "streaks": {
      "65": 0,
      "80": 0,
@@ -180284,8 +180282,8 @@
     "note": ""
    },
    "rec": {
-    "score": 53,
-    "stars": 3,
+    "score": 63,
+    "stars": 4,
     "level": "C",
     "action": "hold",
     "expReturnPct": null,
@@ -181377,7 +181375,7 @@
     }
    ],
    "quality": {
-    "score": 36,
+    "score": 42,
     "warnings": [
      "売上成長マイナス"
     ],
@@ -181386,8 +181384,8 @@
      "revGrowth": -0.0464,
      "epsGrowth": -0.3036,
      "fcfMargin": 0.184,
-     "trailPE": 32.0226,
-     "psr": 2.2625,
+     "trailPE": 29.9351,
+     "psr": 2.115,
      "fyEnd": "2025-12-31",
      "netCash": false,
      "currentRatio": 1.1547,
@@ -181402,7 +181400,7 @@
      "profit": 6.6,
      "growth": 0.1,
      "health": 23.0,
-     "valuation": 6
+     "valuation": 12
     }
    },
    "alphas": {
@@ -181423,13 +181421,13 @@
      "FCF創出の一貫性": 4
     },
     "money": {
-     "score": 2,
+     "score": 5,
      "fairLow": 204.07,
      "fairBase": 204.07,
      "fairHigh": 236.11,
      "buyCeiling": 153.05,
-     "safetyMarginPct": -4.0,
-     "impliedGrowthPct": 0.5,
+     "safetyMarginPct": 2.7,
+     "impliedGrowthPct": -0.4,
      "assumedBaseGrowthPct": 0.0,
      "note": "簡易DCF(割引率10%・終端3%・実績成長ベース)。仮定に強く依存する参考値であり、精密な企業価値評価の代替ではない"
     }
@@ -181447,10 +181445,6 @@
    "tradePolicy": "accumulate",
    "noAlloc": false,
    "history": [
-    {
-     "d": "2026-07-06",
-     "c": 63995.015625
-    },
     {
      "d": "2026-07-07",
      "c": 63297.394531
@@ -182085,36 +182079,40 @@
     },
     {
      "d": "2026-12-12",
-     "c": 47693.71875
+     "c": 47602.0625
+    },
+    {
+     "d": "2026-12-13",
+     "c": 48207.929688
     }
    ],
    "state": "BUY",
-   "price": 47693.7188,
-   "top": 83900.3488,
-   "bottom": 63218.3973,
-   "band": 620.4585,
-   "pctInRange": -75.1,
-   "distToBottomPct": -24.56,
-   "distToTopPct": 75.91,
-   "smaShort": 53658.6256,
-   "smaLong": 64995.9812,
-   "smaTrend": 69836.3869,
+   "price": 48207.9297,
+   "top": 83956.8133,
+   "bottom": 63184.1214,
+   "band": 623.1808,
+   "pctInRange": -72.1,
+   "distToBottomPct": -23.7,
+   "distToTopPct": 74.16,
+   "smaShort": 53003.89,
+   "smaLong": 64342.4899,
+   "smaTrend": 69705.2447,
    "trend": "down",
-   "trend200DownDays": 34,
+   "trend200DownDays": 35,
    "cross": null,
    "brokeAboveRecently": true,
    "brokeBelowRecently": true,
    "trendMethod": "pivot",
    "cycleHalfDays": 7,
-   "rsi": 32.5,
-   "atr": 3371.5313,
-   "atrPct": 7.07,
+   "rsi": 34.0,
+   "atr": 3239.7067,
+   "atrPct": 6.72,
    "high52w": 86602.9141,
-   "drawdownPct": 44.9,
+   "drawdownPct": 44.3,
    "macroDriven": false,
-   "topLong": 106562.1732,
-   "bottomLong": 90135.4053,
-   "pctInRangeLong": -258.4,
+   "topLong": 106609.2923,
+   "bottomLong": 90168.6441,
+   "pctInRangeLong": -255.2,
    "trendLong": "up",
    "longRangeAvailable": true,
    "longTermLow": true,
@@ -182131,8 +182129,8 @@
     "factors": [
      "1年レンジ下限圏(0%位置) +25",
      "5年レンジ下段(0%位置) +20",
-     "高値-45%の暴落水準 +20",
-     "RSI32 +8",
+     "高値-44%の暴落水準 +20",
+     "RSI34 +8",
      "個別要因の下落の疑い(falling knife) -15",
      "5年トレンド上向き +6",
      "買い場帯 +5",
@@ -182144,11 +182142,11 @@
     },
     "scorePrev": 74,
     "streaks": {
-     "65": 37,
+     "65": 38,
      "80": 0,
      "90": 0
     },
-    "streakBar": "2026-12-12"
+    "streakBar": "2026-12-13"
    },
    "momentum": {
     "signal": "none",
@@ -182165,10 +182163,10 @@
     "stars": 4,
     "level": "B",
     "action": "buy",
-    "expReturnPct": 75.91,
+    "expReturnPct": 74.16,
     "expDays": 7,
     "expPeriodLabel": "約7営業日",
-    "annualizedPct": 2732.8,
+    "annualizedPct": 2669.8,
     "note": "🟦購入検討"
    },
    "histW": [
@@ -183249,8 +183247,8 @@
      "c": 46408.9492
     },
     {
-     "d": "2026-12-12",
-     "c": 47693.7188
+     "d": "2026-12-13",
+     "c": 48207.9297
     }
    ]
   },
@@ -183266,10 +183264,6 @@
    "tradePolicy": "accumulate",
    "noAlloc": false,
    "history": [
-    {
-     "d": "2026-07-06",
-     "c": 1797.57373
-    },
     {
      "d": "2026-07-07",
      "c": 1768.511475
@@ -183904,36 +183898,40 @@
     },
     {
      "d": "2026-12-12",
-     "c": 1462.859985
+     "c": 1457.706421
+    },
+    {
+     "d": "2026-12-13",
+     "c": 1483.160034
     }
    ],
    "state": "BUY",
-   "price": 1462.86,
-   "top": 2626.6388,
-   "bottom": 1772.384,
-   "band": 25.6276,
-   "pctInRange": -36.2,
-   "distToBottomPct": -17.46,
-   "distToTopPct": 79.56,
-   "smaShort": 1560.9539,
-   "smaLong": 1873.9232,
-   "smaTrend": 2058.693,
+   "price": 1483.16,
+   "top": 2629.2831,
+   "bottom": 1771.2406,
+   "band": 25.7413,
+   "pctInRange": -33.6,
+   "distToBottomPct": -16.26,
+   "distToTopPct": 77.28,
+   "smaShort": 1549.4117,
+   "smaLong": 1856.3643,
+   "smaTrend": 2055.972,
    "trend": "down",
-   "trend200DownDays": 42,
+   "trend200DownDays": 43,
    "cross": null,
    "brokeAboveRecently": true,
    "brokeBelowRecently": true,
    "trendMethod": "pivot",
    "cycleHalfDays": 7,
-   "rsi": 35.2,
-   "atr": 101.1078,
-   "atrPct": 6.91,
+   "rsi": 37.5,
+   "atr": 97.2407,
+   "atrPct": 6.56,
    "high52w": 2776.4683,
-   "drawdownPct": 47.3,
+   "drawdownPct": 46.6,
    "macroDriven": null,
-   "topLong": 2939.0749,
-   "bottomLong": 2430.2309,
-   "pctInRangeLong": -190.1,
+   "topLong": 2939.1666,
+   "bottomLong": 2430.1068,
+   "pctInRangeLong": -186.0,
    "trendLong": "down",
    "longRangeAvailable": true,
    "longTermLow": true,
@@ -183951,7 +183949,7 @@
      "1年レンジ下限圏(0%位置) +25",
      "5年レンジ下段(0%位置) +20",
      "高値-47%の暴落水準 +20",
-     "RSI35 +8",
+     "RSI38 +8",
      "買い場帯 +5",
      "半減期サイクル: 底形成ウィンドウ +5"
     ],
@@ -183959,13 +183957,13 @@
      "ok": false,
      "note": "🩸 底未確認(20日線下または下向き=下落継続の可能性)"
     },
-    "scorePrev": 89,
+    "scorePrev": 83,
     "streaks": {
-     "65": 37,
-     "80": 5,
+     "65": 38,
+     "80": 6,
      "90": 0
     },
-    "streakBar": "2026-12-12"
+    "streakBar": "2026-12-13"
    },
    "momentum": {
     "signal": "none",
@@ -183982,10 +183980,10 @@
     "stars": 5,
     "level": "A",
     "action": "buy",
-    "expReturnPct": 79.56,
+    "expReturnPct": 77.28,
     "expDays": 7,
     "expPeriodLabel": "約7営業日",
-    "annualizedPct": 2864.2,
+    "annualizedPct": 2782.1,
     "note": "🟦購入検討"
    },
    "histW": [
@@ -185066,8 +185064,8 @@
      "c": 1431.2723
     },
     {
-     "d": "2026-12-12",
-     "c": 1462.86
+     "d": "2026-12-13",
+     "c": 1483.16
     }
    ]
   },
@@ -187537,20 +187535,20 @@
     },
     {
      "d": "2026-12-11",
-     "c": 43.292
+     "c": 43.681999
     }
    ],
    "state": "BUY",
-   "price": 43.292,
+   "price": 43.682,
    "top": 46.6683,
    "bottom": 45.6591,
    "band": 0.0303,
-   "pctInRange": -234.6,
-   "distToBottomPct": -5.18,
-   "distToTopPct": 7.8,
-   "smaShort": 44.2182,
-   "smaLong": 50.808,
-   "smaTrend": 64.8699,
+   "pctInRange": -195.9,
+   "distToBottomPct": -4.33,
+   "distToTopPct": 6.84,
+   "smaShort": 44.2377,
+   "smaLong": 50.8158,
+   "smaTrend": 64.8719,
    "trend": "down",
    "trend200DownDays": 50,
    "cross": null,
@@ -187558,15 +187556,15 @@
    "brokeBelowRecently": true,
    "trendMethod": "pivot",
    "cycleHalfDays": 7,
-   "rsi": 39.4,
-   "atr": 1.8002,
-   "atrPct": 4.16,
+   "rsi": 40.4,
+   "atr": 1.8275,
+   "atrPct": 4.18,
    "high52w": 115.08,
-   "drawdownPct": 62.4,
+   "drawdownPct": 62.0,
    "macroDriven": true,
    "topLong": 64.1041,
    "bottomLong": 55.3387,
-   "pctInRangeLong": -137.4,
+   "pctInRangeLong": -133.0,
    "trendLong": "up",
    "longRangeAvailable": true,
    "longTermLow": true,
@@ -187577,14 +187575,13 @@
    "side": "buy",
    "actionable": true,
    "value": {
-    "score": 94,
-    "tier": "absolute",
-    "tierLabel": "🚨絶対的買い場",
+    "score": 86,
+    "tier": "strong",
+    "tierLabel": "🔥強い買い",
     "factors": [
      "1年レンジ下限圏(0%位置) +25",
      "5年レンジ下段(0%位置) +20",
      "高値-62%の暴落水準 +20",
-     "RSI39 +8",
      "マクロ要因の下落(Value好機) +10",
      "5年トレンド上向き +6",
      "買い場帯 +5"
@@ -187593,11 +187590,11 @@
      "ok": false,
      "note": "🩸 底未確認(20日線下または下向き=下落継続の可能性)"
     },
-    "scorePrev": 76,
+    "scorePrev": 94,
     "streaks": {
      "65": 3,
      "80": 1,
-     "90": 1
+     "90": 0
     },
     "streakBar": "2026-12-11"
    },
@@ -187612,15 +187609,15 @@
     "note": "5年チャネル下抜け+200日線が下向き継続。前提(テーゼ)の再検証を推奨"
    },
    "rec": {
-    "score": 94,
+    "score": 86,
     "stars": 5,
-    "level": "S",
+    "level": "A",
     "action": "buy",
-    "expReturnPct": 7.8,
+    "expReturnPct": 6.84,
     "expDays": 7,
     "expPeriodLabel": "約7営業日",
-    "annualizedPct": 280.8,
-    "note": "🚨絶対的買い場"
+    "annualizedPct": 246.2,
+    "note": "🔥強い買い"
    },
    "histW": [
     {
@@ -188701,7 +188698,7 @@
     },
     {
      "d": "2026-12-11",
-     "c": 43.292
+     "c": 43.682
     }
    ]
   }
@@ -188734,7 +188731,7 @@
    },
    "lockupDays": 180,
    "phaseLabel": "S-1機密提出済",
-   "daysToListing": -58,
+   "daysToListing": -59,
    "beneficiaries": [
     {
      "ticker": "GOOGL",
@@ -188855,7 +188852,7 @@
    },
    "lockupDays": 180,
    "phaseLabel": "S-1機密提出済",
-   "daysToListing": 109,
+   "daysToListing": 108,
    "beneficiaries": [
     {
      "ticker": "MSFT",
@@ -188992,13 +188989,6 @@
    "detail": "🩸 底未確認(20日線下または下向き=下落継続の可能性) / 1年レンジ下限圏(0%位置) +25 / 5年レンジ下段(0%位置) +20 / 高値-33%の暴落水準 +20"
   },
   {
-   "type": "THESIS_REVIEW",
-   "ticker": "RKLB",
-   "priority": 2,
-   "title": "🧐 RKLB テーゼ見直し(新規)",
-   "detail": "5年チャネル下抜け+200日線が下向き継続。前提(テーゼ)の再検証を推奨 / 財務面の警告: FCF赤字・重警告: インタレストカバレッジ-8.6倍・FCF赤字が常態(生存力に疑問)"
-  },
-  {
    "type": "BUY_STRONG",
    "ticker": "ASML",
    "priority": 2,
@@ -189030,8 +189020,15 @@
    "type": "BUY_STRONG",
    "ticker": "AMAT",
    "priority": 2,
-   "title": "🔥 AMAT 強い買い (スコア83) ✅確定(5日連続) 🩸",
+   "title": "🔥 AMAT 強い買い (スコア88) ✅確定(5日連続) 🩸",
    "detail": "🩸 底未確認(20日線下または下向き=下落継続の可能性) / 1年レンジ下限圏(0%位置) +25 / 5年レンジ下段(0%位置) +20"
+  },
+  {
+   "type": "BUY_ABSOLUTE",
+   "ticker": "CEG",
+   "priority": 2,
+   "title": "🚨 CEG 絶対的買い場 (スコア94) ⏳速報(1/3日) 🩸",
+   "detail": "🩸 底未確認(20日線下または下向き=下落継続の可能性) / 1年レンジ下限圏(0%位置) +25 / 5年レンジ下段(0%位置) +20 / 高値-40%の暴落水準 +20"
   },
   {
    "type": "BUY_STRONG",
@@ -189079,15 +189076,8 @@
    "type": "BUY_STRONG",
    "ticker": "eth",
    "priority": 2,
-   "title": "🔥 eth 強い買い (スコア83) ✅確定(5日連続) 🩸",
+   "title": "🔥 eth 強い買い (スコア83) ✅確定(6日連続) 🩸",
    "detail": "🩸 底未確認(20日線下または下向き=下落継続の可能性) / 1年レンジ下限圏(0%位置) +25 / 5年レンジ下段(0%位置) +20"
-  },
-  {
-   "type": "BUY_ABSOLUTE",
-   "ticker": "silver",
-   "priority": 2,
-   "title": "🚨 silver 絶対的買い場 (スコア94) ⏳速報(1/3日) 🩸",
-   "detail": "🩸 底未確認(20日線下または下向き=下落継続の可能性) / 1年レンジ下限圏(0%位置) +25 / 5年レンジ下段(0%位置) +20 / 高値-62%の暴落水準 +20"
   },
   {
    "type": "IPO_EVENT",
@@ -189167,13 +189157,6 @@
    "detail": "🩸 底未確認(20日線下または下向き=下落継続の可能性) / 1年レンジ下限圏(0%位置) +25 / 高値-49%の暴落水準 +20"
   },
   {
-   "type": "BUY_STRONG",
-   "ticker": "CEG",
-   "priority": 3,
-   "title": "🔥 CEG 強い買い (スコア84) ⏳速報(1/3日) 🩸",
-   "detail": "🩸 底未確認(20日線下または下向き=下落継続の可能性) / 1年レンジ下限圏(0%位置) +25 / 5年レンジ下段(0%位置) +20"
-  },
-  {
    "type": "BUY_CONSIDER",
    "ticker": "MU",
    "priority": 3,
@@ -189227,7 +189210,7 @@
    "ticker": "btc",
    "priority": 3,
    "title": "🟦 btc 購入検討 (スコア74)",
-   "detail": "1年レンジ下限圏(0%位置) +25 / 5年レンジ下段(0%位置) +20 / 高値-45%の暴落水準 +20"
+   "detail": "1年レンジ下限圏(0%位置) +25 / 5年レンジ下段(0%位置) +20 / 高値-44%の暴落水準 +20"
   },
   {
    "type": "BUY_CONSIDER",
@@ -189237,10 +189220,17 @@
    "detail": "1年レンジ下限圏(0%位置) +25 / 5年レンジ下段(0%位置) +20 / 高値-30% +14"
   },
   {
+   "type": "BUY_STRONG",
+   "ticker": "silver",
+   "priority": 3,
+   "title": "🔥 silver 強い買い (スコア86) ⏳速報(1/3日) 🩸",
+   "detail": "🩸 底未確認(20日線下または下向き=下落継続の可能性) / 1年レンジ下限圏(0%位置) +25 / 5年レンジ下段(0%位置) +20"
+  },
+  {
    "type": "MACRO_EVENT",
    "ticker": "CPI",
    "priority": 2,
-   "title": "📊 CPIまであと1日(2026-12-13)",
+   "title": "📊 CPIまであと0日(2026-12-13)",
    "detail": "消費者物価(月中旬・目安)。インフレ再加速→金利高止まり→ハイテクPER圧縮の経路に注意。発表前の新規買いは控えめに、Valueの押し目リストを準備(下振れ時は好機になりやすい)…"
   }
  ],
@@ -189262,10 +189252,10 @@
   "CLMB": 0.36,
   "DELL": 1.08,
   "ADBE": 1.07,
-  "AMAT": 1.66,
+  "AMAT": 1.68,
   "LRCX": 1.72,
   "SNPS": 1.25,
-  "MU": 1.36,
+  "MU": 1.35,
   "ARM": 1.09,
   "IONQ": 0.85,
   "CEVA": 0.81,
@@ -189273,9 +189263,9 @@
   "SNDK": 0.89,
   "DRAM": 0.83,
   "HOOD": 1.12,
-  "XOM": 4.57,
-  "CCJ": 4.29,
-  "CVX": 1.14,
+  "XOM": 4.55,
+  "CCJ": 4.27,
+  "CVX": 1.18,
   "LMT": 0.95,
   "RKLB": 2.64,
   "CACI": 0.97,
@@ -189283,16 +189273,16 @@
   "RTX": 1.48,
   "NOC": 1.67,
   "KTOS": 1.74,
-  "ANET": 1.61,
-  "VRT": 2.13,
+  "ANET": 1.6,
+  "VRT": 2.12,
   "TLN": 1.12,
-  "CEG": 2.07,
-  "GEV": 1.54,
+  "CEG": 2.12,
+  "GEV": 1.53,
   "VST": 0.77,
   "NEE": 0.76,
   "IQV": 0.1,
   "MCO": 0.17,
-  "ICE": 0.1,
+  "ICE": 0.09,
   "V": 0.2,
   "BN": 0.1,
   "RLI": 0.06,
@@ -189306,12 +189296,12 @@
   "XERS": 0.09,
   "BSX": 0.11,
   "AXP": 0.12,
-  "SPGI": 0.21,
+  "SPGI": 0.22,
   "BDX": 0.09,
   "MA": 0.14,
   "HON": 0.1,
   "NKE": 0.06,
-  "DE": 0.11,
+  "DE": 0.1,
   "ACN": 0.05,
   "UNH": 0.11,
   "IBKR": 0.14,
@@ -189321,7 +189311,7 @@
   "HCA": 0.09,
   "KKR": 0.11,
   "JXN": 0.08,
-  "FERG": 0.1,
+  "FERG": 0.09,
   "BLDR": 0.06,
   "OTIS": 0.06,
   "TSCO": 0.06,
@@ -189492,8 +189482,8 @@
     "peakPrice": 124753,
     "peakDate": "2025-10-06",
     "peakMonths": 17.6,
-    "currentPrice": 47694,
-    "ddFromPeakPct": -61.8
+    "currentPrice": 48208,
+    "ddFromPeakPct": -61.4
    },
    "action": "現在は半減期+31.8ヶ月。過去3サイクル中3回、底はこの時間帯(+26〜30ヶ月)に出現し、底値から次サイクル天井までの上昇は最小でも約8倍だった(逓減傾向あり: 95→30→7.9倍)。次の天井が過去パターン通りなら推定2029年後半(次半減期+12〜18ヶ月)。→ 段階買い(40/30/30)の実行を検討する歴史的ウィンドウ。ただし標本3回の傾向であり保証ではない"
   },
@@ -189502,7 +189492,7 @@
     "type": "CPI",
     "icon": "📊",
     "date": "2026-12-13",
-    "daysTo": 1,
+    "daysTo": 0,
     "phase": "imminent",
     "guide": "消費者物価(月中旬・目安)。インフレ再加速→金利高止まり→ハイテクPER圧縮の経路に注意。発表前の新規買いは控えめに、Valueの押し目リストを準備(下振れ時は好機になりやすい)",
     "approx": true
@@ -189511,7 +189501,7 @@
     "type": "雇用統計",
     "icon": "👷",
     "date": "2027-01-01",
-    "daysTo": 20,
+    "daysTo": 19,
     "phase": "upcoming",
     "guide": "毎月第1金曜(米東部8:30)。強すぎる雇用=利下げ観測後退=グロース逆風、弱すぎ=景気後退懸念。どちらに転んでもボラが出るため、前日までにtrade銘柄の損切りラインを確認",
     "approx": false
@@ -189520,7 +189510,7 @@
     "type": "CPI",
     "icon": "📊",
     "date": "2027-01-13",
-    "daysTo": 32,
+    "daysTo": 31,
     "phase": "upcoming",
     "guide": "消費者物価(月中旬・目安)。インフレ再加速→金利高止まり→ハイテクPER圧縮の経路に注意。発表前の新規買いは控えめに、Valueの押し目リストを準備(下振れ時は好機になりやすい)",
     "approx": true
@@ -189529,7 +189519,7 @@
     "type": "FOMC",
     "icon": "🏛️",
     "date": "2027-01-27",
-    "daysTo": 46,
+    "daysTo": 45,
     "phase": "upcoming",
     "guide": "政策金利決定+会見。金・BTC・グロース株が最も動くイベント。発表2日前〜当日は新規の大口買いを控える。発表直後30分の値動きはダマシが多く、追いかけない。ドットチャート(金利見通し)が想定よりタカ派ならグロース逆風/ハト派なら追い風",
     "approx": false
@@ -189537,7 +189527,7 @@
   ]
  },
  "modelPortfolio": {
-  "generatedAt": "2026-12-12",
+  "generatedAt": "2026-12-13",
   "assets": {
    "stocks": 55,
    "btc": 12,
@@ -189569,7 +189559,7 @@
     "tier": "🟦購入検討",
     "sec": "インデックス(コア)",
     "flow": "neutral",
-    "wPct": 30.4
+    "wPct": 30.2
    },
    {
     "ticker": "XOM",
@@ -189596,7 +189586,7 @@
     "tier": "🚨絶対的買い場",
     "sec": "AI・半導体/クラウド",
     "flow": "inflow",
-    "wPct": 3.3
+    "wPct": 3.2
    },
    {
     "ticker": "VRT",
@@ -189615,6 +189605,15 @@
     "sec": "宇宙・防衛",
     "flow": "inflow",
     "wPct": 2.7
+   },
+   {
+    "ticker": "CEG",
+    "conviction": 5,
+    "q": 44,
+    "tier": "🚨絶対的買い場",
+    "sec": "電力・DCインフラ",
+    "flow": "inflow",
+    "wPct": 2.6
    },
    {
     "ticker": "NVDA",
@@ -189644,15 +189643,6 @@
     "wPct": 2.1
    },
    {
-    "ticker": "CEG",
-    "conviction": 5,
-    "q": 38,
-    "tier": "🔥強い買い(質↓)",
-    "sec": "電力・DCインフラ",
-    "flow": "inflow",
-    "wPct": 2.1
-   },
-   {
     "ticker": "NOC",
     "conviction": 4,
     "q": 51,
@@ -189662,20 +189652,20 @@
     "wPct": 2.0
    },
    {
-    "ticker": "GEV",
-    "conviction": 4,
-    "q": 55,
-    "tier": "🚨絶対的買い場",
-    "sec": "電力・DCインフラ",
-    "flow": "inflow",
-    "wPct": 1.9
-   },
-   {
     "ticker": "RTX",
     "conviction": 4,
     "q": 46,
     "tier": "-",
     "sec": "宇宙・防衛",
+    "flow": "inflow",
+    "wPct": 1.8
+   },
+   {
+    "ticker": "GEV",
+    "conviction": 4,
+    "q": 55,
+    "tier": "🚨絶対的買い場",
+    "sec": "電力・DCインフラ",
     "flow": "inflow",
     "wPct": 1.8
    },
@@ -189842,8 +189832,8 @@
      "cash": 5
     },
     "volPct": 22.2,
-    "maxDDPct": 29.1,
-    "cagrPct": 18.9,
+    "maxDDPct": 29.0,
+    "cagrPct": 19.0,
     "riskContribPct": {
      "stocks": 19.3,
      "btc": 22.5,
@@ -189864,7 +189854,7 @@
     },
     "volPct": 22.0,
     "maxDDPct": 20.6,
-    "cagrPct": 24.2,
+    "cagrPct": 24.3,
     "riskContribPct": {
      "stocks": 58.9,
      "btc": 18.0,
