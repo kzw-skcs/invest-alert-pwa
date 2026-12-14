@@ -1131,22 +1131,6 @@
    "sectorTrend": null
   },
   {
-   "id": "silver-value80-chal-2026-12-12",
-   "ticker": "silver",
-   "strat": "value80",
-   "arm": "challenger",
-   "startDate": "2026-12-12",
-   "startPrice": 43.292,
-   "startScore": 94,
-   "startStreak": 1,
-   "maxScore": 94,
-   "q": null,
-   "regime": "neutral",
-   "riskOff": 60,
-   "rotSector": null,
-   "sectorTrend": null
-  },
-  {
    "id": "AMAT-value80-chal-2026-12-13",
    "ticker": "AMAT",
    "strat": "value80",
@@ -11246,6 +11230,25 @@
    "endDate": "2026-12-13",
    "endPrice": 43.682,
    "endReason": "tierExit"
+  },
+  {
+   "id": "silver-value80-chal-2026-12-12",
+   "ticker": "silver",
+   "strat": "value80",
+   "arm": "challenger",
+   "startDate": "2026-12-12",
+   "startPrice": 43.292,
+   "startScore": 94,
+   "startStreak": 1,
+   "maxScore": 94,
+   "q": null,
+   "regime": "neutral",
+   "riskOff": 60,
+   "rotSector": null,
+   "sectorTrend": null,
+   "endDate": "2026-12-14",
+   "endPrice": 43.0,
+   "endReason": "tierExit"
   }
  ],
  "chalStreaks": {
@@ -11717,22 +11720,22 @@
   "btc": {
    "80": 0,
    "90": 0,
-   "_bar": "2026-12-13"
+   "_bar": "2026-12-14"
   },
   "eth": {
    "80": 0,
    "90": 0,
-   "_bar": "2026-12-13"
+   "_bar": "2026-12-14"
   },
   "gold": {
    "80": 0,
    "90": 0,
-   "_bar": "2026-12-11"
+   "_bar": "2026-12-14"
   },
   "silver": {
-   "80": 1,
+   "80": 0,
    "90": 0,
-   "_bar": "2026-12-11"
+   "_bar": "2026-12-14"
   },
   "CEVA": {
    "80": 0,
