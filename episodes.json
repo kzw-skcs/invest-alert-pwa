@@ -19,114 +19,6 @@
    "confirmPrice": 174.77
   },
   {
-   "id": "FCX-value80-2026-12-04",
-   "ticker": "FCX",
-   "strat": "value80",
-   "arm": "champion",
-   "startDate": "2026-12-04",
-   "startPrice": 53.895,
-   "startScore": 94,
-   "startStreak": 1,
-   "maxScore": 100,
-   "q": 72,
-   "regime": "neutral",
-   "riskOff": 20,
-   "rotSector": "素材",
-   "sectorTrend": "inflow",
-   "confirmDate": "2026-12-08",
-   "confirmPrice": 52.54
-  },
-  {
-   "id": "SMH-value80-2026-12-05",
-   "ticker": "SMH",
-   "strat": "value80",
-   "arm": "champion",
-   "startDate": "2026-12-05",
-   "startPrice": 440.79,
-   "startScore": 80,
-   "startStreak": 1,
-   "maxScore": 98,
-   "q": null,
-   "regime": "neutral",
-   "riskOff": 60,
-   "rotSector": "AI・半導体/クラウド",
-   "sectorTrend": "neutral",
-   "confirmDate": "2026-12-09",
-   "confirmPrice": 422.91
-  },
-  {
-   "id": "UBER-value80-2026-12-05",
-   "ticker": "UBER",
-   "strat": "value80",
-   "arm": "champion",
-   "startDate": "2026-12-05",
-   "startPrice": 64.56,
-   "startScore": 85,
-   "startStreak": 1,
-   "maxScore": 99,
-   "q": 78,
-   "regime": "neutral",
-   "riskOff": 60,
-   "rotSector": "資本財",
-   "sectorTrend": "inflow",
-   "confirmDate": "2026-12-09",
-   "confirmPrice": 62.38
-  },
-  {
-   "id": "SMH-value80-chal-2026-12-08",
-   "ticker": "SMH",
-   "strat": "value80",
-   "arm": "challenger",
-   "startDate": "2026-12-08",
-   "startPrice": 423.32,
-   "startScore": 91,
-   "startStreak": 1,
-   "maxScore": 98,
-   "q": null,
-   "regime": "neutral",
-   "riskOff": 60,
-   "rotSector": "AI・半導体/クラウド",
-   "sectorTrend": "inflow",
-   "confirmDate": "2026-12-12",
-   "confirmPrice": 427.03
-  },
-  {
-   "id": "ASML-value80-2026-12-09",
-   "ticker": "ASML",
-   "strat": "value80",
-   "arm": "champion",
-   "startDate": "2026-12-09",
-   "startPrice": 1329.5699,
-   "startScore": 87,
-   "startStreak": 1,
-   "maxScore": 99,
-   "q": 72,
-   "regime": "neutral",
-   "riskOff": 60,
-   "rotSector": "情報技術",
-   "sectorTrend": "neutral",
-   "confirmDate": "2026-12-11",
-   "confirmPrice": 1247.01
-  },
-  {
-   "id": "ASML-value80-chal-2026-12-09",
-   "ticker": "ASML",
-   "strat": "value80",
-   "arm": "challenger",
-   "startDate": "2026-12-09",
-   "startPrice": 1329.5699,
-   "startScore": 87,
-   "startStreak": 1,
-   "maxScore": 99,
-   "q": 72,
-   "regime": "neutral",
-   "riskOff": 60,
-   "rotSector": "情報技術",
-   "sectorTrend": "neutral",
-   "confirmDate": "2026-12-16",
-   "confirmPrice": 1291.755
-  },
-  {
    "id": "HOOD-value80-2026-12-09",
    "ticker": "HOOD",
    "strat": "value80",
@@ -143,24 +35,6 @@
    "sectorTrend": "neutral",
    "confirmDate": "2026-12-11",
    "confirmPrice": 69.2
-  },
-  {
-   "id": "HOOD-value80-chal-2026-12-09",
-   "ticker": "HOOD",
-   "strat": "value80",
-   "arm": "challenger",
-   "startDate": "2026-12-09",
-   "startPrice": 69.38,
-   "startScore": 99,
-   "startStreak": 1,
-   "maxScore": 99,
-   "q": 77,
-   "regime": "neutral",
-   "riskOff": 60,
-   "rotSector": "AI・半導体/クラウド",
-   "sectorTrend": "neutral",
-   "confirmDate": "2026-12-16",
-   "confirmPrice": 65.61
   },
   {
    "id": "BKTI-value80-2026-12-09",
@@ -181,42 +55,6 @@
    "confirmPrice": 55.49
   },
   {
-   "id": "BKTI-value80-chal-2026-12-09",
-   "ticker": "BKTI",
-   "strat": "value80",
-   "arm": "challenger",
-   "startDate": "2026-12-09",
-   "startPrice": 57.93,
-   "startScore": 99,
-   "startStreak": 1,
-   "maxScore": 99,
-   "q": 91,
-   "regime": "neutral",
-   "riskOff": 60,
-   "rotSector": "情報技術",
-   "sectorTrend": "neutral",
-   "confirmDate": "2026-12-16",
-   "confirmPrice": 56.85
-  },
-  {
-   "id": "FCX-value80-chal-2026-12-09",
-   "ticker": "FCX",
-   "strat": "value80",
-   "arm": "challenger",
-   "startDate": "2026-12-09",
-   "startPrice": 52.81,
-   "startScore": 91,
-   "startStreak": 1,
-   "maxScore": 100,
-   "q": 72,
-   "regime": "neutral",
-   "riskOff": 60,
-   "rotSector": "素材",
-   "sectorTrend": "neutral",
-   "confirmDate": "2026-12-16",
-   "confirmPrice": 48.44
-  },
-  {
    "id": "GOOGL-value80-2026-12-11",
    "ticker": "GOOGL",
    "strat": "value80",
@@ -235,92 +73,100 @@
    "confirmPrice": 266.69
   },
   {
-   "id": "GOOGL-value90-2026-12-11",
-   "ticker": "GOOGL",
-   "strat": "value90",
-   "arm": "champion",
-   "startDate": "2026-12-11",
-   "startPrice": 271.98,
-   "startScore": 100,
-   "startStreak": 1,
-   "maxScore": 100,
-   "q": 81,
-   "regime": "neutral",
-   "riskOff": 60,
-   "rotSector": "コミュニケーション",
-   "sectorTrend": "inflow",
-   "confirmDate": "2026-12-16",
-   "confirmPrice": 266.69
-  },
-  {
-   "id": "GOOGL-value80-chal-2026-12-11",
-   "ticker": "GOOGL",
-   "strat": "value80",
-   "arm": "challenger",
-   "startDate": "2026-12-11",
-   "startPrice": 271.98,
-   "startScore": 100,
-   "startStreak": 1,
-   "maxScore": 100,
-   "q": 81,
-   "regime": "neutral",
-   "riskOff": 60,
-   "rotSector": "コミュニケーション",
-   "sectorTrend": "inflow",
-   "confirmDate": "2026-12-17",
-   "confirmPrice": 262.57
-  },
-  {
-   "id": "GOOGL-value90-chal-2026-12-11",
-   "ticker": "GOOGL",
-   "strat": "value90",
-   "arm": "challenger",
-   "startDate": "2026-12-11",
-   "startPrice": 271.98,
-   "startScore": 100,
-   "startStreak": 1,
-   "maxScore": 100,
-   "q": 81,
-   "regime": "neutral",
-   "riskOff": 60,
-   "rotSector": "コミュニケーション",
-   "sectorTrend": "inflow",
-   "confirmDate": "2026-12-17",
-   "confirmPrice": 262.57
-  },
-  {
-   "id": "silver-value80-2026-12-12",
-   "ticker": "silver",
+   "id": "NVDA-value80-2026-12-18",
+   "ticker": "NVDA",
    "strat": "value80",
    "arm": "champion",
-   "startDate": "2026-12-12",
-   "startPrice": 43.292,
-   "startScore": 94,
+   "startDate": "2026-12-18",
+   "startPrice": 137.77,
+   "startScore": 84,
    "startStreak": 1,
-   "maxScore": 94,
-   "q": null,
+   "maxScore": 84,
+   "q": 87,
    "regime": "neutral",
-   "riskOff": 60,
-   "rotSector": null,
-   "sectorTrend": null,
-   "confirmDate": "2026-12-16",
-   "confirmPrice": 43.05
+   "riskOff": 40,
+   "rotSector": "情報技術",
+   "sectorTrend": "inflow"
   },
   {
-   "id": "silver-value80-chal-2026-12-17",
-   "ticker": "silver",
+   "id": "ADBE-value80-2026-12-18",
+   "ticker": "ADBE",
    "strat": "value80",
-   "arm": "challenger",
-   "startDate": "2026-12-17",
-   "startPrice": 42.84,
+   "arm": "champion",
+   "startDate": "2026-12-18",
+   "startPrice": 202.45,
    "startScore": 86,
    "startStreak": 1,
    "maxScore": 86,
-   "q": null,
-   "regime": "downtrend",
-   "riskOff": 60,
-   "rotSector": null,
-   "sectorTrend": null
+   "q": 93,
+   "regime": "neutral",
+   "riskOff": 40,
+   "rotSector": "情報技術",
+   "sectorTrend": "inflow"
+  },
+  {
+   "id": "ADBE-value80-chal-2026-12-18",
+   "ticker": "ADBE",
+   "strat": "value80",
+   "arm": "challenger",
+   "startDate": "2026-12-18",
+   "startPrice": 202.45,
+   "startScore": 86,
+   "startStreak": 1,
+   "maxScore": 86,
+   "q": 93,
+   "regime": "neutral",
+   "riskOff": 40,
+   "rotSector": "情報技術",
+   "sectorTrend": "inflow"
+  },
+  {
+   "id": "AMAT-value80-2026-12-18",
+   "ticker": "AMAT",
+   "strat": "value80",
+   "arm": "champion",
+   "startDate": "2026-12-18",
+   "startPrice": 326.57,
+   "startScore": 84,
+   "startStreak": 1,
+   "maxScore": 84,
+   "q": 83,
+   "regime": "neutral",
+   "riskOff": 40,
+   "rotSector": "情報技術",
+   "sectorTrend": "inflow"
+  },
+  {
+   "id": "LRCX-value80-2026-12-18",
+   "ticker": "LRCX",
+   "strat": "value80",
+   "arm": "champion",
+   "startDate": "2026-12-18",
+   "startPrice": 199.65,
+   "startScore": 84,
+   "startStreak": 1,
+   "maxScore": 84,
+   "q": 87,
+   "regime": "neutral",
+   "riskOff": 40,
+   "rotSector": "情報技術",
+   "sectorTrend": "inflow"
+  },
+  {
+   "id": "ARM-value80-2026-12-18",
+   "ticker": "ARM",
+   "strat": "value80",
+   "arm": "champion",
+   "startDate": "2026-12-18",
+   "startPrice": 192.6,
+   "startScore": 83,
+   "startStreak": 1,
+   "maxScore": 83,
+   "q": 60,
+   "regime": "neutral",
+   "riskOff": 40,
+   "rotSector": "情報技術",
+   "sectorTrend": "inflow"
   }
  ],
  "closed": [
@@ -11925,518 +11771,810 @@
    "endDate": "2026-12-17",
    "endPrice": 45149.4297,
    "endReason": "tierExit"
+  },
+  {
+   "id": "GOOGL-value90-2026-12-11",
+   "ticker": "GOOGL",
+   "strat": "value90",
+   "arm": "champion",
+   "startDate": "2026-12-11",
+   "startPrice": 271.98,
+   "startScore": 100,
+   "startStreak": 1,
+   "maxScore": 100,
+   "q": 81,
+   "regime": "neutral",
+   "riskOff": 60,
+   "rotSector": "コミュニケーション",
+   "sectorTrend": "inflow",
+   "confirmDate": "2026-12-16",
+   "confirmPrice": 266.69,
+   "endDate": "2026-12-18",
+   "endPrice": 279.92,
+   "endReason": "tierExit"
+  },
+  {
+   "id": "GOOGL-value80-chal-2026-12-11",
+   "ticker": "GOOGL",
+   "strat": "value80",
+   "arm": "challenger",
+   "startDate": "2026-12-11",
+   "startPrice": 271.98,
+   "startScore": 100,
+   "startStreak": 1,
+   "maxScore": 100,
+   "q": 81,
+   "regime": "neutral",
+   "riskOff": 60,
+   "rotSector": "コミュニケーション",
+   "sectorTrend": "inflow",
+   "confirmDate": "2026-12-17",
+   "confirmPrice": 262.57,
+   "endDate": "2026-12-18",
+   "endPrice": 279.92,
+   "endReason": "tierExit"
+  },
+  {
+   "id": "GOOGL-value90-chal-2026-12-11",
+   "ticker": "GOOGL",
+   "strat": "value90",
+   "arm": "challenger",
+   "startDate": "2026-12-11",
+   "startPrice": 271.98,
+   "startScore": 100,
+   "startStreak": 1,
+   "maxScore": 100,
+   "q": 81,
+   "regime": "neutral",
+   "riskOff": 60,
+   "rotSector": "コミュニケーション",
+   "sectorTrend": "inflow",
+   "confirmDate": "2026-12-17",
+   "confirmPrice": 262.57,
+   "endDate": "2026-12-18",
+   "endPrice": 279.92,
+   "endReason": "tierExit"
+  },
+  {
+   "id": "ASML-value80-2026-12-09",
+   "ticker": "ASML",
+   "strat": "value80",
+   "arm": "champion",
+   "startDate": "2026-12-09",
+   "startPrice": 1329.5699,
+   "startScore": 87,
+   "startStreak": 1,
+   "maxScore": 99,
+   "q": 72,
+   "regime": "neutral",
+   "riskOff": 60,
+   "rotSector": "情報技術",
+   "sectorTrend": "neutral",
+   "confirmDate": "2026-12-11",
+   "confirmPrice": 1247.01,
+   "endDate": "2026-12-18",
+   "endPrice": 1396.2,
+   "endReason": "tierExit"
+  },
+  {
+   "id": "ASML-value80-chal-2026-12-09",
+   "ticker": "ASML",
+   "strat": "value80",
+   "arm": "challenger",
+   "startDate": "2026-12-09",
+   "startPrice": 1329.5699,
+   "startScore": 87,
+   "startStreak": 1,
+   "maxScore": 99,
+   "q": 72,
+   "regime": "neutral",
+   "riskOff": 60,
+   "rotSector": "情報技術",
+   "sectorTrend": "neutral",
+   "confirmDate": "2026-12-16",
+   "confirmPrice": 1291.755,
+   "endDate": "2026-12-18",
+   "endPrice": 1396.2,
+   "endReason": "tierExit"
+  },
+  {
+   "id": "SMH-value80-2026-12-05",
+   "ticker": "SMH",
+   "strat": "value80",
+   "arm": "champion",
+   "startDate": "2026-12-05",
+   "startPrice": 440.79,
+   "startScore": 80,
+   "startStreak": 1,
+   "maxScore": 98,
+   "q": null,
+   "regime": "neutral",
+   "riskOff": 60,
+   "rotSector": "AI・半導体/クラウド",
+   "sectorTrend": "neutral",
+   "confirmDate": "2026-12-09",
+   "confirmPrice": 422.91,
+   "endDate": "2026-12-18",
+   "endPrice": 468.28,
+   "endReason": "tierExit"
+  },
+  {
+   "id": "SMH-value80-chal-2026-12-08",
+   "ticker": "SMH",
+   "strat": "value80",
+   "arm": "challenger",
+   "startDate": "2026-12-08",
+   "startPrice": 423.32,
+   "startScore": 91,
+   "startStreak": 1,
+   "maxScore": 98,
+   "q": null,
+   "regime": "neutral",
+   "riskOff": 60,
+   "rotSector": "AI・半導体/クラウド",
+   "sectorTrend": "inflow",
+   "confirmDate": "2026-12-12",
+   "confirmPrice": 427.03,
+   "endDate": "2026-12-18",
+   "endPrice": 468.28,
+   "endReason": "tierExit"
+  },
+  {
+   "id": "HOOD-value80-chal-2026-12-09",
+   "ticker": "HOOD",
+   "strat": "value80",
+   "arm": "challenger",
+   "startDate": "2026-12-09",
+   "startPrice": 69.38,
+   "startScore": 99,
+   "startStreak": 1,
+   "maxScore": 99,
+   "q": 77,
+   "regime": "neutral",
+   "riskOff": 60,
+   "rotSector": "AI・半導体/クラウド",
+   "sectorTrend": "neutral",
+   "confirmDate": "2026-12-16",
+   "confirmPrice": 65.61,
+   "endDate": "2026-12-18",
+   "endPrice": 72.43,
+   "endReason": "tierExit"
+  },
+  {
+   "id": "UBER-value80-2026-12-05",
+   "ticker": "UBER",
+   "strat": "value80",
+   "arm": "champion",
+   "startDate": "2026-12-05",
+   "startPrice": 64.56,
+   "startScore": 85,
+   "startStreak": 1,
+   "maxScore": 99,
+   "q": 78,
+   "regime": "neutral",
+   "riskOff": 60,
+   "rotSector": "資本財",
+   "sectorTrend": "inflow",
+   "confirmDate": "2026-12-09",
+   "confirmPrice": 62.38,
+   "endDate": "2026-12-18",
+   "endPrice": 58.93,
+   "endReason": "tierExit"
+  },
+  {
+   "id": "BKTI-value80-chal-2026-12-09",
+   "ticker": "BKTI",
+   "strat": "value80",
+   "arm": "challenger",
+   "startDate": "2026-12-09",
+   "startPrice": 57.93,
+   "startScore": 99,
+   "startStreak": 1,
+   "maxScore": 99,
+   "q": 91,
+   "regime": "neutral",
+   "riskOff": 60,
+   "rotSector": "情報技術",
+   "sectorTrend": "neutral",
+   "confirmDate": "2026-12-16",
+   "confirmPrice": 56.85,
+   "endDate": "2026-12-18",
+   "endPrice": 57.38,
+   "endReason": "tierExit"
+  },
+  {
+   "id": "FCX-value80-2026-12-04",
+   "ticker": "FCX",
+   "strat": "value80",
+   "arm": "champion",
+   "startDate": "2026-12-04",
+   "startPrice": 53.895,
+   "startScore": 94,
+   "startStreak": 1,
+   "maxScore": 100,
+   "q": 72,
+   "regime": "neutral",
+   "riskOff": 20,
+   "rotSector": "素材",
+   "sectorTrend": "inflow",
+   "confirmDate": "2026-12-08",
+   "confirmPrice": 52.54,
+   "endDate": "2026-12-18",
+   "endPrice": 50.49,
+   "endReason": "tierExit"
+  },
+  {
+   "id": "FCX-value80-chal-2026-12-09",
+   "ticker": "FCX",
+   "strat": "value80",
+   "arm": "challenger",
+   "startDate": "2026-12-09",
+   "startPrice": 52.81,
+   "startScore": 91,
+   "startStreak": 1,
+   "maxScore": 100,
+   "q": 72,
+   "regime": "neutral",
+   "riskOff": 60,
+   "rotSector": "素材",
+   "sectorTrend": "neutral",
+   "confirmDate": "2026-12-16",
+   "confirmPrice": 48.44,
+   "endDate": "2026-12-18",
+   "endPrice": 50.49,
+   "endReason": "tierExit"
+  },
+  {
+   "id": "silver-value80-2026-12-12",
+   "ticker": "silver",
+   "strat": "value80",
+   "arm": "champion",
+   "startDate": "2026-12-12",
+   "startPrice": 43.292,
+   "startScore": 94,
+   "startStreak": 1,
+   "maxScore": 94,
+   "q": null,
+   "regime": "neutral",
+   "riskOff": 60,
+   "rotSector": null,
+   "sectorTrend": null,
+   "confirmDate": "2026-12-16",
+   "confirmPrice": 43.05,
+   "endDate": "2026-12-18",
+   "endPrice": 43.45,
+   "endReason": "tierExit"
+  },
+  {
+   "id": "silver-value80-chal-2026-12-17",
+   "ticker": "silver",
+   "strat": "value80",
+   "arm": "challenger",
+   "startDate": "2026-12-17",
+   "startPrice": 42.84,
+   "startScore": 86,
+   "startStreak": 1,
+   "maxScore": 86,
+   "q": null,
+   "regime": "downtrend",
+   "riskOff": 60,
+   "rotSector": null,
+   "sectorTrend": null,
+   "endDate": "2026-12-18",
+   "endPrice": 43.45,
+   "endReason": "tierExit"
   }
  ],
  "chalStreaks": {
   "AAPL": {
    "80": 0,
    "90": 0,
-   "_bar": "2026-12-15"
+   "_bar": "2026-12-17"
   },
   "MSFT": {
    "80": 0,
    "90": 0,
-   "_bar": "2026-12-15"
+   "_bar": "2026-12-17"
   },
   "GOOGL": {
-   "80": 5,
-   "90": 5,
-   "_bar": "2026-12-15"
+   "80": 0,
+   "90": 0,
+   "_bar": "2026-12-17"
   },
   "AMZN": {
    "80": 0,
    "90": 0,
-   "_bar": "2026-12-15"
+   "_bar": "2026-12-17"
   },
   "AVGO": {
    "80": 0,
    "90": 0,
-   "_bar": "2026-12-15"
+   "_bar": "2026-12-17"
   },
   "NVDA": {
    "80": 0,
    "90": 0,
-   "_bar": "2026-12-15"
+   "_bar": "2026-12-17"
   },
   "META": {
    "80": 0,
    "90": 0,
-   "_bar": "2026-12-15"
+   "_bar": "2026-12-17"
   },
   "TSLA": {
    "80": 0,
    "90": 0,
-   "_bar": "2026-12-15"
+   "_bar": "2026-12-17"
   },
   "AMD": {
    "80": 0,
    "90": 0,
-   "_bar": "2026-12-15"
+   "_bar": "2026-12-17"
   },
   "PLTR": {
    "80": 0,
    "90": 0,
-   "_bar": "2026-12-15"
+   "_bar": "2026-12-17"
   },
   "XOM": {
    "80": 0,
    "90": 0,
-   "_bar": "2026-12-15"
+   "_bar": "2026-12-17"
   },
   "NEE": {
    "80": 0,
    "90": 0,
-   "_bar": "2026-12-15"
+   "_bar": "2026-12-17"
   },
   "LMT": {
    "80": 0,
    "90": 0,
-   "_bar": "2026-12-15"
+   "_bar": "2026-12-17"
   },
   "RTX": {
    "80": 0,
    "90": 0,
-   "_bar": "2026-12-15"
+   "_bar": "2026-12-17"
   },
   "NOC": {
    "80": 0,
    "90": 0,
-   "_bar": "2026-12-15"
+   "_bar": "2026-12-17"
   },
   "RKLB": {
    "80": 0,
    "90": 0,
-   "_bar": "2026-12-15"
+   "_bar": "2026-12-17"
   },
   "IBM": {
    "80": 0,
    "90": 0,
-   "_bar": "2026-12-15"
+   "_bar": "2026-12-17"
   },
   "ASML": {
-   "80": 7,
+   "80": 0,
    "90": 0,
-   "_bar": "2026-12-15"
+   "_bar": "2026-12-17"
   },
   "TSM": {
    "80": 0,
    "90": 0,
-   "_bar": "2026-12-15"
+   "_bar": "2026-12-17"
   },
   "MRVL": {
    "80": 0,
    "90": 0,
-   "_bar": "2026-12-15"
+   "_bar": "2026-12-17"
   },
   "ANET": {
    "80": 0,
    "90": 0,
-   "_bar": "2026-12-15"
+   "_bar": "2026-12-17"
   },
   "VRT": {
    "80": 0,
    "90": 0,
-   "_bar": "2026-12-15"
+   "_bar": "2026-12-17"
   },
   "CLMB": {
    "80": 0,
    "90": 0,
-   "_bar": "2026-12-15"
+   "_bar": "2026-12-17"
   },
   "IQV": {
    "80": 0,
    "90": 0,
-   "_bar": "2026-12-15"
+   "_bar": "2026-12-17"
   },
   "CACI": {
    "80": 0,
    "90": 0,
-   "_bar": "2026-12-15"
+   "_bar": "2026-12-17"
   },
   "MCO": {
    "80": 0,
    "90": 0,
-   "_bar": "2026-12-15"
+   "_bar": "2026-12-17"
   },
   "AXP": {
    "80": 0,
    "90": 0,
-   "_bar": "2026-12-15"
+   "_bar": "2026-12-17"
   },
   "SPGI": {
    "80": 0,
    "90": 0,
-   "_bar": "2026-12-15"
+   "_bar": "2026-12-17"
   },
   "DELL": {
    "80": 0,
    "90": 0,
-   "_bar": "2026-12-15"
+   "_bar": "2026-12-17"
   },
   "ADBE": {
-   "80": 0,
-   "90": 0,
-   "_bar": "2026-12-15"
-  },
-  "BDX": {
-   "80": 0,
-   "90": 0,
-   "_bar": "2026-12-15"
-  },
-  "MA": {
-   "80": 0,
-   "90": 0,
-   "_bar": "2026-12-15"
-  },
-  "HON": {
-   "80": 0,
-   "90": 0,
-   "_bar": "2026-12-15"
-  },
-  "NKE": {
-   "80": 0,
-   "90": 0,
-   "_bar": "2026-12-15"
-  },
-  "DE": {
-   "80": 0,
-   "90": 0,
-   "_bar": "2026-12-15"
-  },
-  "ACN": {
-   "80": 0,
-   "90": 0,
-   "_bar": "2026-12-15"
-  },
-  "ICE": {
-   "80": 0,
-   "90": 0,
-   "_bar": "2026-12-15"
-  },
-  "UNH": {
-   "80": 0,
-   "90": 0,
-   "_bar": "2026-12-15"
-  },
-  "V": {
-   "80": 0,
-   "90": 0,
-   "_bar": "2026-12-15"
-  },
-  "IBKR": {
-   "80": 0,
-   "90": 0,
-   "_bar": "2026-12-15"
-  },
-  "GDDY": {
-   "80": 0,
-   "90": 0,
-   "_bar": "2026-12-15"
-  },
-  "BN": {
-   "80": 0,
-   "90": 0,
-   "_bar": "2026-12-15"
-  },
-  "AMAT": {
-   "80": 0,
-   "90": 0,
-   "_bar": "2026-12-15"
-  },
-  "LRCX": {
-   "80": 0,
-   "90": 0,
-   "_bar": "2026-12-15"
-  },
-  "UBER": {
-   "80": 0,
-   "90": 0,
-   "_bar": "2026-12-15"
-  },
-  "PGR": {
-   "80": 0,
-   "90": 0,
-   "_bar": "2026-12-15"
-  },
-  "HCA": {
-   "80": 0,
-   "90": 0,
-   "_bar": "2026-12-15"
-  },
-  "KKR": {
-   "80": 0,
-   "90": 0,
-   "_bar": "2026-12-15"
-  },
-  "JXN": {
-   "80": 0,
-   "90": 0,
-   "_bar": "2026-12-15"
-  },
-  "FERG": {
-   "80": 0,
-   "90": 0,
-   "_bar": "2026-12-15"
-  },
-  "USFD": {
-   "80": 0,
-   "90": 0,
-   "_bar": "2026-12-15"
-  },
-  "RLI": {
-   "80": 0,
-   "90": 0,
-   "_bar": "2026-12-15"
-  },
-  "BLDR": {
-   "80": 0,
-   "90": 0,
-   "_bar": "2026-12-15"
-  },
-  "FTAI": {
-   "80": 0,
-   "90": 0,
-   "_bar": "2026-12-15"
-  },
-  "PAYX": {
-   "80": 0,
-   "90": 0,
-   "_bar": "2026-12-15"
-  },
-  "OTIS": {
-   "80": 0,
-   "90": 0,
-   "_bar": "2026-12-15"
-  },
-  "TLN": {
-   "80": 0,
-   "90": 0,
-   "_bar": "2026-12-15"
-  },
-  "TSCO": {
-   "80": 0,
-   "90": 0,
-   "_bar": "2026-12-15"
-  },
-  "MSA": {
-   "80": 0,
-   "90": 0,
-   "_bar": "2026-12-15"
-  },
-  "BUR": {
-   "80": 0,
-   "90": 0,
-   "_bar": "2026-12-15"
-  },
-  "PBI": {
-   "80": 0,
-   "90": 0,
-   "_bar": "2026-12-15"
-  },
-  "XPEL": {
-   "80": 0,
-   "90": 0,
-   "_bar": "2026-12-15"
-  },
-  "BKTI": {
-   "80": 7,
-   "90": 0,
-   "_bar": "2026-12-15"
-  },
-  "HWKN": {
-   "80": 0,
-   "90": 0,
-   "_bar": "2026-12-15"
-  },
-  "GPGI": {
-   "80": 0,
-   "90": 0,
-   "_bar": "2026-12-15"
-  },
-  "BMI": {
-   "80": 0,
-   "90": 0,
-   "_bar": "2026-12-15"
-  },
-  "ISRG": {
-   "80": 0,
-   "90": 0,
-   "_bar": "2026-12-15"
-  },
-  "AXON": {
-   "80": 0,
-   "90": 0,
-   "_bar": "2026-12-15"
-  },
-  "SNPS": {
-   "80": 0,
-   "90": 0,
-   "_bar": "2026-12-15"
-  },
-  "CEG": {
-   "80": 0,
-   "90": 0,
-   "_bar": "2026-12-15"
-  },
-  "GEV": {
-   "80": 0,
-   "90": 0,
-   "_bar": "2026-12-15"
-  },
-  "VST": {
-   "80": 0,
-   "90": 0,
-   "_bar": "2026-12-15"
-  },
-  "CCJ": {
-   "80": 0,
-   "90": 0,
-   "_bar": "2026-12-15"
-  },
-  "KTOS": {
-   "80": 0,
-   "90": 0,
-   "_bar": "2026-12-15"
-  },
-  "MU": {
-   "80": 0,
-   "90": 0,
-   "_bar": "2026-12-15"
-  },
-  "ARM": {
-   "80": 0,
-   "90": 0,
-   "_bar": "2026-12-15"
-  },
-  "COST": {
-   "80": 0,
-   "90": 0,
-   "_bar": "2026-12-15"
-  },
-  "WM": {
-   "80": 0,
-   "90": 0,
-   "_bar": "2026-12-15"
-  },
-  "PANW": {
-   "80": 0,
-   "90": 0,
-   "_bar": "2026-12-15"
-  },
-  "FNV": {
-   "80": 0,
-   "90": 0,
-   "_bar": "2026-12-15"
-  },
-  "AEM": {
-   "80": 0,
-   "90": 0,
-   "_bar": "2026-12-15"
-  },
-  "COIN": {
-   "80": 0,
-   "90": 0,
-   "_bar": "2026-12-15"
-  },
-  "PG": {
-   "80": 0,
-   "90": 0,
-   "_bar": "2026-12-15"
-  },
-  "KO": {
-   "80": 0,
-   "90": 0,
-   "_bar": "2026-12-15"
-  },
-  "WMT": {
-   "80": 0,
-   "90": 0,
-   "_bar": "2026-12-15"
-  },
-  "LIN": {
-   "80": 0,
-   "90": 0,
-   "_bar": "2026-12-15"
-  },
-  "FCX": {
-   "80": 7,
-   "90": 0,
-   "_bar": "2026-12-15"
-  },
-  "IONQ": {
-   "80": 0,
-   "90": 0,
-   "_bar": "2026-12-15"
-  },
-  "SNDK": {
-   "80": 0,
-   "90": 0,
-   "_bar": "2026-12-15"
-  },
-  "DRAM": {
-   "80": 0,
-   "90": 0,
-   "_bar": "2026-12-15"
-  },
-  "HOOD": {
-   "80": 7,
-   "90": 0,
-   "_bar": "2026-12-15"
-  },
-  "VOO": {
-   "80": 0,
-   "90": 0,
-   "_bar": "2026-12-15"
-  },
-  "CVX": {
-   "80": 0,
-   "90": 0,
-   "_bar": "2026-12-15"
-  },
-  "btc": {
-   "80": 0,
-   "90": 0,
-   "_bar": "2026-12-17"
-  },
-  "eth": {
-   "80": 0,
-   "90": 0,
-   "_bar": "2026-12-17"
-  },
-  "gold": {
-   "80": 0,
-   "90": 0,
-   "_bar": "2026-12-17"
-  },
-  "silver": {
    "80": 1,
    "90": 0,
    "_bar": "2026-12-17"
   },
+  "BDX": {
+   "80": 0,
+   "90": 0,
+   "_bar": "2026-12-17"
+  },
+  "MA": {
+   "80": 0,
+   "90": 0,
+   "_bar": "2026-12-17"
+  },
+  "HON": {
+   "80": 0,
+   "90": 0,
+   "_bar": "2026-12-17"
+  },
+  "NKE": {
+   "80": 0,
+   "90": 0,
+   "_bar": "2026-12-17"
+  },
+  "DE": {
+   "80": 0,
+   "90": 0,
+   "_bar": "2026-12-17"
+  },
+  "ACN": {
+   "80": 0,
+   "90": 0,
+   "_bar": "2026-12-17"
+  },
+  "ICE": {
+   "80": 0,
+   "90": 0,
+   "_bar": "2026-12-17"
+  },
+  "UNH": {
+   "80": 0,
+   "90": 0,
+   "_bar": "2026-12-17"
+  },
+  "V": {
+   "80": 0,
+   "90": 0,
+   "_bar": "2026-12-17"
+  },
+  "IBKR": {
+   "80": 0,
+   "90": 0,
+   "_bar": "2026-12-17"
+  },
+  "GDDY": {
+   "80": 0,
+   "90": 0,
+   "_bar": "2026-12-17"
+  },
+  "BN": {
+   "80": 0,
+   "90": 0,
+   "_bar": "2026-12-17"
+  },
+  "AMAT": {
+   "80": 0,
+   "90": 0,
+   "_bar": "2026-12-17"
+  },
+  "LRCX": {
+   "80": 0,
+   "90": 0,
+   "_bar": "2026-12-17"
+  },
+  "UBER": {
+   "80": 0,
+   "90": 0,
+   "_bar": "2026-12-17"
+  },
+  "PGR": {
+   "80": 0,
+   "90": 0,
+   "_bar": "2026-12-17"
+  },
+  "HCA": {
+   "80": 0,
+   "90": 0,
+   "_bar": "2026-12-17"
+  },
+  "KKR": {
+   "80": 0,
+   "90": 0,
+   "_bar": "2026-12-17"
+  },
+  "JXN": {
+   "80": 0,
+   "90": 0,
+   "_bar": "2026-12-17"
+  },
+  "FERG": {
+   "80": 0,
+   "90": 0,
+   "_bar": "2026-12-17"
+  },
+  "USFD": {
+   "80": 0,
+   "90": 0,
+   "_bar": "2026-12-17"
+  },
+  "RLI": {
+   "80": 0,
+   "90": 0,
+   "_bar": "2026-12-17"
+  },
+  "BLDR": {
+   "80": 0,
+   "90": 0,
+   "_bar": "2026-12-17"
+  },
+  "FTAI": {
+   "80": 0,
+   "90": 0,
+   "_bar": "2026-12-17"
+  },
+  "PAYX": {
+   "80": 0,
+   "90": 0,
+   "_bar": "2026-12-17"
+  },
+  "OTIS": {
+   "80": 0,
+   "90": 0,
+   "_bar": "2026-12-17"
+  },
+  "TLN": {
+   "80": 0,
+   "90": 0,
+   "_bar": "2026-12-17"
+  },
+  "TSCO": {
+   "80": 0,
+   "90": 0,
+   "_bar": "2026-12-17"
+  },
+  "MSA": {
+   "80": 0,
+   "90": 0,
+   "_bar": "2026-12-17"
+  },
+  "BUR": {
+   "80": 0,
+   "90": 0,
+   "_bar": "2026-12-17"
+  },
+  "PBI": {
+   "80": 0,
+   "90": 0,
+   "_bar": "2026-12-17"
+  },
+  "XPEL": {
+   "80": 0,
+   "90": 0,
+   "_bar": "2026-12-17"
+  },
+  "BKTI": {
+   "80": 0,
+   "90": 0,
+   "_bar": "2026-12-17"
+  },
+  "HWKN": {
+   "80": 0,
+   "90": 0,
+   "_bar": "2026-12-17"
+  },
+  "GPGI": {
+   "80": 0,
+   "90": 0,
+   "_bar": "2026-12-17"
+  },
+  "BMI": {
+   "80": 0,
+   "90": 0,
+   "_bar": "2026-12-17"
+  },
+  "ISRG": {
+   "80": 0,
+   "90": 0,
+   "_bar": "2026-12-17"
+  },
+  "AXON": {
+   "80": 0,
+   "90": 0,
+   "_bar": "2026-12-17"
+  },
+  "SNPS": {
+   "80": 0,
+   "90": 0,
+   "_bar": "2026-12-17"
+  },
+  "CEG": {
+   "80": 0,
+   "90": 0,
+   "_bar": "2026-12-17"
+  },
+  "GEV": {
+   "80": 0,
+   "90": 0,
+   "_bar": "2026-12-17"
+  },
+  "VST": {
+   "80": 0,
+   "90": 0,
+   "_bar": "2026-12-17"
+  },
+  "CCJ": {
+   "80": 0,
+   "90": 0,
+   "_bar": "2026-12-17"
+  },
+  "KTOS": {
+   "80": 0,
+   "90": 0,
+   "_bar": "2026-12-17"
+  },
+  "MU": {
+   "80": 0,
+   "90": 0,
+   "_bar": "2026-12-17"
+  },
+  "ARM": {
+   "80": 0,
+   "90": 0,
+   "_bar": "2026-12-17"
+  },
+  "COST": {
+   "80": 0,
+   "90": 0,
+   "_bar": "2026-12-17"
+  },
+  "WM": {
+   "80": 0,
+   "90": 0,
+   "_bar": "2026-12-17"
+  },
+  "PANW": {
+   "80": 0,
+   "90": 0,
+   "_bar": "2026-12-17"
+  },
+  "FNV": {
+   "80": 0,
+   "90": 0,
+   "_bar": "2026-12-17"
+  },
+  "AEM": {
+   "80": 0,
+   "90": 0,
+   "_bar": "2026-12-17"
+  },
+  "COIN": {
+   "80": 0,
+   "90": 0,
+   "_bar": "2026-12-17"
+  },
+  "PG": {
+   "80": 0,
+   "90": 0,
+   "_bar": "2026-12-17"
+  },
+  "KO": {
+   "80": 0,
+   "90": 0,
+   "_bar": "2026-12-17"
+  },
+  "WMT": {
+   "80": 0,
+   "90": 0,
+   "_bar": "2026-12-17"
+  },
+  "LIN": {
+   "80": 0,
+   "90": 0,
+   "_bar": "2026-12-17"
+  },
+  "FCX": {
+   "80": 0,
+   "90": 0,
+   "_bar": "2026-12-17"
+  },
+  "IONQ": {
+   "80": 0,
+   "90": 0,
+   "_bar": "2026-12-17"
+  },
+  "SNDK": {
+   "80": 0,
+   "90": 0,
+   "_bar": "2026-12-17"
+  },
+  "DRAM": {
+   "80": 0,
+   "90": 0,
+   "_bar": "2026-12-17"
+  },
+  "HOOD": {
+   "80": 0,
+   "90": 0,
+   "_bar": "2026-12-17"
+  },
+  "VOO": {
+   "80": 0,
+   "90": 0,
+   "_bar": "2026-12-17"
+  },
+  "CVX": {
+   "80": 0,
+   "90": 0,
+   "_bar": "2026-12-17"
+  },
+  "btc": {
+   "80": 0,
+   "90": 0,
+   "_bar": "2026-12-18"
+  },
+  "eth": {
+   "80": 0,
+   "90": 0,
+   "_bar": "2026-12-18"
+  },
+  "gold": {
+   "80": 0,
+   "90": 0,
+   "_bar": "2026-12-18"
+  },
+  "silver": {
+   "80": 0,
+   "90": 0,
+   "_bar": "2026-12-18"
+  },
   "CEVA": {
    "80": 0,
    "90": 0,
-   "_bar": "2026-12-15"
+   "_bar": "2026-12-17"
   },
   "XERS": {
    "80": 0,
    "90": 0,
-   "_bar": "2026-12-15"
+   "_bar": "2026-12-17"
   },
   "SMH": {
-   "80": 8,
+   "80": 0,
    "90": 0,
-   "_bar": "2026-12-15"
+   "_bar": "2026-12-17"
   },
   "SPCX": {
    "80": 0,
    "90": 0,
-   "_bar": "2026-12-15"
+   "_bar": "2026-12-17"
   },
   "BSX": {
    "80": 0,
    "90": 0,
-   "_bar": "2026-12-15"
+   "_bar": "2026-12-17"
   }
  },
  "chalDate": "2026-07-12"
