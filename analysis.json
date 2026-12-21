@@ -1,133 +1,133 @@
 {
  "latest": {
-  "date": "2026-12-14 18:43 JST",
+  "date": "2026-12-21 09:48 JST",
   "episodeStats": {
    "value80": {
     "速報": {
-     "n": 181,
-     "win": 114,
-     "loss": 67,
+     "n": 204,
+     "win": 129,
+     "loss": 75,
      "expired": 0,
-     "open": 34,
-     "winRatePct": 63.0,
-     "expectancyPct": 0.38,
-     "avgWinPct": 7.6,
-     "avgLossPct": -11.89,
-     "profitFactor": 1.09
+     "open": 24,
+     "winRatePct": 63.2,
+     "expectancyPct": 0.51,
+     "avgWinPct": 7.54,
+     "avgLossPct": -11.58,
+     "profitFactor": 1.12
     },
     "確定": {
-     "n": 71,
-     "win": 38,
-     "loss": 33,
+     "n": 85,
+     "win": 48,
+     "loss": 37,
      "expired": 0,
-     "open": 19,
-     "winRatePct": 53.5,
-     "expectancyPct": -1.88,
-     "avgWinPct": 6.64,
-     "avgLossPct": -11.7,
-     "profitFactor": 0.65
+     "open": 8,
+     "winRatePct": 56.5,
+     "expectancyPct": -1.09,
+     "avgWinPct": 6.9,
+     "avgLossPct": -11.47,
+     "profitFactor": 0.78
     }
    },
    "value90": {
     "速報": {
-     "n": 85,
-     "win": 60,
-     "loss": 25,
+     "n": 109,
+     "win": 76,
+     "loss": 33,
      "expired": 0,
-     "open": 28,
-     "winRatePct": 70.6,
-     "expectancyPct": 3.14,
-     "avgWinPct": 9.28,
-     "avgLossPct": -11.61,
-     "profitFactor": 1.92
+     "open": 10,
+     "winRatePct": 69.7,
+     "expectancyPct": 3.0,
+     "avgWinPct": 9.1,
+     "avgLossPct": -11.04,
+     "profitFactor": 1.9
     },
     "確定": {
-     "n": 28,
-     "win": 17,
-     "loss": 11,
+     "n": 38,
+     "win": 26,
+     "loss": 12,
      "expired": 0,
-     "open": 13,
-     "winRatePct": 60.7,
-     "expectancyPct": -0.32,
-     "avgWinPct": 7.36,
-     "avgLossPct": -12.2,
-     "profitFactor": 0.93
+     "open": 8,
+     "winRatePct": 68.4,
+     "expectancyPct": 1.45,
+     "avgWinPct": 7.71,
+     "avgLossPct": -12.1,
+     "profitFactor": 1.38
     }
    }
   },
   "challengerStats": {
    "value80": {
     "速報": {
-     "n": 125,
-     "win": 88,
-     "loss": 37,
+     "n": 148,
+     "win": 103,
+     "loss": 45,
      "expired": 0,
-     "open": 29,
-     "winRatePct": 70.4,
-     "expectancyPct": 2.29,
-     "avgWinPct": 7.86,
-     "avgLossPct": -10.96,
-     "profitFactor": 1.7
+     "open": 12,
+     "winRatePct": 69.6,
+     "expectancyPct": 2.15,
+     "avgWinPct": 7.76,
+     "avgLossPct": -10.68,
+     "profitFactor": 1.66
     },
     "確定": {
-     "n": 20,
-     "win": 15,
+     "n": 31,
+     "win": 26,
      "loss": 5,
      "expired": 0,
      "open": 4,
-     "winRatePct": 75.0,
-     "expectancyPct": 3.31,
-     "avgWinPct": 8.24,
+     "winRatePct": 83.9,
+     "expectancyPct": 5.09,
+     "avgWinPct": 8.27,
      "avgLossPct": -11.48,
-     "profitFactor": 2.15
+     "profitFactor": 3.75
     }
    },
    "value90": {
     "速報": {
-     "n": 75,
-     "win": 51,
-     "loss": 24,
+     "n": 99,
+     "win": 69,
+     "loss": 30,
      "expired": 0,
-     "open": 29,
-     "winRatePct": 68.0,
-     "expectancyPct": 2.67,
-     "avgWinPct": 9.46,
-     "avgLossPct": -11.76,
-     "profitFactor": 1.71
+     "open": 11,
+     "winRatePct": 69.7,
+     "expectancyPct": 3.17,
+     "avgWinPct": 9.45,
+     "avgLossPct": -11.26,
+     "profitFactor": 1.93
     },
     "確定": {
-     "n": 7,
-     "win": 6,
+     "n": 9,
+     "win": 8,
      "loss": 1,
      "expired": 0,
      "open": 2,
-     "winRatePct": 85.7,
-     "expectancyPct": 5.02,
-     "avgWinPct": 7.36,
+     "winRatePct": 88.9,
+     "expectancyPct": 6.15,
+     "avgWinPct": 8.05,
      "avgLossPct": -9.02,
-     "profitFactor": 4.9
+     "profitFactor": 7.14
     }
    }
   },
   "challengerVerdict": {
    "status": "accumulating",
-   "text": "蓄積中(独立エピソード125/50件・経過155/180日)。判定はまだ。",
+   "text": "蓄積中(独立エピソード148/50件・経過162/180日)。判定はまだ。",
    "started": "2026-07-12",
    "label": "厳選アーム(閾値85/92・確定5日)"
   },
-  "episodeCount": 586,
+  "episodeCount": 617,
   "legacyStats": {
    "value": {
-    "n": 2633,
-    "win": 1736,
-    "loss": 858,
-    "expired": 39,
-    "open": 328,
-    "winRatePct": 66.9,
-    "expectancyPct": 0.72,
-    "avgWinPct": 7.43,
-    "avgLossPct": -12.7,
-    "profitFactor": 1.17
+    "n": 2714,
+    "win": 1823,
+    "loss": 866,
+    "expired": 25,
+    "open": 283,
+    "winRatePct": 67.8,
+    "expectancyPct": 0.98,
+    "avgWinPct": 7.48,
+    "avgLossPct": -12.61,
+    "profitFactor": 1.24
    },
    "momentum": {
     "n": 3,
@@ -142,33 +142,15 @@
     "profitFactor": 0.0
    }
   },
-  "valueHitRate": 63.0,
+  "valueHitRate": 63.2,
   "momentumHitRate": null,
   "note": "",
   "suggestions": [
-   "二段構え前向き検証: 速報 期待値0.38%/勝率63.0% vs 確定 期待値-1.88%/勝率53.5%(バックテストでは確定優位。実運用で逆転したら要再検討)"
+   "二段構え前向き検証: 速報 期待値0.51%/勝率63.2% vs 確定 期待値-1.09%/勝率56.5%(バックテストでは確定優位。実運用で逆転したら要再検討)"
   ],
   "adjustments": []
  },
  "history": [
-  {
-   "date": "2026-07-06 07:45 JST",
-   "valueHitRate": null,
-   "momentumHitRate": null,
-   "valueResults": {
-    "hit": 0,
-    "miss": 0,
-    "open": 2
-   },
-   "momentumResults": {
-    "hit": 0,
-    "miss": 0,
-    "open": 0
-   },
-   "totalSignals": 2,
-   "note": "シグナル数が少ないため参考値。数ヶ月の蓄積後に意味を持ちます。",
-   "adjustments": []
-  },
   {
    "date": "2026-07-06 21:35 JST",
    "valueHitRate": null,
@@ -4190,6 +4172,157 @@
    "note": "",
    "suggestions": [
     "二段構え前向き検証: 速報 期待値0.38%/勝率63.0% vs 確定 期待値-1.88%/勝率53.5%(バックテストでは確定優位。実運用で逆転したら要再検討)"
+   ],
+   "adjustments": []
+  },
+  {
+   "date": "2026-12-21 09:48 JST",
+   "episodeStats": {
+    "value80": {
+     "速報": {
+      "n": 204,
+      "win": 129,
+      "loss": 75,
+      "expired": 0,
+      "open": 24,
+      "winRatePct": 63.2,
+      "expectancyPct": 0.51,
+      "avgWinPct": 7.54,
+      "avgLossPct": -11.58,
+      "profitFactor": 1.12
+     },
+     "確定": {
+      "n": 85,
+      "win": 48,
+      "loss": 37,
+      "expired": 0,
+      "open": 8,
+      "winRatePct": 56.5,
+      "expectancyPct": -1.09,
+      "avgWinPct": 6.9,
+      "avgLossPct": -11.47,
+      "profitFactor": 0.78
+     }
+    },
+    "value90": {
+     "速報": {
+      "n": 109,
+      "win": 76,
+      "loss": 33,
+      "expired": 0,
+      "open": 10,
+      "winRatePct": 69.7,
+      "expectancyPct": 3.0,
+      "avgWinPct": 9.1,
+      "avgLossPct": -11.04,
+      "profitFactor": 1.9
+     },
+     "確定": {
+      "n": 38,
+      "win": 26,
+      "loss": 12,
+      "expired": 0,
+      "open": 8,
+      "winRatePct": 68.4,
+      "expectancyPct": 1.45,
+      "avgWinPct": 7.71,
+      "avgLossPct": -12.1,
+      "profitFactor": 1.38
+     }
+    }
+   },
+   "challengerStats": {
+    "value80": {
+     "速報": {
+      "n": 148,
+      "win": 103,
+      "loss": 45,
+      "expired": 0,
+      "open": 12,
+      "winRatePct": 69.6,
+      "expectancyPct": 2.15,
+      "avgWinPct": 7.76,
+      "avgLossPct": -10.68,
+      "profitFactor": 1.66
+     },
+     "確定": {
+      "n": 31,
+      "win": 26,
+      "loss": 5,
+      "expired": 0,
+      "open": 4,
+      "winRatePct": 83.9,
+      "expectancyPct": 5.09,
+      "avgWinPct": 8.27,
+      "avgLossPct": -11.48,
+      "profitFactor": 3.75
+     }
+    },
+    "value90": {
+     "速報": {
+      "n": 99,
+      "win": 69,
+      "loss": 30,
+      "expired": 0,
+      "open": 11,
+      "winRatePct": 69.7,
+      "expectancyPct": 3.17,
+      "avgWinPct": 9.45,
+      "avgLossPct": -11.26,
+      "profitFactor": 1.93
+     },
+     "確定": {
+      "n": 9,
+      "win": 8,
+      "loss": 1,
+      "expired": 0,
+      "open": 2,
+      "winRatePct": 88.9,
+      "expectancyPct": 6.15,
+      "avgWinPct": 8.05,
+      "avgLossPct": -9.02,
+      "profitFactor": 7.14
+     }
+    }
+   },
+   "challengerVerdict": {
+    "status": "accumulating",
+    "text": "蓄積中(独立エピソード148/50件・経過162/180日)。判定はまだ。",
+    "started": "2026-07-12",
+    "label": "厳選アーム(閾値85/92・確定5日)"
+   },
+   "episodeCount": 617,
+   "legacyStats": {
+    "value": {
+     "n": 2714,
+     "win": 1823,
+     "loss": 866,
+     "expired": 25,
+     "open": 283,
+     "winRatePct": 67.8,
+     "expectancyPct": 0.98,
+     "avgWinPct": 7.48,
+     "avgLossPct": -12.61,
+     "profitFactor": 1.24
+    },
+    "momentum": {
+     "n": 3,
+     "win": 0,
+     "loss": 3,
+     "expired": 0,
+     "open": 0,
+     "winRatePct": 0.0,
+     "expectancyPct": -8.13,
+     "avgWinPct": null,
+     "avgLossPct": -8.13,
+     "profitFactor": 0.0
+    }
+   },
+   "valueHitRate": 63.2,
+   "momentumHitRate": null,
+   "note": "",
+   "suggestions": [
+    "二段構え前向き検証: 速報 期待値0.51%/勝率63.2% vs 確定 期待値-1.09%/勝率56.5%(バックテストでは確定優位。実運用で逆転したら要再検討)"
    ],
    "adjustments": []
   }
