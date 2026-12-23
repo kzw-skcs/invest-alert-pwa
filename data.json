@@ -1,7 +1,7 @@
 {
  "version": 2,
- "updated": "2026-12-22T02:39:09.939492+00:00",
- "updatedJST": "2026-12-22 11:39 JST",
+ "updated": "2026-12-23T01:16:31.268261+00:00",
+ "updatedJST": "2026-12-23 10:16 JST",
  "settings": {
   "lookbackDays": 252,
   "lookbackLongDays": 1260,
@@ -107,26 +107,26 @@
   "silver": 1
  },
  "vix": {
-  "value": 17.0,
-  "changePct": -2.24,
+  "value": 17.35,
+  "changePct": 2.06,
   "level": null,
   "reason": null
  },
  "fx": {
-  "usdjpy": 161.731003
+  "usdjpy": 161.621002
  },
  "metalJpy": {
   "gold": {
-   "sell": 20902.0,
-   "buy": 20545.0
+   "sell": 20760.0,
+   "buy": 20403.0
   },
   "silver": {
-   "sell": 256.52,
-   "buy": 239.47
+   "sell": 252.67,
+   "buy": 235.62
   },
   "source": "田中貴金属",
   "url": "https://gold.tanaka.co.jp/commodity/souba/index.php",
-  "fetchedAt": "2026-12-22 11:39 JST"
+  "fetchedAt": "2026-12-23 10:16 JST"
  },
  "instruments": [
   {
@@ -819,7 +819,7 @@
    "side": "buy",
    "actionable": false,
    "value": {
-    "score": 48,
+    "score": 45,
     "tier": "none",
     "tierLabel": "-",
     "factors": [
@@ -827,8 +827,7 @@
      "5年トレンド上向き +6",
      "200日線上向き +4",
      "買い場帯 +5",
-     "品質スコア73(高) +5",
-     "セクター資金流入 +3"
+     "品質スコア73(高) +5"
     ],
     "bottom": {
      "ok": false,
@@ -845,7 +844,7 @@
    "momentum": {
     "signal": "exit_warning",
     "note": "デッドクロス [hold銘柄: 短期動向の参考表示のみ]",
-    "relStrength3m": 6.1,
+    "relStrength3m": 6.5,
     "breakoutHigh": 358.54,
     "volConfirmed": false,
     "trailStop": 323.5758,
@@ -872,7 +871,7 @@
     "note": ""
    },
    "rec": {
-    "score": 48,
+    "score": 45,
     "stars": 3,
     "level": "-",
     "action": "hold",
@@ -2702,7 +2701,7 @@
    "atrPct": 3.34,
    "high52w": 555.8,
    "drawdownPct": 17.5,
-   "macroDriven": false,
+   "macroDriven": null,
    "topLong": 525.4921,
    "bottomLong": 497.5852,
    "pctInRangeLong": -139.1,
@@ -2714,21 +2713,19 @@
    "emoji": "🟦",
    "color": "#2563eb",
    "side": "buy",
-   "actionable": false,
+   "actionable": true,
    "value": {
-    "score": 61,
-    "tier": "watch",
-    "tierLabel": "👀監視",
+    "score": 73,
+    "tier": "consider",
+    "tierLabel": "🟦購入検討",
     "factors": [
      "1年レンジ下限圏(0%位置) +25",
      "5年レンジ下段(0%位置) +20",
      "高値-18% +8",
-     "個別要因の下落の疑い(falling knife) -15",
      "5年トレンド上向き +6",
      "200日線上向き +4",
      "買い場帯 +5",
-     "品質スコア84(高) +5",
-     "セクター資金流入 +3"
+     "品質スコア84(高) +5"
     ],
     "bottom": {
      "ok": false,
@@ -2736,7 +2733,7 @@
     },
     "scorePrev": 61,
     "streaks": {
-     "65": 0,
+     "65": 1,
      "80": 0,
      "90": 0
     },
@@ -2745,7 +2742,7 @@
    "momentum": {
     "signal": "none",
     "note": " [hold銘柄: 短期動向の参考表示のみ]",
-    "relStrength3m": -3.7,
+    "relStrength3m": -3.3,
     "breakoutHigh": 555.8,
     "volConfirmed": false,
     "trailStop": 420.426,
@@ -2772,15 +2769,15 @@
     "note": ""
    },
    "rec": {
-    "score": 61,
+    "score": 73,
     "stars": 4,
-    "level": "C",
-    "action": "hold",
-    "expReturnPct": null,
-    "expDays": null,
-    "expPeriodLabel": null,
-    "annualizedPct": null,
-    "note": ""
+    "level": "B",
+    "action": "buy",
+    "expReturnPct": 14.03,
+    "expDays": 7,
+    "expPeriodLabel": "約7営業日",
+    "annualizedPct": 505.1,
+    "note": "🟦購入検討"
    },
    "histW": [
     {
@@ -4643,7 +4640,7 @@
    "momentum": {
     "signal": "none",
     "note": " [hold銘柄: 短期動向の参考表示のみ]",
-    "relStrength3m": -9.5,
+    "relStrength3m": -9.1,
     "breakoutHigh": 353.78,
     "volConfirmed": false,
     "trailStop": 264.3028,
@@ -6515,7 +6512,7 @@
      "ok": true,
      "note": "🟢 底確認(20日線上・上向き)"
     },
-    "scorePrev": 23,
+    "scorePrev": 14,
     "streaks": {
      "65": 0,
      "80": 0,
@@ -6526,7 +6523,7 @@
    "momentum": {
     "signal": "exit_warning",
     "note": "デッドクロス [hold銘柄: 短期動向の参考表示のみ]",
-    "relStrength3m": 12.8,
+    "relStrength3m": 13.2,
     "breakoutHigh": 270.87,
     "volConfirmed": false,
     "trailStop": 249.0665,
@@ -8397,21 +8394,20 @@
    "side": "buy",
    "actionable": false,
    "value": {
-    "score": 37,
+    "score": 34,
     "tier": "none",
     "tierLabel": "-",
     "factors": [
      "高値-17% +8",
      "5年トレンド上向き +6",
      "200日線上向き +4",
-     "⭐超・買い場(GC確認) +10",
-     "セクター資金流入 +3"
+     "⭐超・買い場(GC確認) +10"
     ],
     "bottom": {
      "ok": true,
      "note": "🟢 底確認(20日線上・上向き)"
     },
-    "scorePrev": 31,
+    "scorePrev": 37,
     "streaks": {
      "65": 0,
      "80": 0,
@@ -8422,7 +8418,7 @@
    "momentum": {
     "signal": "none",
     "note": " [hold銘柄: 短期動向の参考表示のみ]",
-    "relStrength3m": 17.3,
+    "relStrength3m": 17.6,
     "breakoutHigh": 391.05,
     "volConfirmed": false,
     "trailStop": 353.5505,
@@ -8449,7 +8445,7 @@
     "note": ""
    },
    "rec": {
-    "score": 37,
+    "score": 34,
     "stars": 2,
     "level": "-",
     "action": "hold",
@@ -10293,17 +10289,16 @@
    "side": "buy",
    "actionable": true,
    "value": {
-    "score": 84,
-    "tier": "strong",
-    "tierLabel": "🔥強い買い",
+    "score": 81,
+    "tier": "consider",
+    "tierLabel": "🟦購入検討",
     "factors": [
      "1年レンジ下限圏(0%位置) +25",
      "5年レンジ下段(0%位置) +20",
      "高値-41%の暴落水準 +20",
      "5年トレンド上向き +6",
      "買い場帯 +5",
-     "品質スコア87(高) +5",
-     "セクター資金流入 +3"
+     "品質スコア87(高) +5"
     ],
     "bottom": {
      "ok": false,
@@ -10320,7 +10315,7 @@
    "momentum": {
     "signal": "none",
     "note": " [hold銘柄: 短期動向の参考表示のみ]",
-    "relStrength3m": -32.6,
+    "relStrength3m": -32.3,
     "breakoutHigh": 229.28,
     "volConfirmed": false,
     "trailStop": 118.4778,
@@ -10347,7 +10342,7 @@
     "note": "5年チャネル下抜け+200日線が下向き継続。前提(テーゼ)の再検証を推奨"
    },
    "rec": {
-    "score": 84,
+    "score": 81,
     "stars": 5,
     "level": "A",
     "action": "buy",
@@ -12205,7 +12200,7 @@
      "ok": true,
      "note": "🟢 底確認(20日線上・上向き)"
     },
-    "scorePrev": 34,
+    "scorePrev": 44,
     "streaks": {
      "65": 0,
      "80": 0,
@@ -12216,7 +12211,7 @@
    "momentum": {
     "signal": "none",
     "note": " [hold銘柄: 短期動向の参考表示のみ]",
-    "relStrength3m": 1.7,
+    "relStrength3m": 2.1,
     "breakoutHigh": 762.5,
     "volConfirmed": false,
     "trailStop": 658.893,
@@ -14089,7 +14084,7 @@
      "ok": true,
      "note": "🟢 底確認(20日線上・上向き)"
     },
-    "scorePrev": 3,
+    "scorePrev": 4,
     "streaks": {
      "65": 0,
      "80": 0,
@@ -14100,7 +14095,7 @@
    "momentum": {
     "signal": "none",
     "note": " [hold銘柄: 短期動向の参考表示のみ]",
-    "relStrength3m": 7.6,
+    "relStrength3m": 8.0,
     "breakoutHigh": 424.76,
     "volConfirmed": false,
     "trailStop": 345.9818,
@@ -15972,7 +15967,7 @@
    "side": "buy",
    "actionable": false,
    "value": {
-    "score": 57,
+    "score": 54,
     "tier": "watch",
     "tierLabel": "👀監視",
     "factors": [
@@ -15980,8 +15975,7 @@
      "高値-22% +14",
      "5年トレンド上向き +6",
      "200日線上向き +4",
-     "買い場帯 +5",
-     "セクター資金流入 +3"
+     "買い場帯 +5"
     ],
     "bottom": {
      "ok": false,
@@ -15998,7 +15992,7 @@
    "momentum": {
     "signal": "none",
     "note": " [hold銘柄: 短期動向の参考表示のみ]",
-    "relStrength3m": -13.2,
+    "relStrength3m": -12.8,
     "breakoutHigh": 608.1,
     "volConfirmed": false,
     "trailStop": 416.2633,
@@ -16025,7 +16019,7 @@
     "note": ""
    },
    "rec": {
-    "score": 57,
+    "score": 54,
     "stars": 3,
     "level": "C",
     "action": "hold",
@@ -17869,14 +17863,13 @@
    "side": "none",
    "actionable": false,
    "value": {
-    "score": 18,
+    "score": 15,
     "tier": "none",
     "tierLabel": "-",
     "factors": [
      "5年トレンド上向き +6",
      "200日線上向き +4",
-     "品質スコア76(高) +5",
-     "セクター資金流入 +3"
+     "品質スコア76(高) +5"
     ],
     "bottom": {
      "ok": true,
@@ -17893,7 +17886,7 @@
    "momentum": {
     "signal": "none",
     "note": " [hold銘柄: 短期動向の参考表示のみ]",
-    "relStrength3m": 12.6,
+    "relStrength3m": 13.0,
     "breakoutHigh": 209.05,
     "volConfirmed": false,
     "trailStop": 184.8785,
@@ -17920,7 +17913,7 @@
     "note": ""
    },
    "rec": {
-    "score": 18,
+    "score": 15,
     "stars": 1,
     "level": "-",
     "action": "hold",
@@ -19779,7 +19772,7 @@
    "momentum": {
     "signal": "none",
     "note": " [hold銘柄: 短期動向の参考表示のみ]",
-    "relStrength3m": 1.3,
+    "relStrength3m": 1.7,
     "breakoutHigh": 187.25,
     "volConfirmed": false,
     "trailStop": 146.9,
@@ -21608,11 +21601,12 @@
    "side": "none",
    "actionable": false,
    "value": {
-    "score": 6,
+    "score": 3,
     "tier": "none",
     "tierLabel": "-",
     "factors": [
-     "5年トレンド上向き +6"
+     "5年トレンド上向き +6",
+     "セクター資金流出 -3"
     ],
     "bottom": {
      "ok": true,
@@ -21629,7 +21623,7 @@
    "momentum": {
     "signal": "none",
     "note": " [hold銘柄: 短期動向の参考表示のみ]",
-    "relStrength3m": 20.9,
+    "relStrength3m": 21.2,
     "breakoutHigh": 643.59,
     "volConfirmed": false,
     "trailStop": 571.814,
@@ -21656,7 +21650,7 @@
     "note": ""
    },
    "rec": {
-    "score": 6,
+    "score": 3,
     "stars": 1,
     "level": "-",
     "action": "hold",
@@ -23500,20 +23494,21 @@
    "side": "none",
    "actionable": false,
    "value": {
-    "score": 42,
+    "score": 39,
     "tier": "none",
-    "tierLabel": "-(質↓)",
+    "tierLabel": "-",
     "factors": [
      "5年レンジ下段(15%位置) +17",
      "高値-59%の暴落水準 +20",
      "5年トレンド上向き +6",
-     "品質スコア18(低) -10"
+     "品質スコア18(低) -10",
+     "セクター資金流出 -3"
     ],
     "bottom": {
      "ok": true,
      "note": "🟢 底確認(20日線上・上向き)"
     },
-    "scorePrev": 46,
+    "scorePrev": 42,
     "streaks": {
      "65": 0,
      "80": 0,
@@ -23524,7 +23519,7 @@
    "momentum": {
     "signal": "none",
     "note": " [hold銘柄: 短期動向の参考表示のみ]",
-    "relStrength3m": -8.4,
+    "relStrength3m": -8.1,
     "breakoutHigh": 68.21,
     "volConfirmed": true,
     "trailStop": 50.0052,
@@ -23551,8 +23546,8 @@
     "note": ""
    },
    "rec": {
-    "score": 42,
-    "stars": 3,
+    "score": 39,
+    "stars": 2,
     "level": "-",
     "action": "hold",
     "expReturnPct": null,
@@ -25386,7 +25381,7 @@
    "side": "none",
    "actionable": false,
    "value": {
-    "score": 43,
+    "score": 40,
     "tier": "none",
     "tierLabel": "-",
     "factors": [
@@ -25394,14 +25389,13 @@
      "高値-14% +8",
      "5年トレンド上向き +6",
      "200日線上向き +4",
-     "品質スコア77(高) +5",
-     "セクター資金流入 +3"
+     "品質スコア77(高) +5"
     ],
     "bottom": {
      "ok": true,
      "note": "🟢 底確認(20日線上・上向き)"
     },
-    "scorePrev": 46,
+    "scorePrev": 43,
     "streaks": {
      "65": 0,
      "80": 0,
@@ -25412,7 +25406,7 @@
    "momentum": {
     "signal": "none",
     "note": " [hold銘柄: 短期動向の参考表示のみ]",
-    "relStrength3m": 25.5,
+    "relStrength3m": 25.9,
     "breakoutHigh": 286.19,
     "volConfirmed": false,
     "trailStop": 257.4255,
@@ -25439,7 +25433,7 @@
     "note": ""
    },
    "rec": {
-    "score": 43,
+    "score": 40,
     "stars": 3,
     "level": "-",
     "action": "hold",
@@ -27279,24 +27273,23 @@
    "side": "buy",
    "actionable": false,
    "value": {
-    "score": 67,
-    "tier": "consider",
-    "tierLabel": "🟦購入検討",
+    "score": 64,
+    "tier": "watch",
+    "tierLabel": "👀監視",
     "factors": [
      "1年レンジ下限圏(0%位置) +25",
      "高値-29% +14",
      "5年トレンド上向き +6",
      "買い場帯 +5",
-     "品質スコア72(高) +5",
-     "セクター資金流入 +3"
+     "品質スコア72(高) +5"
     ],
     "bottom": {
      "ok": true,
      "note": "🟢 底確認(20日線上・上向き)"
     },
-    "scorePrev": 64,
+    "scorePrev": 67,
     "streaks": {
-     "65": 1,
+     "65": 0,
      "80": 0,
      "90": 0
     },
@@ -27305,7 +27298,7 @@
    "momentum": {
     "signal": "none",
     "note": " [hold銘柄: 短期動向の参考表示のみ]",
-    "relStrength3m": -14.6,
+    "relStrength3m": -14.3,
     "breakoutHigh": 1780.34,
     "volConfirmed": false,
     "trailStop": 1260.2798,
@@ -27332,9 +27325,9 @@
     "note": ""
    },
    "rec": {
-    "score": 67,
+    "score": 64,
     "stars": 4,
-    "level": "B",
+    "level": "C",
     "action": "hold",
     "expReturnPct": null,
     "expDays": null,
@@ -29176,7 +29169,7 @@
    "side": "buy",
    "actionable": true,
    "value": {
-    "score": 78,
+    "score": 75,
     "tier": "consider",
     "tierLabel": "🟦購入検討",
     "factors": [
@@ -29185,8 +29178,7 @@
      "高値-26% +14",
      "5年トレンド上向き +6",
      "買い場帯 +5",
-     "品質スコア100(高) +5",
-     "セクター資金流入 +3"
+     "品質スコア100(高) +5"
     ],
     "bottom": {
      "ok": false,
@@ -29203,7 +29195,7 @@
    "momentum": {
     "signal": "none",
     "note": " [hold銘柄: 短期動向の参考表示のみ]",
-    "relStrength3m": -15.2,
+    "relStrength3m": -14.8,
     "breakoutHigh": 453.31,
     "volConfirmed": false,
     "trailStop": 316.8823,
@@ -29230,7 +29222,7 @@
     "note": ""
    },
    "rec": {
-    "score": 78,
+    "score": 75,
     "stars": 4,
     "level": "B",
     "action": "buy",
@@ -31071,7 +31063,7 @@
    "side": "buy",
    "actionable": false,
    "value": {
-    "score": 63,
+    "score": 60,
     "tier": "watch",
     "tierLabel": "👀監視",
     "factors": [
@@ -31079,8 +31071,7 @@
      "高値-45%の暴落水準 +20",
      "5年トレンド上向き +6",
      "200日線上向き +4",
-     "買い場帯 +5",
-     "セクター資金流入 +3"
+     "買い場帯 +5"
     ],
     "bottom": {
      "ok": true,
@@ -31097,7 +31088,7 @@
    "momentum": {
     "signal": "none",
     "note": " [hold銘柄: 短期動向の参考表示のみ]",
-    "relStrength3m": -28.3,
+    "relStrength3m": -28.0,
     "breakoutHigh": 275.28,
     "volConfirmed": false,
     "trailStop": 144.868,
@@ -31124,7 +31115,7 @@
     "note": ""
    },
    "rec": {
-    "score": 63,
+    "score": 60,
     "stars": 4,
     "level": "C",
     "action": "hold",
@@ -32968,15 +32959,14 @@
    "side": "buy",
    "actionable": false,
    "value": {
-    "score": 28,
+    "score": 25,
     "tier": "none",
     "tierLabel": "-",
     "factors": [
      "5年トレンド上向き +6",
      "200日線上向き +4",
      "⭐超・買い場(GC確認) +10",
-     "品質スコア74(高) +5",
-     "セクター資金流入 +3"
+     "品質スコア74(高) +5"
     ],
     "bottom": {
      "ok": true,
@@ -32993,7 +32983,7 @@
    "momentum": {
     "signal": "none",
     "note": " [hold銘柄: 短期動向の参考表示のみ]",
-    "relStrength3m": 18.0,
+    "relStrength3m": 18.4,
     "breakoutHigh": 226.2,
     "volConfirmed": false,
     "trailStop": 201.6987,
@@ -33020,7 +33010,7 @@
     "note": ""
    },
    "rec": {
-    "score": 28,
+    "score": 25,
     "stars": 2,
     "level": "-",
     "action": "hold",
@@ -34864,7 +34854,7 @@
    "side": "buy",
    "actionable": true,
    "value": {
-    "score": 81,
+    "score": 78,
     "tier": "consider",
     "tierLabel": "🟦購入検討",
     "factors": [
@@ -34873,7 +34863,8 @@
      "高値-48%の暴落水準 +20",
      "5年トレンド上向き +6",
      "買い場帯 +5",
-     "品質スコア72(高) +5"
+     "品質スコア72(高) +5",
+     "セクター資金流出 -3"
     ],
     "bottom": {
      "ok": true,
@@ -34882,7 +34873,7 @@
     "scorePrev": 81,
     "streaks": {
      "65": 50,
-     "80": 13,
+     "80": 0,
      "90": 0
     },
     "streakBar": "2026-12-21"
@@ -34890,7 +34881,7 @@
    "momentum": {
     "signal": "none",
     "note": " [hold銘柄: 短期動向の参考表示のみ]",
-    "relStrength3m": -17.0,
+    "relStrength3m": -16.6,
     "breakoutHigh": 245.92,
     "volConfirmed": false,
     "trailStop": 163.556,
@@ -34917,9 +34908,9 @@
     "note": "5年チャネル下抜け+200日線が下向き継続。前提(テーゼ)の再検証を推奨"
    },
    "rec": {
-    "score": 81,
-    "stars": 5,
-    "level": "A",
+    "score": 78,
+    "stars": 4,
+    "level": "B",
     "action": "buy",
     "expReturnPct": 40.97,
     "expDays": 6,
@@ -36761,13 +36752,12 @@
    "side": "none",
    "actionable": false,
    "value": {
-    "score": 13,
+    "score": 10,
     "tier": "none",
     "tierLabel": "-",
     "factors": [
      "5年トレンド上向き +6",
-     "200日線上向き +4",
-     "セクター資金流入 +3"
+     "200日線上向き +4"
     ],
     "bottom": {
      "ok": true,
@@ -36784,7 +36774,7 @@
    "momentum": {
     "signal": "none",
     "note": " [hold銘柄: 短期動向の参考表示のみ]",
-    "relStrength3m": 52.8,
+    "relStrength3m": 53.1,
     "breakoutHigh": 46.89,
     "volConfirmed": false,
     "trailStop": 39.7602,
@@ -36811,7 +36801,7 @@
     "note": ""
    },
    "rec": {
-    "score": 13,
+    "score": 10,
     "stars": 1,
     "level": "-",
     "action": "hold",
@@ -38665,7 +38655,7 @@
      "ok": true,
      "note": "🟢 底確認(20日線上・上向き)"
     },
-    "scorePrev": 16,
+    "scorePrev": 13,
     "streaks": {
      "65": 0,
      "80": 0,
@@ -38676,7 +38666,7 @@
    "momentum": {
     "signal": "none",
     "note": " [hold銘柄: 短期動向の参考表示のみ]",
-    "relStrength3m": 6.2,
+    "relStrength3m": 6.6,
     "breakoutHigh": 279.36,
     "volConfirmed": false,
     "trailStop": 252.4775,
@@ -40547,12 +40537,13 @@
    "side": "none",
    "actionable": false,
    "value": {
-    "score": 10,
+    "score": 7,
     "tier": "none",
     "tierLabel": "-",
     "factors": [
      "5年トレンド上向き +6",
-     "200日線上向き +4"
+     "200日線上向き +4",
+     "セクター資金流出 -3"
     ],
     "bottom": {
      "ok": true,
@@ -40569,7 +40560,7 @@
    "momentum": {
     "signal": "none",
     "note": " [hold銘柄: 短期動向の参考表示のみ]",
-    "relStrength3m": 22.3,
+    "relStrength3m": 22.7,
     "breakoutHigh": 735.69,
     "volConfirmed": false,
     "trailStop": 671.823,
@@ -40596,7 +40587,7 @@
     "note": ""
    },
    "rec": {
-    "score": 10,
+    "score": 7,
     "stars": 1,
     "level": "-",
     "action": "hold",
@@ -42334,11 +42325,12 @@
    "side": "none",
    "actionable": false,
    "value": {
-    "score": 14,
+    "score": 11,
     "tier": "none",
     "tierLabel": "-",
     "factors": [
-     "高値-28% +14"
+     "高値-28% +14",
+     "セクター資金流出 -3"
     ],
     "bottom": {
      "ok": true,
@@ -42355,7 +42347,7 @@
    "momentum": {
     "signal": "none",
     "note": " [hold銘柄: 短期動向の参考表示のみ]",
-    "relStrength3m": 6.9,
+    "relStrength3m": 7.3,
     "breakoutHigh": 163.42,
     "volConfirmed": false,
     "trailStop": 133.4568,
@@ -42382,7 +42374,7 @@
     "note": ""
    },
    "rec": {
-    "score": 14,
+    "score": 11,
     "stars": 1,
     "level": "-",
     "action": "hold",
@@ -43234,7 +43226,7 @@
      "ok": false,
      "note": "🩸 底未確認(20日線下または下向き=下落継続の可能性)"
     },
-    "scorePrev": 59,
+    "scorePrev": 47,
     "streaks": {
      "65": 0,
      "80": 0,
@@ -43245,7 +43237,7 @@
    "momentum": {
     "signal": "exit_warning",
     "note": "デッドクロス [hold銘柄: 短期動向の参考表示のみ]",
-    "relStrength3m": 5.7,
+    "relStrength3m": 6.1,
     "breakoutHigh": 528.34,
     "volConfirmed": false,
     "trailStop": 448.1895,
@@ -45115,7 +45107,7 @@
    "side": "buy",
    "actionable": false,
    "value": {
-    "score": 63,
+    "score": 60,
     "tier": "watch",
     "tierLabel": "👀監視",
     "factors": [
@@ -45123,8 +45115,7 @@
      "高値-40%の暴落水準 +20",
      "5年トレンド上向き +6",
      "200日線上向き +4",
-     "買い場帯 +5",
-     "セクター資金流入 +3"
+     "買い場帯 +5"
     ],
     "bottom": {
      "ok": true,
@@ -45141,7 +45132,7 @@
    "momentum": {
     "signal": "none",
     "note": " [hold銘柄: 短期動向の参考表示のみ]",
-    "relStrength3m": -30.7,
+    "relStrength3m": -30.3,
     "breakoutHigh": 586.06,
     "volConfirmed": false,
     "trailStop": 288.6742,
@@ -45168,7 +45159,7 @@
     "note": ""
    },
    "rec": {
-    "score": 63,
+    "score": 60,
     "stars": 4,
     "level": "C",
     "action": "hold",
@@ -46987,7 +46978,7 @@
    "atrPct": 4.01,
    "high52w": 357.53,
    "drawdownPct": 43.3,
-   "macroDriven": false,
+   "macroDriven": null,
    "topLong": 325.1254,
    "bottomLong": 292.7344,
    "pctInRangeLong": -278.2,
@@ -47001,7 +46992,7 @@
    "side": "buy",
    "actionable": true,
    "value": {
-    "score": 71,
+    "score": 83,
     "tier": "consider",
     "tierLabel": "🟦購入検討",
     "factors": [
@@ -47009,19 +47000,17 @@
      "5年レンジ下段(0%位置) +20",
      "高値-43%の暴落水準 +20",
      "RSI36 +8",
-     "個別要因の下落の疑い(falling knife) -15",
      "買い場帯 +5",
-     "品質スコア93(高) +5",
-     "セクター資金流入 +3"
+     "品質スコア93(高) +5"
     ],
     "bottom": {
      "ok": false,
      "note": "🩸 底未確認(20日線下または下向き=下落継続の可能性)"
     },
-    "scorePrev": 86,
+    "scorePrev": 71,
     "streaks": {
      "65": 9,
-     "80": 0,
+     "80": 1,
      "90": 0
     },
     "streakBar": "2026-12-21"
@@ -47029,7 +47018,7 @@
    "momentum": {
     "signal": "none",
     "note": " [hold銘柄: 短期動向の参考表示のみ]",
-    "relStrength3m": -11.2,
+    "relStrength3m": -10.8,
     "breakoutHigh": 270.55,
     "volConfirmed": false,
     "trailStop": 182.288,
@@ -47056,15 +47045,15 @@
     "note": "5年チャネル下抜け+200日線が下向き継続。前提(テーゼ)の再検証を推奨"
    },
    "rec": {
-    "score": 71,
-    "stars": 4,
-    "level": "B",
-    "action": "hold",
-    "expReturnPct": null,
-    "expDays": null,
-    "expPeriodLabel": null,
-    "annualizedPct": null,
-    "note": ""
+    "score": 83,
+    "stars": 5,
+    "level": "A",
+    "action": "buy",
+    "expReturnPct": 21.25,
+    "expDays": 6,
+    "expPeriodLabel": "約6営業日",
+    "annualizedPct": 892.5,
+    "note": "🟦購入検討"
    },
    "histW": [
     {
@@ -48913,7 +48902,7 @@
      "ok": false,
      "note": "🩸 底未確認(20日線下または下向き=下落継続の可能性)"
     },
-    "scorePrev": 26,
+    "scorePrev": 25,
     "streaks": {
      "65": 0,
      "80": 0,
@@ -48924,7 +48913,7 @@
    "momentum": {
     "signal": "none",
     "note": " [hold銘柄: 短期動向の参考表示のみ]",
-    "relStrength3m": 18.2,
+    "relStrength3m": 18.5,
     "breakoutHigh": 184.09,
     "volConfirmed": false,
     "trailStop": 169.231,
@@ -50819,7 +50808,7 @@
    "momentum": {
     "signal": "none",
     "note": " [hold銘柄: 短期動向の参考表示のみ]",
-    "relStrength3m": 24.3,
+    "relStrength3m": 24.7,
     "breakoutHigh": 439.72,
     "volConfirmed": false,
     "trailStop": 412.1215,
@@ -52712,7 +52701,7 @@
    "momentum": {
     "signal": "none",
     "note": " [hold銘柄: 短期動向の参考表示のみ]",
-    "relStrength3m": 17.3,
+    "relStrength3m": 17.7,
     "breakoutHigh": 43.99,
     "volConfirmed": false,
     "trailStop": 39.016,
@@ -54539,17 +54528,16 @@
    "side": "buy",
    "actionable": true,
    "value": {
-    "score": 84,
-    "tier": "strong",
-    "tierLabel": "🔥強い買い",
+    "score": 81,
+    "tier": "consider",
+    "tierLabel": "🟦購入検討",
     "factors": [
      "1年レンジ下限圏(0%位置) +25",
      "5年レンジ下段(0%位置) +20",
      "高値-56%の暴落水準 +20",
      "5年トレンド上向き +6",
      "買い場帯 +5",
-     "品質スコア83(高) +5",
-     "セクター資金流入 +3"
+     "品質スコア83(高) +5"
     ],
     "bottom": {
      "ok": false,
@@ -54566,7 +54554,7 @@
    "momentum": {
     "signal": "none",
     "note": " [hold銘柄: 短期動向の参考表示のみ]",
-    "relStrength3m": -28.4,
+    "relStrength3m": -28.0,
     "breakoutHigh": 507.03,
     "volConfirmed": false,
     "trailStop": 264.8272,
@@ -54593,7 +54581,7 @@
     "note": ""
    },
    "rec": {
-    "score": 84,
+    "score": 81,
     "stars": 5,
     "level": "A",
     "action": "buy",
@@ -56437,17 +56425,16 @@
    "side": "buy",
    "actionable": true,
    "value": {
-    "score": 84,
-    "tier": "strong",
-    "tierLabel": "🔥強い買い",
+    "score": 81,
+    "tier": "consider",
+    "tierLabel": "🟦購入検討",
     "factors": [
      "1年レンジ下限圏(0%位置) +25",
      "5年レンジ下段(0%位置) +20",
      "高値-56%の暴落水準 +20",
      "5年トレンド上向き +6",
      "買い場帯 +5",
-     "品質スコア81(高) +5",
-     "セクター資金流入 +3"
+     "品質スコア81(高) +5"
     ],
     "bottom": {
      "ok": false,
@@ -56464,7 +56451,7 @@
    "momentum": {
     "signal": "none",
     "note": " [hold銘柄: 短期動向の参考表示のみ]",
-    "relStrength3m": -33.2,
+    "relStrength3m": -32.8,
     "breakoutHigh": 318.84,
     "volConfirmed": false,
     "trailStop": 157.0688,
@@ -56491,7 +56478,7 @@
     "note": "5年チャネル下抜け+200日線が下向き継続。前提(テーゼ)の再検証を推奨"
    },
    "rec": {
-    "score": 84,
+    "score": 81,
     "stars": 5,
     "level": "A",
     "action": "buy",
@@ -58352,7 +58339,7 @@
      "ok": false,
      "note": "🩸 底未確認(20日線下または下向き=下落継続の可能性)"
     },
-    "scorePrev": 59,
+    "scorePrev": 52,
     "streaks": {
      "65": 0,
      "80": 0,
@@ -58363,7 +58350,7 @@
    "momentum": {
     "signal": "exit_warning",
     "note": "デッドクロス [hold銘柄: 短期動向の参考表示のみ]",
-    "relStrength3m": 12.0,
+    "relStrength3m": 12.4,
     "breakoutHigh": 71.61,
     "volConfirmed": false,
     "trailStop": 56.9783,
@@ -60228,14 +60215,15 @@
    "side": "none",
    "actionable": true,
    "value": {
-    "score": 36,
+    "score": 33,
     "tier": "none",
     "tierLabel": "-",
     "factors": [
      "5年レンジ下段(0%位置) +20",
      "高値-37%の暴落水準 +20",
      "5年トレンド上向き +6",
-     "品質スコア31(低) -10"
+     "品質スコア31(低) -10",
+     "セクター資金流出 -3"
     ],
     "bottom": {
      "ok": true,
@@ -60252,7 +60240,7 @@
    "momentum": {
     "signal": "none",
     "note": " [hold銘柄: 短期動向の参考表示のみ]",
-    "relStrength3m": 9.1,
+    "relStrength3m": 9.4,
     "breakoutHigh": 200.74,
     "volConfirmed": false,
     "trailStop": 168.4235,
@@ -60279,7 +60267,7 @@
     "note": "5年チャネル下抜け+200日線が下向き継続。前提(テーゼ)の再検証を推奨 / 財務面の警告: FCF赤字・FCF赤字が常態(生存力に疑問)"
    },
    "rec": {
-    "score": 36,
+    "score": 33,
     "stars": 2,
     "level": "-",
     "action": "hold",
@@ -62111,7 +62099,7 @@
    "side": "none",
    "actionable": true,
    "value": {
-    "score": 73,
+    "score": 70,
     "tier": "consider",
     "tierLabel": "🟦購入検討",
     "factors": [
@@ -62120,14 +62108,13 @@
      "高値-16% +8",
      "RSI39 +8",
      "200日線上向き +4",
-     "品質スコア75(高) +5",
-     "セクター資金流入 +3"
+     "品質スコア75(高) +5"
     ],
     "bottom": {
      "ok": false,
      "note": "🩸 底未確認(20日線下または下向き=下落継続の可能性)"
     },
-    "scorePrev": 70,
+    "scorePrev": 73,
     "streaks": {
      "65": 6,
      "80": 0,
@@ -62138,7 +62125,7 @@
    "momentum": {
     "signal": "exit_warning",
     "note": "デッドクロス [hold銘柄: 短期動向の参考表示のみ]",
-    "relStrength3m": 7.5,
+    "relStrength3m": 7.9,
     "breakoutHigh": 119.5,
     "volConfirmed": true,
     "trailStop": 99.8687,
@@ -62165,7 +62152,7 @@
     "note": ""
    },
    "rec": {
-    "score": 73,
+    "score": 70,
     "stars": 4,
     "level": "B",
     "action": "buy",
@@ -64021,7 +64008,7 @@
      "ok": true,
      "note": "🟢 底確認(20日線上・上向き)"
     },
-    "scorePrev": 26,
+    "scorePrev": 22,
     "streaks": {
      "65": 0,
      "80": 0,
@@ -64032,7 +64019,7 @@
    "momentum": {
     "signal": "none",
     "note": " [hold銘柄: 短期動向の参考表示のみ]",
-    "relStrength3m": 45.2,
+    "relStrength3m": 45.6,
     "breakoutHigh": 409.15,
     "volConfirmed": false,
     "trailStop": 378.2917,
@@ -65586,7 +65573,7 @@
      "ok": false,
      "note": "🩸 底未確認(20日線下または下向き=下落継続の可能性)"
     },
-    "scorePrev": 20,
+    "scorePrev": 27,
     "streaks": {
      "65": 0,
      "80": 0,
@@ -65597,7 +65584,7 @@
    "momentum": {
     "signal": "exit_warning",
     "note": "デッドクロス [hold銘柄: 短期動向の参考表示のみ]",
-    "relStrength3m": -13.2,
+    "relStrength3m": -12.8,
     "breakoutHigh": 4.16,
     "volConfirmed": false,
     "trailStop": 2.6315,
@@ -67445,7 +67432,7 @@
    "atrPct": 4.65,
    "high52w": 54.95,
    "drawdownPct": 35.5,
-   "macroDriven": false,
+   "macroDriven": null,
    "topLong": 38.487,
    "bottomLong": 34.9995,
    "pctInRangeLong": 12.3,
@@ -67457,26 +67444,25 @@
    "emoji": "🔻",
    "color": "#d97706",
    "side": "none",
-   "actionable": false,
+   "actionable": true,
    "value": {
-    "score": 53,
-    "tier": "watch",
-    "tierLabel": "👀監視",
+    "score": 68,
+    "tier": "consider",
+    "tierLabel": "🟦購入検討",
     "factors": [
      "1年レンジ下限圏(0%位置) +25",
      "5年レンジ下段(12%位置) +18",
      "高値-36%の暴落水準 +20",
      "RSI36 +8",
-     "個別要因の下落の疑い(falling knife) -15",
      "セクター資金流出 -3"
     ],
     "bottom": {
      "ok": false,
      "note": "🩸 底未確認(20日線下または下向き=下落継続の可能性)"
     },
-    "scorePrev": 68,
+    "scorePrev": 53,
     "streaks": {
-     "65": 0,
+     "65": 1,
      "80": 0,
      "90": 0
     },
@@ -67485,7 +67471,7 @@
    "momentum": {
     "signal": "none",
     "note": " [hold銘柄: 短期動向の参考表示のみ]",
-    "relStrength3m": -15.8,
+    "relStrength3m": -15.4,
     "breakoutHigh": 45.78,
     "volConfirmed": false,
     "trailStop": 31.3077,
@@ -67512,15 +67498,15 @@
     "note": ""
    },
    "rec": {
-    "score": 53,
-    "stars": 3,
-    "level": "C",
-    "action": "hold",
-    "expReturnPct": null,
-    "expDays": null,
-    "expPeriodLabel": null,
-    "annualizedPct": null,
-    "note": ""
+    "score": 68,
+    "stars": 4,
+    "level": "B",
+    "action": "buy",
+    "expReturnPct": 23.14,
+    "expDays": 7,
+    "expPeriodLabel": "約7営業日",
+    "annualizedPct": 833.0,
+    "note": "🟦購入検討"
    },
    "histW": [
     {
@@ -69356,19 +69342,20 @@
    "side": "none",
    "actionable": false,
    "value": {
-    "score": 27,
+    "score": 24,
     "tier": "none",
     "tierLabel": "-",
     "factors": [
      "高値-34%の暴落水準 +20",
      "5年トレンド上向き +6",
-     "品質スコア14(低) -10"
+     "品質スコア14(低) -10",
+     "セクター資金流出 -3"
     ],
     "bottom": {
      "ok": true,
      "note": "🟢 底確認(20日線上・上向き)"
     },
-    "scorePrev": 28,
+    "scorePrev": 27,
     "streaks": {
      "65": 0,
      "80": 0,
@@ -69379,7 +69366,7 @@
    "momentum": {
     "signal": "none",
     "note": " [hold銘柄: 短期動向の参考表示のみ]",
-    "relStrength3m": 46.3,
+    "relStrength3m": 46.7,
     "breakoutHigh": 16.94,
     "volConfirmed": false,
     "trailStop": 15.1845,
@@ -69406,7 +69393,7 @@
     "note": ""
    },
    "rec": {
-    "score": 27,
+    "score": 24,
     "stars": 2,
     "level": "-",
     "action": "hold",
@@ -71264,7 +71251,7 @@
    "momentum": {
     "signal": "none",
     "note": " [hold銘柄: 短期動向の参考表示のみ]",
-    "relStrength3m": 12.6,
+    "relStrength3m": 12.9,
     "breakoutHigh": 482.1,
     "volConfirmed": false,
     "trailStop": 395.3822,
@@ -73134,14 +73121,13 @@
    "side": "none",
    "actionable": false,
    "value": {
-    "score": 33,
+    "score": 30,
     "tier": "none",
     "tierLabel": "-",
     "factors": [
      "5年レンジ下段(0%位置) +20",
      "5年トレンド上向き +6",
-     "200日線上向き +4",
-     "セクター資金流入 +3"
+     "200日線上向き +4"
     ],
     "bottom": {
      "ok": true,
@@ -73158,7 +73144,7 @@
    "momentum": {
     "signal": "none",
     "note": " [hold銘柄: 短期動向の参考表示のみ]",
-    "relStrength3m": 19.0,
+    "relStrength3m": 19.4,
     "breakoutHigh": 509.99,
     "volConfirmed": false,
     "trailStop": 423.7948,
@@ -73185,7 +73171,7 @@
     "note": ""
    },
    "rec": {
-    "score": 33,
+    "score": 30,
     "stars": 2,
     "level": "-",
     "action": "hold",
@@ -75056,7 +75042,7 @@
    "momentum": {
     "signal": "none",
     "note": " [hold銘柄: 短期動向の参考表示のみ]",
-    "relStrength3m": 11.0,
+    "relStrength3m": 11.4,
     "breakoutHigh": 298.07,
     "volConfirmed": false,
     "trailStop": 251.1773,
@@ -76880,17 +76866,16 @@
    "side": "buy",
    "actionable": false,
    "value": {
-    "score": 68,
-    "tier": "consider",
-    "tierLabel": "🟦購入検討",
+    "score": 65,
+    "tier": "watch",
+    "tierLabel": "👀監視",
     "factors": [
      "1年レンジ下限圏(0%位置) +25",
      "高値-34%の暴落水準 +20",
      "5年トレンド上向き +6",
      "200日線上向き +4",
      "買い場帯 +5",
-     "品質スコア100(高) +5",
-     "セクター資金流入 +3"
+     "品質スコア100(高) +5"
     ],
     "bottom": {
      "ok": true,
@@ -76907,7 +76892,7 @@
    "momentum": {
     "signal": "none",
     "note": " [hold銘柄: 短期動向の参考表示のみ]",
-    "relStrength3m": -20.7,
+    "relStrength3m": -20.4,
     "breakoutHigh": 1029.0,
     "volConfirmed": false,
     "trailStop": 644.672,
@@ -76934,7 +76919,7 @@
     "note": ""
    },
    "rec": {
-    "score": 68,
+    "score": 65,
     "stars": 4,
     "level": "B",
     "action": "hold",
@@ -78778,7 +78763,7 @@
    "side": "buy",
    "actionable": true,
    "value": {
-    "score": 83,
+    "score": 80,
     "tier": "strong",
     "tierLabel": "🔥強い買い",
     "factors": [
@@ -78787,8 +78772,7 @@
      "高値-55%の暴落水準 +20",
      "5年トレンド上向き +6",
      "200日線上向き +4",
-     "買い場帯 +5",
-     "セクター資金流入 +3"
+     "買い場帯 +5"
     ],
     "bottom": {
      "ok": true,
@@ -78805,7 +78789,7 @@
    "momentum": {
     "signal": "none",
     "note": " [hold銘柄: 短期動向の参考表示のみ]",
-    "relStrength3m": -36.1,
+    "relStrength3m": -35.7,
     "breakoutHigh": 266.28,
     "volConfirmed": false,
     "trailStop": 163.3547,
@@ -78832,7 +78816,7 @@
     "note": ""
    },
    "rec": {
-    "score": 83,
+    "score": 80,
     "stars": 5,
     "level": "A",
     "action": "buy",
@@ -80296,7 +80280,7 @@
      "ok": false,
      "note": "🩸 底未確認(20日線下または下向き=下落継続の可能性)"
     },
-    "scorePrev": 71,
+    "scorePrev": 69,
     "streaks": {
      "65": 6,
      "80": 0,
@@ -80307,7 +80291,7 @@
    "momentum": {
     "signal": "none",
     "note": " [hold銘柄: 短期動向の参考表示のみ]",
-    "relStrength3m": -9.4,
+    "relStrength3m": -9.0,
     "breakoutHigh": 200.8,
     "volConfirmed": false,
     "trailStop": 151.1675,
@@ -82203,7 +82187,7 @@
      "ok": true,
      "note": "🟢 底確認(20日線上・上向き)"
     },
-    "scorePrev": 39,
+    "scorePrev": 41,
     "streaks": {
      "65": 0,
      "80": 0,
@@ -82214,7 +82198,7 @@
    "momentum": {
     "signal": "none",
     "note": " [hold銘柄: 短期動向の参考表示のみ]",
-    "relStrength3m": -10.2,
+    "relStrength3m": -9.8,
     "breakoutHigh": 39.89,
     "volConfirmed": false,
     "trailStop": 28.9695,
@@ -84074,7 +84058,7 @@
    "side": "buy",
    "actionable": false,
    "value": {
-    "score": 60,
+    "score": 57,
     "tier": "watch",
     "tierLabel": "👀監視",
     "factors": [
@@ -84082,7 +84066,8 @@
      "5年レンジ下段(0%位置) +20",
      "5年トレンド上向き +6",
      "200日線上向き +4",
-     "買い場帯 +5"
+     "買い場帯 +5",
+     "セクター資金流出 -3"
     ],
     "bottom": {
      "ok": false,
@@ -84099,7 +84084,7 @@
    "momentum": {
     "signal": "none",
     "note": " [hold銘柄: 短期動向の参考表示のみ]",
-    "relStrength3m": -0.3,
+    "relStrength3m": 0.1,
     "breakoutHigh": 715.59,
     "volConfirmed": false,
     "trailStop": 642.6377,
@@ -84126,8 +84111,8 @@
     "note": ""
    },
    "rec": {
-    "score": 60,
-    "stars": 4,
+    "score": 57,
+    "stars": 3,
     "level": "C",
     "action": "hold",
     "expReturnPct": null,
@@ -85924,7 +85909,7 @@
      "ok": true,
      "note": "🟢 底確認(20日線上・上向き)"
     },
-    "scorePrev": 49,
+    "scorePrev": 51,
     "streaks": {
      "65": 0,
      "80": 0,
@@ -85935,7 +85920,7 @@
    "momentum": {
     "signal": "none",
     "note": " [hold銘柄: 短期動向の参考表示のみ]",
-    "relStrength3m": -14.7,
+    "relStrength3m": -14.4,
     "breakoutHigh": 33.49,
     "volConfirmed": false,
     "trailStop": 23.191,
@@ -87821,7 +87806,7 @@
    "momentum": {
     "signal": "none",
     "note": " [hold銘柄: 短期動向の参考表示のみ]",
-    "relStrength3m": -21.2,
+    "relStrength3m": -20.8,
     "breakoutHigh": 88.06,
     "volConfirmed": false,
     "trailStop": 60.5585,
@@ -89712,7 +89697,7 @@
    "momentum": {
     "signal": "none",
     "note": " [hold銘柄: 短期動向の参考表示のみ]",
-    "relStrength3m": 144.1,
+    "relStrength3m": 144.5,
     "breakoutHigh": 20.64,
     "volConfirmed": false,
     "trailStop": 18.987,
@@ -91601,7 +91586,7 @@
      "ok": true,
      "note": "🟢 底確認(20日線上・上向き)"
     },
-    "scorePrev": 72,
+    "scorePrev": 80,
     "streaks": {
      "65": 24,
      "80": 1,
@@ -91612,7 +91597,7 @@
    "momentum": {
     "signal": "none",
     "note": " [hold銘柄: 短期動向の参考表示のみ]",
-    "relStrength3m": -17.9,
+    "relStrength3m": -17.5,
     "breakoutHigh": 603.33,
     "volConfirmed": false,
     "trailStop": 407.662,
@@ -93446,7 +93431,7 @@
    "momentum": {
     "signal": "none",
     "note": " [hold銘柄: 短期動向の参考表示のみ]",
-    "relStrength3m": 6.7,
+    "relStrength3m": 7.1,
     "breakoutHigh": 46.01,
     "volConfirmed": false,
     "trailStop": 41.9035,
@@ -95341,7 +95326,7 @@
    "momentum": {
     "signal": "none",
     "note": " [hold銘柄: 短期動向の参考表示のみ]",
-    "relStrength3m": -54.9,
+    "relStrength3m": -54.5,
     "breakoutHigh": 197.7275,
     "volConfirmed": false,
     "trailStop": 67.1137,
@@ -96548,7 +96533,7 @@
    "momentum": {
     "signal": "none",
     "note": " [hold銘柄: 短期動向の参考表示のみ]",
-    "relStrength3m": -27.4,
+    "relStrength3m": -27.0,
     "breakoutHigh": 57.19,
     "volConfirmed": false,
     "trailStop": 34.975,
@@ -97461,7 +97446,7 @@
    "momentum": {
     "signal": "none",
     "note": " [hold銘柄: 短期動向の参考表示のみ]",
-    "relStrength3m": -34.2,
+    "relStrength3m": -33.8,
     "breakoutHigh": 110.52,
     "volConfirmed": false,
     "trailStop": 64.2215,
@@ -99319,17 +99304,18 @@
    "side": "none",
    "actionable": false,
    "value": {
-    "score": 10,
+    "score": 7,
     "tier": "none",
     "tierLabel": "-",
     "factors": [
-     "5年トレンド上向き +6"
+     "5年トレンド上向き +6",
+     "セクター資金流出 -3"
     ],
     "bottom": {
      "ok": true,
      "note": "🟢 底確認(20日線上・上向き)"
     },
-    "scorePrev": 14,
+    "scorePrev": 10,
     "streaks": {
      "65": 0,
      "80": 0,
@@ -99340,7 +99326,7 @@
    "momentum": {
     "signal": "none",
     "note": " [hold銘柄: 短期動向の参考表示のみ]",
-    "relStrength3m": 11.5,
+    "relStrength3m": 11.9,
     "breakoutHigh": 206.26,
     "volConfirmed": false,
     "trailStop": 194.2178,
@@ -99367,7 +99353,7 @@
     "note": ""
    },
    "rec": {
-    "score": 10,
+    "score": 7,
     "stars": 1,
     "level": "-",
     "action": "hold",
@@ -101211,19 +101197,20 @@
    "side": "none",
    "actionable": false,
    "value": {
-    "score": 37,
+    "score": 34,
     "tier": "none",
     "tierLabel": "-",
     "factors": [
      "5年レンジ下段(16%位置) +17",
      "高値-26% +14",
-     "5年トレンド上向き +6"
+     "5年トレンド上向き +6",
+     "セクター資金流出 -3"
     ],
     "bottom": {
      "ok": true,
      "note": "🟢 底確認(20日線上・上向き)"
     },
-    "scorePrev": 40,
+    "scorePrev": 37,
     "streaks": {
      "65": 0,
      "80": 0,
@@ -101234,7 +101221,7 @@
    "momentum": {
     "signal": "none",
     "note": " [hold銘柄: 短期動向の参考表示のみ]",
-    "relStrength3m": 14.8,
+    "relStrength3m": 15.2,
     "breakoutHigh": 586.8,
     "volConfirmed": false,
     "trailStop": 529.4298,
@@ -101261,7 +101248,7 @@
     "note": ""
    },
    "rec": {
-    "score": 37,
+    "score": 34,
     "stars": 2,
     "level": "-",
     "action": "hold",
@@ -103104,7 +103091,7 @@
    "side": "buy",
    "actionable": true,
    "value": {
-    "score": 75,
+    "score": 72,
     "tier": "consider",
     "tierLabel": "🟦購入検討",
     "factors": [
@@ -103112,13 +103099,14 @@
      "5年レンジ下段(0%位置) +20",
      "高値-30%の暴落水準 +20",
      "5年トレンド上向き +6",
-     "買い場帯 +5"
+     "買い場帯 +5",
+     "セクター資金流出 -3"
     ],
     "bottom": {
      "ok": true,
      "note": "🟢 底確認(20日線上・上向き)"
     },
-    "scorePrev": 76,
+    "scorePrev": 75,
     "streaks": {
      "65": 33,
      "80": 0,
@@ -103129,7 +103117,7 @@
    "momentum": {
     "signal": "none",
     "note": " [hold銘柄: 短期動向の参考表示のみ]",
-    "relStrength3m": -9.0,
+    "relStrength3m": -8.6,
     "breakoutHigh": 1004.73,
     "volConfirmed": false,
     "trailStop": 715.38,
@@ -103156,7 +103144,7 @@
     "note": "5年チャネル下抜け+200日線が下向き継続。前提(テーゼ)の再検証を推奨"
    },
    "rec": {
-    "score": 75,
+    "score": 72,
     "stars": 4,
     "level": "B",
     "action": "buy",
@@ -104508,7 +104496,7 @@
      "ok": true,
      "note": "🟢 底確認(20日線上・上向き)"
     },
-    "scorePrev": 35,
+    "scorePrev": 24,
     "streaks": {
      "65": 0,
      "80": 0,
@@ -104519,7 +104507,7 @@
    "momentum": {
     "signal": "none",
     "note": " [hold銘柄: 短期動向の参考表示のみ]",
-    "relStrength3m": 12.6,
+    "relStrength3m": 12.9,
     "breakoutHigh": 162.36,
     "volConfirmed": true,
     "trailStop": 132.6932,
@@ -106405,7 +106393,7 @@
      "ok": false,
      "note": "🩸 底未確認(20日線下または下向き=下落継続の可能性)"
     },
-    "scorePrev": 37,
+    "scorePrev": 38,
     "streaks": {
      "65": 0,
      "80": 0,
@@ -106416,7 +106404,7 @@
    "momentum": {
     "signal": "none",
     "note": " [hold銘柄: 短期動向の参考表示のみ]",
-    "relStrength3m": 11.4,
+    "relStrength3m": 11.8,
     "breakoutHigh": 88.45,
     "volConfirmed": false,
     "trailStop": 78.2553,
@@ -108302,7 +108290,7 @@
      "ok": false,
      "note": "🩸 底未確認(20日線下または下向き=下落継続の可能性)"
     },
-    "scorePrev": 57,
+    "scorePrev": 59,
     "streaks": {
      "65": 0,
      "80": 0,
@@ -108313,7 +108301,7 @@
    "momentum": {
     "signal": "exit_warning",
     "note": "デッドクロス [hold銘柄: 短期動向の参考表示のみ]",
-    "relStrength3m": 3.8,
+    "relStrength3m": 4.2,
     "breakoutHigh": 332.59,
     "volConfirmed": false,
     "trailStop": 280.8817,
@@ -110208,7 +110196,7 @@
    "momentum": {
     "signal": "none",
     "note": " [hold銘柄: 短期動向の参考表示のみ]",
-    "relStrength3m": 19.1,
+    "relStrength3m": 19.5,
     "breakoutHigh": 481.69,
     "volConfirmed": false,
     "trailStop": 438.3835,
@@ -112102,7 +112090,7 @@
    "momentum": {
     "signal": "none",
     "note": " [hold銘柄: 短期動向の参考表示のみ]",
-    "relStrength3m": 18.2,
+    "relStrength3m": 18.6,
     "breakoutHigh": 221.24,
     "volConfirmed": false,
     "trailStop": 195.1848,
@@ -113996,7 +113984,7 @@
    "momentum": {
     "signal": "none",
     "note": " [hold銘柄: 短期動向の参考表示のみ]",
-    "relStrength3m": 22.3,
+    "relStrength3m": 22.7,
     "breakoutHigh": 677.43,
     "volConfirmed": false,
     "trailStop": 627.095,
@@ -115867,17 +115855,18 @@
    "side": "none",
    "actionable": false,
    "value": {
-    "score": 13,
+    "score": 10,
     "tier": "none",
     "tierLabel": "-",
     "factors": [
-     "5年トレンド上向き +6"
+     "5年トレンド上向き +6",
+     "セクター資金流出 -3"
     ],
     "bottom": {
      "ok": true,
      "note": "🟢 底確認(20日線上・上向き)"
     },
-    "scorePrev": 23,
+    "scorePrev": 13,
     "streaks": {
      "65": 0,
      "80": 0,
@@ -115888,7 +115877,7 @@
    "momentum": {
     "signal": "none",
     "note": " [hold銘柄: 短期動向の参考表示のみ]",
-    "relStrength3m": 12.6,
+    "relStrength3m": 13.0,
     "breakoutHigh": 237.32,
     "volConfirmed": false,
     "trailStop": 214.0018,
@@ -115915,7 +115904,7 @@
     "note": ""
    },
    "rec": {
-    "score": 13,
+    "score": 10,
     "stars": 1,
     "level": "-",
     "action": "hold",
@@ -117781,7 +117770,7 @@
    "momentum": {
     "signal": "none",
     "note": " [hold銘柄: 短期動向の参考表示のみ]",
-    "relStrength3m": -5.5,
+    "relStrength3m": -5.1,
     "breakoutHigh": 40.49,
     "volConfirmed": false,
     "trailStop": 29.1882,
@@ -119648,20 +119637,21 @@
    "side": "buy",
    "actionable": false,
    "value": {
-    "score": 40,
+    "score": 37,
     "tier": "none",
     "tierLabel": "-",
     "factors": [
      "1年レンジ下限圏(0%位置) +25",
      "5年トレンド上向き +6",
      "200日線上向き +4",
-     "買い場帯 +5"
+     "買い場帯 +5",
+     "セクター資金流出 -3"
     ],
     "bottom": {
      "ok": false,
      "note": "🩸 底未確認(20日線下または下向き=下落継続の可能性)"
     },
-    "scorePrev": 48,
+    "scorePrev": 40,
     "streaks": {
      "65": 0,
      "80": 0,
@@ -119672,7 +119662,7 @@
    "momentum": {
     "signal": "none",
     "note": " [hold銘柄: 短期動向の参考表示のみ]",
-    "relStrength3m": -7.0,
+    "relStrength3m": -6.6,
     "breakoutHigh": 691.75,
     "volConfirmed": false,
     "trailStop": 579.924,
@@ -119699,8 +119689,8 @@
     "note": ""
    },
    "rec": {
-    "score": 40,
-    "stars": 3,
+    "score": 37,
+    "stars": 2,
     "level": "-",
     "action": "hold",
     "expReturnPct": null,
@@ -121542,20 +121532,19 @@
    "side": "none",
    "actionable": false,
    "value": {
-    "score": 42,
+    "score": 39,
     "tier": "none",
     "tierLabel": "-",
     "factors": [
      "5年レンジ下段(0%位置) +20",
      "高値-24% +14",
-     "200日線上向き +4",
-     "セクター資金流入 +3"
+     "200日線上向き +4"
     ],
     "bottom": {
      "ok": false,
      "note": "🩸 底未確認(20日線下または下向き=下落継続の可能性)"
     },
-    "scorePrev": 39,
+    "scorePrev": 42,
     "streaks": {
      "65": 0,
      "80": 0,
@@ -121566,7 +121555,7 @@
    "momentum": {
     "signal": "exit_warning",
     "note": "デッドクロス [hold銘柄: 短期動向の参考表示のみ]",
-    "relStrength3m": 23.8,
+    "relStrength3m": 24.2,
     "breakoutHigh": 265.16,
     "volConfirmed": false,
     "trailStop": 190.9985,
@@ -121593,8 +121582,8 @@
     "note": ""
    },
    "rec": {
-    "score": 42,
-    "stars": 3,
+    "score": 39,
+    "stars": 2,
     "level": "-",
     "action": "hold",
     "expReturnPct": null,
@@ -123454,7 +123443,7 @@
      "ok": false,
      "note": "🩸 底未確認(20日線下または下向き=下落継続の可能性)"
     },
-    "scorePrev": 51,
+    "scorePrev": 50,
     "streaks": {
      "65": 0,
      "80": 0,
@@ -123465,7 +123454,7 @@
    "momentum": {
     "signal": "none",
     "note": " [hold銘柄: 短期動向の参考表示のみ]",
-    "relStrength3m": -1.4,
+    "relStrength3m": -1.1,
     "breakoutHigh": 424.98,
     "volConfirmed": false,
     "trailStop": 320.657,
@@ -125351,7 +125340,7 @@
      "ok": true,
      "note": "🟢 底確認(20日線上・上向き)"
     },
-    "scorePrev": 62,
+    "scorePrev": 60,
     "streaks": {
      "65": 0,
      "80": 0,
@@ -125362,7 +125351,7 @@
    "momentum": {
     "signal": "none",
     "note": " [hold銘柄: 短期動向の参考表示のみ]",
-    "relStrength3m": -4.7,
+    "relStrength3m": -4.3,
     "breakoutHigh": 87.89,
     "volConfirmed": false,
     "trailStop": 75.2902,
@@ -127227,22 +127216,21 @@
    "side": "none",
    "actionable": false,
    "value": {
-    "score": 71,
-    "tier": "consider",
-    "tierLabel": "🟦購入検討",
+    "score": 68,
+    "tier": "watch",
+    "tierLabel": "👀監視",
     "factors": [
      "5年レンジ下段(0%位置) +20",
      "高値-20% +14",
      "5年トレンド上向き +6",
      "200日線上向き +4",
-     "品質スコア72(高) +5",
-     "セクター資金流入 +3"
+     "品質スコア72(高) +5"
     ],
     "bottom": {
      "ok": false,
      "note": "🩸 底未確認(20日線下または下向き=下落継続の可能性)"
     },
-    "scorePrev": 64,
+    "scorePrev": 71,
     "streaks": {
      "65": 1,
      "80": 0,
@@ -127253,7 +127241,7 @@
    "momentum": {
     "signal": "none",
     "note": " [hold銘柄: 短期動向の参考表示のみ]",
-    "relStrength3m": 9.7,
+    "relStrength3m": 10.1,
     "breakoutHigh": 120.12,
     "volConfirmed": false,
     "trailStop": 90.734,
@@ -127280,7 +127268,7 @@
     "note": ""
    },
    "rec": {
-    "score": 71,
+    "score": 68,
     "stars": 4,
     "level": "B",
     "action": "hold",
@@ -129123,7 +129111,7 @@
    "side": "buy",
    "actionable": true,
    "value": {
-    "score": 89,
+    "score": 86,
     "tier": "strong",
     "tierLabel": "🔥強い買い",
     "factors": [
@@ -129133,13 +129121,14 @@
      "RSI38 +8",
      "5年トレンド上向き +6",
      "買い場帯 +5",
-     "品質スコア78(高) +5"
+     "品質スコア78(高) +5",
+     "セクター資金流出 -3"
     ],
     "bottom": {
      "ok": false,
      "note": "🩸 底未確認(20日線下または下向き=下落継続の可能性)"
     },
-    "scorePrev": 74,
+    "scorePrev": 89,
     "streaks": {
      "65": 21,
      "80": 1,
@@ -129150,7 +129139,7 @@
    "momentum": {
     "signal": "none",
     "note": " [hold銘柄: 短期動向の参考表示のみ]",
-    "relStrength3m": -8.3,
+    "relStrength3m": -8.0,
     "breakoutHigh": 71.51,
     "volConfirmed": false,
     "trailStop": 55.3792,
@@ -129177,7 +129166,7 @@
     "note": "5年チャネル下抜け+200日線が下向き継続。前提(テーゼ)の再検証を推奨"
    },
    "rec": {
-    "score": 89,
+    "score": 86,
     "stars": 5,
     "level": "A",
     "action": "buy",
@@ -131035,7 +131024,7 @@
      "ok": false,
      "note": "🩸 底未確認(20日線下または下向き=下落継続の可能性)"
     },
-    "scorePrev": 47,
+    "scorePrev": 51,
     "streaks": {
      "65": 0,
      "80": 0,
@@ -131046,7 +131035,7 @@
    "momentum": {
     "signal": "none",
     "note": " [hold銘柄: 短期動向の参考表示のみ]",
-    "relStrength3m": 15.2,
+    "relStrength3m": 15.5,
     "breakoutHigh": 239.14,
     "volConfirmed": false,
     "trailStop": 212.296,
@@ -132934,7 +132923,7 @@
    "momentum": {
     "signal": "none",
     "note": " [hold銘柄: 短期動向の参考表示のみ]",
-    "relStrength3m": 17.4,
+    "relStrength3m": 17.8,
     "breakoutHigh": 511.78,
     "volConfirmed": false,
     "trailStop": 456.7335,
@@ -134814,7 +134803,7 @@
      "ok": false,
      "note": "🩸 底未確認(20日線下または下向き=下落継続の可能性)"
     },
-    "scorePrev": 42,
+    "scorePrev": 37,
     "streaks": {
      "65": 0,
      "80": 0,
@@ -134825,7 +134814,7 @@
    "momentum": {
     "signal": "exit_warning",
     "note": "デッドクロス [hold銘柄: 短期動向の参考表示のみ]",
-    "relStrength3m": 1.1,
+    "relStrength3m": 1.5,
     "breakoutHigh": 101.34,
     "volConfirmed": false,
     "trailStop": 85.9415,
@@ -136709,7 +136698,7 @@
      "ok": false,
      "note": "🩸 底未確認(20日線下または下向き=下落継続の可能性)"
     },
-    "scorePrev": 71,
+    "scorePrev": 64,
     "streaks": {
      "65": 0,
      "80": 0,
@@ -136720,7 +136709,7 @@
    "momentum": {
     "signal": "none",
     "note": " [hold銘柄: 短期動向の参考表示のみ]",
-    "relStrength3m": -10.3,
+    "relStrength3m": -9.9,
     "breakoutHigh": 140.65,
     "volConfirmed": false,
     "trailStop": 100.267,
@@ -138584,18 +138573,19 @@
    "side": "none",
    "actionable": false,
    "value": {
-    "score": 32,
+    "score": 29,
     "tier": "none",
     "tierLabel": "-",
     "factors": [
      "5年レンジ下段(0%位置) +20",
-     "5年トレンド上向き +6"
+     "5年トレンド上向き +6",
+     "セクター資金流出 -3"
     ],
     "bottom": {
      "ok": false,
      "note": "🩸 底未確認(20日線下または下向き=下落継続の可能性)"
     },
-    "scorePrev": 31,
+    "scorePrev": 32,
     "streaks": {
      "65": 0,
      "80": 0,
@@ -138606,7 +138596,7 @@
    "momentum": {
     "signal": "none",
     "note": " [hold銘柄: 短期動向の参考表示のみ]",
-    "relStrength3m": 12.6,
+    "relStrength3m": 13.0,
     "breakoutHigh": 264.5,
     "volConfirmed": false,
     "trailStop": 220.3128,
@@ -138633,7 +138623,7 @@
     "note": ""
    },
    "rec": {
-    "score": 32,
+    "score": 29,
     "stars": 2,
     "level": "-",
     "action": "hold",
@@ -140489,7 +140479,7 @@
      "ok": false,
      "note": "🩸 底未確認(20日線下または下向き=下落継続の可能性)"
     },
-    "scorePrev": 10,
+    "scorePrev": 13,
     "streaks": {
      "65": 0,
      "80": 0,
@@ -140500,7 +140490,7 @@
    "momentum": {
     "signal": "none",
     "note": " [hold銘柄: 短期動向の参考表示のみ]",
-    "relStrength3m": 21.1,
+    "relStrength3m": 21.4,
     "breakoutHigh": 114.16,
     "volConfirmed": false,
     "trailStop": 102.5265,
@@ -142371,7 +142361,7 @@
    "side": "none",
    "actionable": true,
    "value": {
-    "score": 46,
+    "score": 43,
     "tier": "none",
     "tierLabel": "-",
     "factors": [
@@ -142379,13 +142369,14 @@
      "高値-63%の暴落水準 +20",
      "RSI32 +8",
      "個別要因の下落の疑い(falling knife) -15",
-     "5年トレンド上向き +6"
+     "5年トレンド上向き +6",
+     "セクター資金流出 -3"
     ],
     "bottom": {
      "ok": false,
      "note": "🩸 底未確認(20日線下または下向き=下落継続の可能性)"
     },
-    "scorePrev": 47,
+    "scorePrev": 46,
     "streaks": {
      "65": 0,
      "80": 0,
@@ -142396,7 +142387,7 @@
    "momentum": {
     "signal": "exit_warning",
     "note": "デッドクロス [hold銘柄: 短期動向の参考表示のみ]",
-    "relStrength3m": -15.7,
+    "relStrength3m": -15.3,
     "breakoutHigh": 69.5,
     "volConfirmed": false,
     "trailStop": 40.1965,
@@ -142423,7 +142414,7 @@
     "note": "5年チャネル下抜け+200日線が下向き継続。前提(テーゼ)の再検証を推奨 / 財務面の警告: 売上成長マイナス"
    },
    "rec": {
-    "score": 46,
+    "score": 43,
     "stars": 3,
     "level": "-",
     "action": "hold",
@@ -144255,7 +144246,7 @@
    "atrPct": 2.5,
    "high52w": 93.62,
    "drawdownPct": 25.5,
-   "macroDriven": false,
+   "macroDriven": null,
    "topLong": 91.012,
    "bottomLong": 88.1992,
    "pctInRangeLong": -657.3,
@@ -144269,21 +144260,21 @@
    "side": "none",
    "actionable": true,
    "value": {
-    "score": 33,
+    "score": 45,
     "tier": "none",
     "tierLabel": "-",
     "factors": [
      "5年レンジ下段(0%位置) +20",
      "高値-26% +14",
      "RSI34 +8",
-     "個別要因の下落の疑い(falling knife) -15",
-     "5年トレンド上向き +6"
+     "5年トレンド上向き +6",
+     "セクター資金流出 -3"
     ],
     "bottom": {
      "ok": false,
      "note": "🩸 底未確認(20日線下または下向き=下落継続の可能性)"
     },
-    "scorePrev": 44,
+    "scorePrev": 33,
     "streaks": {
      "65": 0,
      "80": 0,
@@ -144294,7 +144285,7 @@
    "momentum": {
     "signal": "exit_warning",
     "note": "デッドクロス [hold銘柄: 短期動向の参考表示のみ]",
-    "relStrength3m": 6.7,
+    "relStrength3m": 7.0,
     "breakoutHigh": 79.79,
     "volConfirmed": false,
     "trailStop": 65.3585,
@@ -144321,8 +144312,8 @@
     "note": "5年チャネル下抜け+200日線が下向き継続。前提(テーゼ)の再検証を推奨"
    },
    "rec": {
-    "score": 33,
-    "stars": 2,
+    "score": 45,
+    "stars": 3,
     "level": "-",
     "action": "hold",
     "expReturnPct": null,
@@ -146190,7 +146181,7 @@
    "momentum": {
     "signal": "none",
     "note": " [hold銘柄: 短期動向の参考表示のみ]",
-    "relStrength3m": 12.0,
+    "relStrength3m": 12.4,
     "breakoutHigh": 40.37,
     "volConfirmed": false,
     "trailStop": 31.468,
@@ -148061,19 +148052,20 @@
    "side": "buy",
    "actionable": false,
    "value": {
-    "score": 34,
+    "score": 31,
     "tier": "none",
     "tierLabel": "-",
     "factors": [
      "5年レンジ下段(22%位置) +16",
      "5年トレンド上向き +6",
-     "⭐超・買い場(GC確認) +10"
+     "⭐超・買い場(GC確認) +10",
+     "セクター資金流出 -3"
     ],
     "bottom": {
      "ok": true,
      "note": "🟢 底確認(20日線上・上向き)"
     },
-    "scorePrev": 39,
+    "scorePrev": 34,
     "streaks": {
      "65": 0,
      "80": 0,
@@ -148084,7 +148076,7 @@
    "momentum": {
     "signal": "none",
     "note": " [hold銘柄: 短期動向の参考表示のみ]",
-    "relStrength3m": 4.8,
+    "relStrength3m": 5.1,
     "breakoutHigh": 190.07,
     "volConfirmed": false,
     "trailStop": 171.4235,
@@ -148111,7 +148103,7 @@
     "note": ""
    },
    "rec": {
-    "score": 34,
+    "score": 31,
     "stars": 2,
     "level": "-",
     "action": "hold",
@@ -149954,7 +149946,7 @@
    "side": "buy",
    "actionable": false,
    "value": {
-    "score": 49,
+    "score": 46,
     "tier": "none",
     "tierLabel": "-",
     "factors": [
@@ -149962,7 +149954,8 @@
      "高値-19% +8",
      "5年トレンド上向き +6",
      "200日線上向き +4",
-     "買い場帯 +5"
+     "買い場帯 +5",
+     "セクター資金流出 -3"
     ],
     "bottom": {
      "ok": false,
@@ -149979,7 +149972,7 @@
    "momentum": {
     "signal": "none",
     "note": " [hold銘柄: 短期動向の参考表示のみ]",
-    "relStrength3m": -2.9,
+    "relStrength3m": -2.5,
     "breakoutHigh": 17.54,
     "volConfirmed": false,
     "trailStop": 14.0057,
@@ -150006,7 +149999,7 @@
     "note": ""
    },
    "rec": {
-    "score": 49,
+    "score": 46,
     "stars": 3,
     "level": "-",
     "action": "hold",
@@ -151846,17 +151839,16 @@
    "side": "buy",
    "actionable": true,
    "value": {
-    "score": 84,
-    "tier": "strong",
-    "tierLabel": "🔥強い買い",
+    "score": 81,
+    "tier": "consider",
+    "tierLabel": "🟦購入検討",
     "factors": [
      "1年レンジ下限圏(0%位置) +25",
      "5年レンジ下段(0%位置) +20",
      "高値-38%の暴落水準 +20",
      "5年トレンド上向き +6",
      "買い場帯 +5",
-     "品質スコア91(高) +5",
-     "セクター資金流入 +3"
+     "品質スコア91(高) +5"
     ],
     "bottom": {
      "ok": false,
@@ -151873,7 +151865,7 @@
    "momentum": {
     "signal": "none",
     "note": " [hold銘柄: 短期動向の参考表示のみ]",
-    "relStrength3m": -14.4,
+    "relStrength3m": -14.0,
     "breakoutHigh": 73.52,
     "volConfirmed": false,
     "trailStop": 54.5038,
@@ -151900,7 +151892,7 @@
     "note": "5年チャネル下抜け+200日線が下向き継続。前提(テーゼ)の再検証を推奨 / 財務面の警告: FCF赤字が常態(生存力に疑問)"
    },
    "rec": {
-    "score": 84,
+    "score": 81,
     "stars": 5,
     "level": "A",
     "action": "buy",
@@ -153771,7 +153763,7 @@
    "momentum": {
     "signal": "none",
     "note": " [hold銘柄: 短期動向の参考表示のみ]",
-    "relStrength3m": 19.9,
+    "relStrength3m": 20.2,
     "breakoutHigh": 159.85,
     "volConfirmed": true,
     "trailStop": 132.236,
@@ -155640,14 +155632,15 @@
    "side": "none",
    "actionable": false,
    "value": {
-    "score": 38,
+    "score": 35,
     "tier": "none",
     "tierLabel": "-",
     "factors": [
      "5年レンジ下段(0%位置) +20",
      "高値-13% +8",
      "5年トレンド上向き +6",
-     "200日線上向き +4"
+     "200日線上向き +4",
+     "セクター資金流出 -3"
     ],
     "bottom": {
      "ok": false,
@@ -155664,7 +155657,7 @@
    "momentum": {
     "signal": "none",
     "note": " [hold銘柄: 短期動向の参考表示のみ]",
-    "relStrength3m": 24.3,
+    "relStrength3m": 24.7,
     "breakoutHigh": 170.1,
     "volConfirmed": false,
     "trailStop": 144.1345,
@@ -155691,7 +155684,7 @@
     "note": ""
    },
    "rec": {
-    "score": 38,
+    "score": 35,
     "stars": 2,
     "level": "-",
     "action": "hold",
@@ -157536,21 +157529,22 @@
    "side": "buy",
    "actionable": true,
    "value": {
-    "score": 46,
+    "score": 43,
     "tier": "none",
-    "tierLabel": "-(質↓)",
+    "tierLabel": "-",
     "factors": [
      "5年レンジ下段(0%位置) +20",
      "高値-31%の暴落水準 +20",
      "5年トレンド上向き +6",
      "⭐超・買い場(GC確認) +10",
-     "品質スコア20(低) -10"
+     "品質スコア20(低) -10",
+     "セクター資金流出 -3"
     ],
     "bottom": {
      "ok": true,
      "note": "🟢 底確認(20日線上・上向き)"
     },
-    "scorePrev": 36,
+    "scorePrev": 46,
     "streaks": {
      "65": 0,
      "80": 0,
@@ -157561,7 +157555,7 @@
    "momentum": {
     "signal": "none",
     "note": " [hold銘柄: 短期動向の参考表示のみ]",
-    "relStrength3m": 3.6,
+    "relStrength3m": 3.9,
     "breakoutHigh": 440.81,
     "volConfirmed": false,
     "trailStop": 390.5163,
@@ -157588,7 +157582,7 @@
     "note": "5年チャネル下抜け+200日線が下向き継続。前提(テーゼ)の再検証を推奨 / 財務面の警告: 重警告: 純負債/EBITDA 25.1倍(過大な負債)・重警告: インタレストカバレッジ-0.7倍"
    },
    "rec": {
-    "score": 46,
+    "score": 43,
     "stars": 3,
     "level": "-",
     "action": "hold",
@@ -159435,14 +159429,15 @@
    "side": "none",
    "actionable": true,
    "value": {
-    "score": 36,
+    "score": 33,
     "tier": "none",
     "tierLabel": "-",
     "factors": [
      "5年レンジ下段(0%位置) +20",
      "高値-73%の暴落水準 +20",
      "5年トレンド上向き +6",
-     "品質スコア26(低) -10"
+     "品質スコア26(低) -10",
+     "セクター資金流出 -3"
     ],
     "bottom": {
      "ok": true,
@@ -159459,7 +159454,7 @@
    "momentum": {
     "signal": "none",
     "note": " [hold銘柄: 短期動向の参考表示のみ]",
-    "relStrength3m": -20.0,
+    "relStrength3m": -19.6,
     "breakoutHigh": 43.59,
     "volConfirmed": false,
     "trailStop": 30.4155,
@@ -159486,7 +159481,7 @@
     "note": "5年チャネル下抜け+200日線が下向き継続。前提(テーゼ)の再検証を推奨 / 財務面の警告: FCF赤字・FCF赤字が常態(生存力に疑問)"
    },
    "rec": {
-    "score": 36,
+    "score": 33,
     "stars": 2,
     "level": "-",
     "action": "hold",
@@ -161309,7 +161304,7 @@
    "atrPct": 1.89,
    "high52w": 1113.74,
    "drawdownPct": 7.5,
-   "macroDriven": false,
+   "macroDriven": null,
    "topLong": 1114.8084,
    "bottomLong": 1085.4008,
    "pctInRangeLong": -186.5,
@@ -161323,12 +161318,11 @@
    "side": "none",
    "actionable": false,
    "value": {
-    "score": 5,
+    "score": 20,
     "tier": "none",
     "tierLabel": "-",
     "factors": [
      "5年レンジ下段(0%位置) +20",
-     "個別要因の下落の疑い(falling knife) -15",
      "5年トレンド上向き +6",
      "200日線上向き +4",
      "品質スコア37(低) -10",
@@ -161338,7 +161332,7 @@
      "ok": false,
      "note": "🩸 底未確認(20日線下または下向き=下落継続の可能性)"
     },
-    "scorePrev": 20,
+    "scorePrev": 5,
     "streaks": {
      "65": 0,
      "80": 0,
@@ -161349,7 +161343,7 @@
    "momentum": {
     "signal": "none",
     "note": " [hold銘柄: 短期動向の参考表示のみ]",
-    "relStrength3m": 18.5,
+    "relStrength3m": 18.9,
     "breakoutHigh": 1113.74,
     "volConfirmed": false,
     "trailStop": 981.9401,
@@ -161376,8 +161370,8 @@
     "note": ""
    },
    "rec": {
-    "score": 5,
-    "stars": 1,
+    "score": 20,
+    "stars": 2,
     "level": "-",
     "action": "hold",
     "expReturnPct": null,
@@ -163220,19 +163214,20 @@
    "side": "none",
    "actionable": false,
    "value": {
-    "score": 37,
+    "score": 34,
     "tier": "none",
     "tierLabel": "-",
     "factors": [
      "5年レンジ下段(0%位置) +20",
      "5年トレンド上向き +6",
-     "200日線上向き +4"
+     "200日線上向き +4",
+     "セクター資金流出 -3"
     ],
     "bottom": {
      "ok": false,
      "note": "🩸 底未確認(20日線下または下向き=下落継続の可能性)"
     },
-    "scorePrev": 36,
+    "scorePrev": 37,
     "streaks": {
      "65": 0,
      "80": 0,
@@ -163243,7 +163238,7 @@
    "momentum": {
     "signal": "none",
     "note": " [hold銘柄: 短期動向の参考表示のみ]",
-    "relStrength3m": 17.9,
+    "relStrength3m": 18.3,
     "breakoutHigh": 247.29,
     "volConfirmed": false,
     "trailStop": 224.986,
@@ -163270,7 +163265,7 @@
     "note": ""
    },
    "rec": {
-    "score": 37,
+    "score": 34,
     "stars": 2,
     "level": "-",
     "action": "hold",
@@ -165114,20 +165109,19 @@
    "side": "buy",
    "actionable": false,
    "value": {
-    "score": 23,
+    "score": 20,
     "tier": "none",
     "tierLabel": "-",
     "factors": [
      "5年トレンド上向き +6",
      "200日線上向き +4",
-     "⭐超・買い場(GC確認) +10",
-     "セクター資金流入 +3"
+     "⭐超・買い場(GC確認) +10"
     ],
     "bottom": {
      "ok": true,
      "note": "🟢 底確認(20日線上・上向き)"
     },
-    "scorePrev": 24,
+    "scorePrev": 23,
     "streaks": {
      "65": 0,
      "80": 0,
@@ -165138,7 +165132,7 @@
    "momentum": {
     "signal": "none",
     "note": " [hold銘柄: 短期動向の参考表示のみ]",
-    "relStrength3m": 30.0,
+    "relStrength3m": 30.4,
     "breakoutHigh": 487.45,
     "volConfirmed": false,
     "trailStop": 430.665,
@@ -165165,7 +165159,7 @@
     "note": ""
    },
    "rec": {
-    "score": 23,
+    "score": 20,
     "stars": 2,
     "level": "-",
     "action": "hold",
@@ -167020,7 +167014,7 @@
      "ok": false,
      "note": "🩸 底未確認(20日線下または下向き=下落継続の可能性)"
     },
-    "scorePrev": 16,
+    "scorePrev": 9,
     "streaks": {
      "65": 0,
      "80": 0,
@@ -167031,7 +167025,7 @@
    "momentum": {
     "signal": "none",
     "note": " [hold銘柄: 短期動向の参考表示のみ]",
-    "relStrength3m": 1.1,
+    "relStrength3m": 1.5,
     "breakoutHigh": 271.67,
     "volConfirmed": false,
     "trailStop": 229.9725,
@@ -168884,7 +168878,7 @@
    "atrPct": 7.53,
    "high52w": 255.86,
    "drawdownPct": 62.2,
-   "macroDriven": false,
+   "macroDriven": null,
    "topLong": 286.9655,
    "bottomLong": 234.8275,
    "pctInRangeLong": -264.7,
@@ -168898,14 +168892,13 @@
    "side": "buy",
    "actionable": false,
    "value": {
-    "score": 58,
-    "tier": "watch",
-    "tierLabel": "👀監視",
+    "score": 73,
+    "tier": "consider",
+    "tierLabel": "🟦購入検討",
     "factors": [
      "1年レンジ下限圏(0%位置) +25",
      "5年レンジ下段(0%位置) +20",
      "高値-62%の暴落水準 +20",
-     "個別要因の下落の疑い(falling knife) -15",
      "5年トレンド上向き +6",
      "買い場帯 +5",
      "セクター資金流出 -3"
@@ -168914,9 +168907,9 @@
      "ok": false,
      "note": "🩸 底未確認(20日線下または下向き=下落継続の可能性)"
     },
-    "scorePrev": 66,
+    "scorePrev": 58,
     "streaks": {
-     "65": 0,
+     "65": 1,
      "80": 0,
      "90": 0
     },
@@ -168925,7 +168918,7 @@
    "momentum": {
     "signal": "none",
     "note": "",
-    "relStrength3m": -46.5,
+    "relStrength3m": -46.1,
     "breakoutHigh": 183.81,
     "volConfirmed": false,
     "trailStop": 78.5963,
@@ -168952,9 +168945,9 @@
     "note": ""
    },
    "rec": {
-    "score": 48,
-    "stars": 3,
-    "level": "-",
+    "score": 63,
+    "stars": 4,
+    "level": "C",
     "action": "hold",
     "expReturnPct": null,
     "expDays": null,
@@ -170808,7 +170801,7 @@
    "momentum": {
     "signal": "none",
     "note": " [hold銘柄: 短期動向の参考表示のみ]",
-    "relStrength3m": 22.0,
+    "relStrength3m": 22.4,
     "breakoutHigh": 177.08,
     "volConfirmed": false,
     "trailStop": 166.1672,
@@ -172694,7 +172687,7 @@
      "ok": false,
      "note": "🩸 底未確認(20日線下または下向き=下落継続の可能性)"
     },
-    "scorePrev": 40,
+    "scorePrev": 48,
     "streaks": {
      "65": 0,
      "80": 0,
@@ -172705,7 +172698,7 @@
    "momentum": {
     "signal": "none",
     "note": " [hold銘柄: 短期動向の参考表示のみ]",
-    "relStrength3m": 10.0,
+    "relStrength3m": 10.3,
     "breakoutHigh": 99.48,
     "volConfirmed": false,
     "trailStop": 88.751,
@@ -174600,7 +174593,7 @@
    "momentum": {
     "signal": "none",
     "note": " [hold銘柄: 短期動向の参考表示のみ]",
-    "relStrength3m": 14.7,
+    "relStrength3m": 15.1,
     "breakoutHigh": 133.13,
     "volConfirmed": false,
     "trailStop": 115.1633,
@@ -176485,7 +176478,7 @@
      "ok": false,
      "note": "🩸 底未確認(20日線下または下向き=下落継続の可能性)"
     },
-    "scorePrev": 65,
+    "scorePrev": 57,
     "streaks": {
      "65": 0,
      "80": 0,
@@ -176496,7 +176489,7 @@
    "momentum": {
     "signal": "none",
     "note": " [hold銘柄: 短期動向の参考表示のみ]",
-    "relStrength3m": 11.2,
+    "relStrength3m": 11.6,
     "breakoutHigh": 532.61,
     "volConfirmed": false,
     "trailStop": 477.8023,
@@ -178394,7 +178387,7 @@
    "momentum": {
     "signal": "none",
     "note": " [hold銘柄: 短期動向の参考表示のみ]",
-    "relStrength3m": -24.4,
+    "relStrength3m": -24.0,
     "breakoutHigh": 73.69,
     "volConfirmed": false,
     "trailStop": 45.975,
@@ -180289,7 +180282,7 @@
    "momentum": {
     "signal": "none",
     "note": " [hold銘柄: 短期動向の参考表示のみ]",
-    "relStrength3m": 4.0,
+    "relStrength3m": 4.4,
     "breakoutHigh": 235.52,
     "volConfirmed": false,
     "trailStop": 192.99,
@@ -181480,10 +181473,6 @@
    "noAlloc": false,
    "history": [
     {
-     "d": "2026-07-15",
-     "c": 64712.375
-    },
-    {
      "d": "2026-07-16",
      "c": 63789.28125
     },
@@ -182116,37 +182105,41 @@
      "c": 46406.328125
     },
     {
-     "d": "2026-12-22",
-     "c": 45456.808594
+     "d": "2026-12-21",
+     "c": 44984.320312
+    },
+    {
+     "d": "2026-12-23",
+     "c": 47328.441406
     }
    ],
    "state": "BUY",
-   "price": 45456.8086,
-   "top": 74982.9947,
-   "bottom": 57900.4429,
-   "band": 512.4766,
-   "pctInRange": -72.8,
-   "distToBottomPct": -21.49,
-   "distToTopPct": 64.95,
-   "smaShort": 47191.7682,
-   "smaLong": 58940.948,
-   "smaTrend": 68718.2437,
+   "price": 47328.4414,
+   "top": 74980.3539,
+   "bottom": 57839.6952,
+   "band": 514.2198,
+   "pctInRange": -61.3,
+   "distToBottomPct": -18.17,
+   "distToTopPct": 58.43,
+   "smaShort": 46591.1662,
+   "smaLong": 58344.5212,
+   "smaTrend": 68647.9101,
    "trend": "down",
-   "trend200DownDays": 43,
+   "trend200DownDays": 44,
    "cross": null,
    "brokeAboveRecently": true,
    "brokeBelowRecently": true,
    "trendMethod": "pivot",
    "cycleHalfDays": 7,
-   "rsi": 34.7,
-   "atr": 2769.2331,
-   "atrPct": 6.09,
+   "rsi": 41.6,
+   "atr": 2808.7909,
+   "atrPct": 5.93,
    "high52w": 86602.9141,
-   "drawdownPct": 47.5,
+   "drawdownPct": 45.4,
    "macroDriven": false,
-   "topLong": 103548.6948,
-   "bottomLong": 87934.875,
-   "pctInRangeLong": -272.1,
+   "topLong": 103591.4519,
+   "bottomLong": 87965.1164,
+   "pctInRangeLong": -260.1,
    "trendLong": "up",
    "longRangeAvailable": true,
    "longTermLow": true,
@@ -182157,14 +182150,13 @@
    "side": "buy",
    "actionable": true,
    "value": {
-    "score": 69,
-    "tier": "consider",
-    "tierLabel": "🟦購入検討",
+    "score": 61,
+    "tier": "watch",
+    "tierLabel": "👀監視",
     "factors": [
      "1年レンジ下限圏(0%位置) +25",
      "5年レンジ下段(0%位置) +20",
-     "高値-48%の暴落水準 +20",
-     "RSI35 +8",
+     "高値-45%の暴落水準 +20",
      "個別要因の下落の疑い(falling knife) -15",
      "5年トレンド上向き +6",
      "買い場帯 +5"
@@ -182175,11 +182167,11 @@
     },
     "scorePrev": 69,
     "streaks": {
-     "65": 46,
+     "65": 0,
      "80": 0,
      "90": 0
     },
-    "streakBar": "2026-12-22"
+    "streakBar": "2026-12-23"
    },
    "momentum": {
     "signal": "none",
@@ -182192,15 +182184,15 @@
     "note": "5年チャネル下抜け+200日線が下向き継続。前提(テーゼ)の再検証を推奨"
    },
    "rec": {
-    "score": 69,
+    "score": 61,
     "stars": 4,
-    "level": "B",
-    "action": "buy",
-    "expReturnPct": 64.95,
-    "expDays": 7,
-    "expPeriodLabel": "約7営業日",
-    "annualizedPct": 2338.2,
-    "note": "🟦購入検討"
+    "level": "C",
+    "action": "hold",
+    "expReturnPct": null,
+    "expDays": null,
+    "expPeriodLabel": null,
+    "annualizedPct": null,
+    "note": ""
    },
    "histW": [
     {
@@ -183280,8 +183272,8 @@
      "c": 46406.3281
     },
     {
-     "d": "2026-12-22",
-     "c": 45456.8086
+     "d": "2026-12-23",
+     "c": 47328.4414
     }
    ]
   },
@@ -183297,10 +183289,6 @@
    "tradePolicy": "accumulate",
    "noAlloc": false,
    "history": [
-    {
-     "d": "2026-07-15",
-     "c": 1916.943726
-    },
     {
      "d": "2026-07-16",
      "c": 1863.193359
@@ -183934,37 +183922,41 @@
      "c": 1540.157471
     },
     {
-     "d": "2026-12-22",
-     "c": 1500.76001
+     "d": "2026-12-21",
+     "c": 1485.67395
+    },
+    {
+     "d": "2026-12-23",
+     "c": 1521.300049
     }
    ],
    "state": "BUY",
-   "price": 1500.76,
-   "top": 2374.7583,
-   "bottom": 1656.3842,
-   "band": 21.5512,
-   "pctInRange": -21.7,
-   "distToBottomPct": -9.4,
-   "distToTopPct": 58.24,
-   "smaShort": 1465.4055,
-   "smaLong": 1722.2369,
-   "smaTrend": 2036.8568,
+   "price": 1521.3,
+   "top": 2375.995,
+   "bottom": 1683.668,
+   "band": 20.7698,
+   "pctInRange": -23.5,
+   "distToBottomPct": -9.64,
+   "distToTopPct": 56.18,
+   "smaShort": 1458.4654,
+   "smaLong": 1707.3834,
+   "smaTrend": 2036.4835,
    "trend": "down",
-   "trend200DownDays": 51,
+   "trend200DownDays": 52,
    "cross": null,
    "brokeAboveRecently": true,
    "brokeBelowRecently": true,
    "trendMethod": "pivot",
    "cycleHalfDays": 7,
-   "rsi": 45.5,
-   "atr": 95.7572,
-   "atrPct": 6.38,
+   "rsi": 47.6,
+   "atr": 94.3859,
+   "atrPct": 6.2,
    "high52w": 2776.4683,
-   "drawdownPct": 45.9,
-   "macroDriven": false,
-   "topLong": 2846.7257,
-   "bottomLong": 2372.767,
-   "pctInRangeLong": -184.0,
+   "drawdownPct": 45.2,
+   "macroDriven": null,
+   "topLong": 2846.6803,
+   "bottomLong": 2372.5759,
+   "pctInRangeLong": -179.6,
    "trendLong": "down",
    "longRangeAvailable": true,
    "longTermLow": true,
@@ -183975,27 +183967,26 @@
    "side": "buy",
    "actionable": true,
    "value": {
-    "score": 55,
-    "tier": "watch",
-    "tierLabel": "👀監視",
+    "score": 70,
+    "tier": "consider",
+    "tierLabel": "🟦購入検討",
     "factors": [
      "1年レンジ下限圏(0%位置) +25",
      "5年レンジ下段(0%位置) +20",
-     "高値-46%の暴落水準 +20",
-     "個別要因の下落の疑い(falling knife) -15",
+     "高値-45%の暴落水準 +20",
      "買い場帯 +5"
     ],
     "bottom": {
      "ok": false,
      "note": "🩸 底未確認(20日線下または下向き=下落継続の可能性)"
     },
-    "scorePrev": 70,
+    "scorePrev": 55,
     "streaks": {
-     "65": 0,
+     "65": 1,
      "80": 0,
      "90": 0
     },
-    "streakBar": "2026-12-22"
+    "streakBar": "2026-12-23"
    },
    "momentum": {
     "signal": "none",
@@ -184008,15 +183999,15 @@
     "note": "5年チャネル下抜け+200日線が下向き継続。前提(テーゼ)の再検証を推奨"
    },
    "rec": {
-    "score": 55,
-    "stars": 3,
-    "level": "C",
-    "action": "hold",
-    "expReturnPct": null,
-    "expDays": null,
-    "expPeriodLabel": null,
-    "annualizedPct": null,
-    "note": ""
+    "score": 70,
+    "stars": 4,
+    "level": "B",
+    "action": "buy",
+    "expReturnPct": 56.18,
+    "expDays": 7,
+    "expPeriodLabel": "約7営業日",
+    "annualizedPct": 2022.5,
+    "note": "🟦購入検討"
    },
    "histW": [
     {
@@ -185096,8 +185087,8 @@
      "c": 1540.1575
     },
     {
-     "d": "2026-12-22",
-     "c": 1500.76
+     "d": "2026-12-23",
+     "c": 1521.3
     }
    ]
   },
@@ -185113,14 +185104,6 @@
    "tradePolicy": "accumulate",
    "noAlloc": false,
    "history": [
-    {
-     "d": "2026-05-05",
-     "c": 4568.5
-    },
-    {
-     "d": "2026-05-06",
-     "c": 4694.299805
-    },
     {
      "d": "2026-05-07",
      "c": 4710.899902
@@ -185750,37 +185733,45 @@
      "c": 3677.899902
     },
     {
+     "d": "2026-12-21",
+     "c": 3635.899902
+    },
+    {
      "d": "2026-12-22",
-     "c": 3634.699951
+     "c": 3607.300049
+    },
+    {
+     "d": "2026-12-23",
+     "c": 3617.100098
     }
    ],
    "state": "BUY",
-   "price": 3634.7,
-   "top": 3815.376,
-   "bottom": 3758.132,
-   "band": 1.7173,
-   "pctInRange": -215.6,
-   "distToBottomPct": -3.28,
-   "distToTopPct": 4.97,
-   "smaShort": 3695.14,
-   "smaLong": 3881.878,
-   "smaTrend": 4303.921,
+   "price": 3617.1001,
+   "top": 3802.8504,
+   "bottom": 3749.8891,
+   "band": 1.5888,
+   "pctInRange": -250.7,
+   "distToBottomPct": -3.54,
+   "distToTopPct": 5.14,
+   "smaShort": 3695.755,
+   "smaLong": 3859.032,
+   "smaTrend": 4288.32,
    "trend": "down",
-   "trend200DownDays": 58,
+   "trend200DownDays": 60,
    "cross": null,
    "brokeAboveRecently": true,
    "brokeBelowRecently": true,
    "trendMethod": "pivot",
    "cycleHalfDays": 7,
-   "rsi": 40.9,
-   "atr": 104.5648,
-   "atrPct": 2.88,
+   "rsi": 40.2,
+   "atr": 96.8628,
+   "atrPct": 2.68,
    "high52w": 5318.3999,
-   "drawdownPct": 31.7,
+   "drawdownPct": 32.0,
    "macroDriven": null,
-   "topLong": 4623.3354,
-   "bottomLong": 4315.9173,
-   "pctInRangeLong": -221.6,
+   "topLong": 4628.8526,
+   "bottomLong": 4320.8834,
+   "pctInRangeLong": -228.5,
    "trendLong": "up",
    "longRangeAvailable": true,
    "longTermLow": true,
@@ -185807,11 +185798,11 @@
     },
     "scorePrev": 76,
     "streaks": {
-     "65": 10,
+     "65": 11,
      "80": 0,
      "90": 0
     },
-    "streakBar": "2026-12-22"
+    "streakBar": "2026-12-23"
    },
    "momentum": {
     "signal": "none",
@@ -185828,10 +185819,10 @@
     "stars": 4,
     "level": "B",
     "action": "buy",
-    "expReturnPct": 4.97,
+    "expReturnPct": 5.14,
     "expDays": 7,
     "expPeriodLabel": "約7営業日",
-    "annualizedPct": 178.9,
+    "annualizedPct": 185.0,
     "note": "🟦購入検討"
    },
    "histW": [
@@ -186912,8 +186903,8 @@
      "c": 3677.8999
     },
     {
-     "d": "2026-12-22",
-     "c": 3634.7
+     "d": "2026-12-23",
+     "c": 3617.1001
     }
    ]
   },
@@ -186929,10 +186920,6 @@
    "tradePolicy": "accumulate",
    "noAlloc": false,
    "history": [
-    {
-     "d": "2026-05-05",
-     "c": 73.108002
-    },
     {
      "d": "2026-05-06",
      "c": 76.810997
@@ -187566,37 +187553,41 @@
      "c": 42.745998
     },
     {
-     "d": "2026-12-22",
-     "c": 42.345001
+     "d": "2026-12-21",
+     "c": 41.924999
+    },
+    {
+     "d": "2026-12-23",
+     "c": 41.740002
     }
    ],
    "state": "BUY",
-   "price": 42.345,
-   "top": 45.8062,
-   "bottom": 44.16,
-   "band": 0.0494,
-   "pctInRange": -110.3,
-   "distToBottomPct": -4.11,
-   "distToTopPct": 8.17,
-   "smaShort": 43.2685,
-   "smaLong": 48.6643,
-   "smaTrend": 63.5821,
+   "price": 41.74,
+   "top": 45.6625,
+   "bottom": 43.9102,
+   "band": 0.0526,
+   "pctInRange": -123.8,
+   "distToBottomPct": -4.94,
+   "distToTopPct": 9.4,
+   "smaShort": 43.1771,
+   "smaLong": 48.2879,
+   "smaTrend": 63.3686,
    "trend": "down",
-   "trend200DownDays": 56,
+   "trend200DownDays": 57,
    "cross": null,
    "brokeAboveRecently": true,
    "brokeBelowRecently": true,
    "trendMethod": "pivot",
    "cycleHalfDays": 7,
-   "rsi": 41.1,
-   "atr": 1.6666,
-   "atrPct": 3.94,
+   "rsi": 39.6,
+   "atr": 1.5641,
+   "atrPct": 3.75,
    "high52w": 115.08,
-   "drawdownPct": 63.2,
+   "drawdownPct": 63.7,
    "macroDriven": null,
-   "topLong": 64.3648,
-   "bottomLong": 55.8382,
-   "pctInRangeLong": -158.2,
+   "topLong": 64.4083,
+   "bottomLong": 55.8742,
+   "pctInRangeLong": -165.6,
    "trendLong": "up",
    "longRangeAvailable": true,
    "longTermLow": true,
@@ -187607,13 +187598,14 @@
    "side": "buy",
    "actionable": true,
    "value": {
-    "score": 76,
-    "tier": "consider",
-    "tierLabel": "🟦購入検討",
+    "score": 84,
+    "tier": "strong",
+    "tierLabel": "🔥強い買い",
     "factors": [
      "1年レンジ下限圏(0%位置) +25",
      "5年レンジ下段(0%位置) +20",
-     "高値-63%の暴落水準 +20",
+     "高値-64%の暴落水準 +20",
+     "RSI40 +8",
      "5年トレンド上向き +6",
      "買い場帯 +5"
     ],
@@ -187623,11 +187615,11 @@
     },
     "scorePrev": 76,
     "streaks": {
-     "65": 10,
-     "80": 0,
+     "65": 11,
+     "80": 1,
      "90": 0
     },
-    "streakBar": "2026-12-22"
+    "streakBar": "2026-12-23"
    },
    "momentum": {
     "signal": "none",
@@ -187640,15 +187632,15 @@
     "note": "5年チャネル下抜け+200日線が下向き継続。前提(テーゼ)の再検証を推奨"
    },
    "rec": {
-    "score": 76,
-    "stars": 4,
-    "level": "B",
+    "score": 84,
+    "stars": 5,
+    "level": "A",
     "action": "buy",
-    "expReturnPct": 8.17,
+    "expReturnPct": 9.4,
     "expDays": 7,
     "expPeriodLabel": "約7営業日",
-    "annualizedPct": 294.1,
-    "note": "🟦購入検討"
+    "annualizedPct": 338.4,
+    "note": "🔥強い買い"
    },
    "histW": [
     {
@@ -188728,8 +188720,8 @@
      "c": 42.746
     },
     {
-     "d": "2026-12-22",
-     "c": 42.345
+     "d": "2026-12-23",
+     "c": 41.74
     }
    ]
   }
@@ -188762,7 +188754,7 @@
    },
    "lockupDays": 180,
    "phaseLabel": "S-1機密提出済",
-   "daysToListing": -68,
+   "daysToListing": -69,
    "beneficiaries": [
     {
      "ticker": "GOOGL",
@@ -188795,8 +188787,8 @@
      "action": "保有継続。上場後の調達資金→GPU発注が追い風。",
      "state": "買い場",
      "emoji": "🟦",
-     "valueTier": "🔥強い買い",
-     "valueScore": 84,
+     "valueTier": "🟦購入検討",
+     "valueScore": 81,
      "price": 141.44,
      "inWatchlist": true
     },
@@ -188808,7 +188800,7 @@
      "state": "買い場",
      "emoji": "🟦",
      "valueTier": "🟦購入検討",
-     "valueScore": 78,
+     "valueScore": 75,
      "price": 358.04,
      "inWatchlist": true
     },
@@ -188820,7 +188812,7 @@
      "state": "⭐超・買い場",
      "emoji": "⭐🟢",
      "valueTier": "-",
-     "valueScore": 37,
+     "valueScore": 34,
      "price": 399.79,
      "inWatchlist": true
     },
@@ -188832,7 +188824,7 @@
      "state": "買い場",
      "emoji": "🟦",
      "valueTier": "🟦購入検討",
-     "valueScore": 81,
+     "valueScore": 78,
      "price": 195.08,
      "inWatchlist": true
     },
@@ -188844,16 +188836,16 @@
      "state": "⭐超・買い場",
      "emoji": "⭐🟢",
      "valueTier": "-",
-     "valueScore": 28,
+     "valueScore": 25,
      "price": 230.67,
      "inWatchlist": true
     }
    ],
    "alerts": [
     "GOOGL: 🟦購入検討(スコア78) — イベント仕込み好機",
-    "NVDA: 🔥強い買い(スコア84) — イベント仕込み好機",
-    "TSM: 🟦購入検討(スコア78) — イベント仕込み好機",
-    "VRT: 🟦購入検討(スコア81) — イベント仕込み好機"
+    "NVDA: 🟦購入検討(スコア81) — イベント仕込み好機",
+    "TSM: 🟦購入検討(スコア75) — イベント仕込み好機",
+    "VRT: 🟦購入検討(スコア78) — イベント仕込み好機"
    ]
   },
   {
@@ -188883,7 +188875,7 @@
    },
    "lockupDays": 180,
    "phaseLabel": "S-1機密提出済",
-   "daysToListing": 99,
+   "daysToListing": 98,
    "beneficiaries": [
     {
      "ticker": "MSFT",
@@ -188892,8 +188884,8 @@
      "action": "上場前に保有。持分再評価の本命。",
      "state": "買い場",
      "emoji": "🟦",
-     "valueTier": "👀監視",
-     "valueScore": 61,
+     "valueTier": "🟦購入検討",
+     "valueScore": 73,
      "price": 458.76,
      "inWatchlist": true
     },
@@ -188918,8 +188910,8 @@
      "action": "保有継続。",
      "state": "買い場",
      "emoji": "🟦",
-     "valueTier": "🔥強い買い",
-     "valueScore": 84,
+     "valueTier": "🟦購入検討",
+     "valueScore": 81,
      "price": 141.44,
      "inWatchlist": true
     },
@@ -188931,7 +188923,7 @@
      "state": "⭐超・買い場",
      "emoji": "⭐🟢",
      "valueTier": "-",
-     "valueScore": 37,
+     "valueScore": 34,
      "price": 399.79,
      "inWatchlist": true
     },
@@ -188943,44 +188935,24 @@
      "state": "買い場",
      "emoji": "🟦",
      "valueTier": "🟦購入検討",
-     "valueScore": 81,
+     "valueScore": 78,
      "price": 195.08,
      "inWatchlist": true
     }
    ],
    "alerts": [
-    "NVDA: 🔥強い買い(スコア84) — イベント仕込み好機",
-    "VRT: 🟦購入検討(スコア81) — イベント仕込み好機"
+    "MSFT: 🟦購入検討(スコア73) — イベント仕込み好機",
+    "NVDA: 🟦購入検討(スコア81) — イベント仕込み好機",
+    "VRT: 🟦購入検討(スコア78) — イベント仕込み好機"
    ]
   }
  ],
  "alerts": [
   {
    "type": "BUY_STRONG",
-   "ticker": "NVDA",
-   "priority": 2,
-   "title": "🔥 NVDA 強い買い (スコア84) ✅確定(3日連続) 🩸",
-   "detail": "🩸 底未確認(20日線下または下向き=下落継続の可能性) / 1年レンジ下限圏(0%位置) +25 / 5年レンジ下段(0%位置) +20"
-  },
-  {
-   "type": "BUY_STRONG",
-   "ticker": "AMAT",
-   "priority": 2,
-   "title": "🔥 AMAT 強い買い (スコア84) ✅確定(3日連続) 🩸",
-   "detail": "🩸 底未確認(20日線下または下向き=下落継続の可能性) / 1年レンジ下限圏(0%位置) +25 / 5年レンジ下段(0%位置) +20"
-  },
-  {
-   "type": "BUY_STRONG",
-   "ticker": "LRCX",
-   "priority": 2,
-   "title": "🔥 LRCX 強い買い (スコア84) ✅確定(3日連続) 🩸",
-   "detail": "🩸 底未確認(20日線下または下向き=下落継続の可能性) / 1年レンジ下限圏(0%位置) +25 / 5年レンジ下段(0%位置) +20"
-  },
-  {
-   "type": "BUY_STRONG",
    "ticker": "ARM",
    "priority": 2,
-   "title": "🔥 ARM 強い買い (スコア83) ✅確定(3日連続)",
+   "title": "🔥 ARM 強い買い (スコア80) ✅確定(3日連続)",
    "detail": "🟢 底確認(20日線上・上向き) / 1年レンジ下限圏(0%位置) +25 / 5年レンジ下段(0%位置) +20"
   },
   {
@@ -188989,20 +188961,6 @@
    "priority": 2,
    "title": "🔥 HOOD 強い買い (スコア84) ✅確定(10日連続)",
    "detail": "🟢 底確認(20日線上・上向き) / 1年レンジ下限圏(0%位置) +25 / 5年レンジ下段(0%位置) +20"
-  },
-  {
-   "type": "THESIS_REVIEW",
-   "ticker": "GEV",
-   "priority": 2,
-   "title": "🧐 GEV テーゼ見直し(新規)",
-   "detail": "5年チャネル下抜け+200日線が下向き継続。前提(テーゼ)の再検証を推奨"
-  },
-  {
-   "type": "BUY_STRONG",
-   "ticker": "BKTI",
-   "priority": 2,
-   "title": "🔥 BKTI 強い買い (スコア84) ✅確定(10日連続) 🩸",
-   "detail": "🩸 底未確認(20日線下または下向き=下落継続の可能性) / 1年レンジ下限圏(0%位置) +25 / 5年レンジ下段(0%位置) +20"
   },
   {
    "type": "IPO_EVENT",
@@ -189016,35 +188974,49 @@
    "ticker": "Anthropic IPO",
    "priority": 2,
    "title": "🔔 Anthropic IPO",
-   "detail": "NVDA: 🔥強い買い(スコア84) — イベント仕込み好機"
+   "detail": "NVDA: 🟦購入検討(スコア81) — イベント仕込み好機"
   },
   {
    "type": "IPO_EVENT",
    "ticker": "Anthropic IPO",
    "priority": 2,
    "title": "🔔 Anthropic IPO",
-   "detail": "TSM: 🟦購入検討(スコア78) — イベント仕込み好機"
+   "detail": "TSM: 🟦購入検討(スコア75) — イベント仕込み好機"
   },
   {
    "type": "IPO_EVENT",
    "ticker": "Anthropic IPO",
    "priority": 2,
    "title": "🔔 Anthropic IPO",
-   "detail": "VRT: 🟦購入検討(スコア81) — イベント仕込み好機"
+   "detail": "VRT: 🟦購入検討(スコア78) — イベント仕込み好機"
   },
   {
    "type": "IPO_EVENT",
    "ticker": "OpenAI IPO",
    "priority": 2,
    "title": "🔔 OpenAI IPO",
-   "detail": "NVDA: 🔥強い買い(スコア84) — イベント仕込み好機"
+   "detail": "MSFT: 🟦購入検討(スコア73) — イベント仕込み好機"
   },
   {
    "type": "IPO_EVENT",
    "ticker": "OpenAI IPO",
    "priority": 2,
    "title": "🔔 OpenAI IPO",
-   "detail": "VRT: 🟦購入検討(スコア81) — イベント仕込み好機"
+   "detail": "NVDA: 🟦購入検討(スコア81) — イベント仕込み好機"
+  },
+  {
+   "type": "IPO_EVENT",
+   "ticker": "OpenAI IPO",
+   "priority": 2,
+   "title": "🔔 OpenAI IPO",
+   "detail": "VRT: 🟦購入検討(スコア78) — イベント仕込み好機"
+  },
+  {
+   "type": "BUY_CONSIDER",
+   "ticker": "MSFT",
+   "priority": 3,
+   "title": "🟦 MSFT 購入検討 (スコア73)",
+   "detail": "1年レンジ下限圏(0%位置) +25 / 5年レンジ下段(0%位置) +20 / 高値-18% +8"
   },
   {
    "type": "BUY_CONSIDER",
@@ -189055,45 +189027,59 @@
   },
   {
    "type": "BUY_CONSIDER",
-   "ticker": "ASML",
+   "ticker": "NVDA",
    "priority": 3,
-   "title": "🟦 ASML 購入検討 (スコア67)",
-   "detail": "1年レンジ下限圏(0%位置) +25 / 高値-29% +14 / 5年トレンド上向き +6"
+   "title": "🟦 NVDA 購入検討 (スコア81)",
+   "detail": "1年レンジ下限圏(0%位置) +25 / 5年レンジ下段(0%位置) +20 / 高値-41%の暴落水準 +20"
   },
   {
    "type": "BUY_CONSIDER",
    "ticker": "TSM",
    "priority": 3,
-   "title": "🟦 TSM 購入検討 (スコア78)",
+   "title": "🟦 TSM 購入検討 (スコア75)",
    "detail": "1年レンジ下限圏(0%位置) +25 / 5年レンジ下段(0%位置) +20 / 高値-26% +14"
   },
   {
    "type": "BUY_CONSIDER",
    "ticker": "VRT",
    "priority": 3,
-   "title": "🟦 VRT 購入検討 (スコア81)",
+   "title": "🟦 VRT 購入検討 (スコア78)",
    "detail": "1年レンジ下限圏(0%位置) +25 / 5年レンジ下段(0%位置) +20 / 高値-48%の暴落水準 +20"
   },
   {
    "type": "BUY_CONSIDER",
    "ticker": "ADBE",
    "priority": 3,
-   "title": "🟦 ADBE 購入検討 (スコア71)",
+   "title": "🟦 ADBE 購入検討 (スコア83)",
    "detail": "1年レンジ下限圏(0%位置) +25 / 5年レンジ下段(0%位置) +20 / 高値-43%の暴落水準 +20"
+  },
+  {
+   "type": "BUY_CONSIDER",
+   "ticker": "AMAT",
+   "priority": 3,
+   "title": "🟦 AMAT 購入検討 (スコア81)",
+   "detail": "1年レンジ下限圏(0%位置) +25 / 5年レンジ下段(0%位置) +20 / 高値-56%の暴落水準 +20"
+  },
+  {
+   "type": "BUY_CONSIDER",
+   "ticker": "LRCX",
+   "priority": 3,
+   "title": "🟦 LRCX 購入検討 (スコア81)",
+   "detail": "1年レンジ下限圏(0%位置) +25 / 5年レンジ下段(0%位置) +20 / 高値-56%の暴落水準 +20"
   },
   {
    "type": "BUY_CONSIDER",
    "ticker": "PAYX",
    "priority": 3,
-   "title": "🟦 PAYX 購入検討 (スコア73)",
+   "title": "🟦 PAYX 購入検討 (スコア70)",
    "detail": "1年レンジ下限圏(0%位置) +25 / 5年レンジ下段(0%位置) +20 / 高値-16% +8"
   },
   {
    "type": "BUY_CONSIDER",
-   "ticker": "MU",
+   "ticker": "XPEL",
    "priority": 3,
-   "title": "🟦 MU 購入検討 (スコア68)",
-   "detail": "1年レンジ下限圏(0%位置) +25 / 高値-34%の暴落水準 +20 / 5年トレンド上向き +6"
+   "title": "🟦 XPEL 購入検討 (スコア68)",
+   "detail": "1年レンジ下限圏(0%位置) +25 / 5年レンジ下段(12%位置) +18 / 高値-36%の暴落水準 +20"
   },
   {
    "type": "BUY_CONSIDER",
@@ -189127,22 +189113,29 @@
    "type": "BUY_CONSIDER",
    "ticker": "GEV",
    "priority": 3,
-   "title": "🟦 GEV 購入検討 (スコア75)",
+   "title": "🟦 GEV 購入検討 (スコア72)",
    "detail": "1年レンジ下限圏(3%位置) +24 / 5年レンジ下段(0%位置) +20 / 高値-30%の暴落水準 +20"
-  },
-  {
-   "type": "BUY_CONSIDER",
-   "ticker": "GDDY",
-   "priority": 3,
-   "title": "🟦 GDDY 購入検討 (スコア71)",
-   "detail": "5年レンジ下段(0%位置) +20 / 高値-20% +14 / 5年トレンド上向き +6"
   },
   {
    "type": "BUY_STRONG",
    "ticker": "UBER",
    "priority": 3,
-   "title": "🔥 UBER 強い買い (スコア89) ⏳速報(1/3日) 🩸",
+   "title": "🔥 UBER 強い買い (スコア86) ⏳速報(1/3日) 🩸",
    "detail": "🩸 底未確認(20日線下または下向き=下落継続の可能性) / 1年レンジ下限圏(0%位置) +25 / 5年レンジ下段(0%位置) +20"
+  },
+  {
+   "type": "BUY_CONSIDER",
+   "ticker": "BKTI",
+   "priority": 3,
+   "title": "🟦 BKTI 購入検討 (スコア81)",
+   "detail": "1年レンジ下限圏(0%位置) +25 / 5年レンジ下段(0%位置) +20 / 高値-38%の暴落水準 +20"
+  },
+  {
+   "type": "BUY_CONSIDER",
+   "ticker": "COIN",
+   "priority": 3,
+   "title": "🟦 COIN 購入検討 (スコア73)",
+   "detail": "1年レンジ下限圏(0%位置) +25 / 5年レンジ下段(0%位置) +20 / 高値-62%の暴落水準 +20"
   },
   {
    "type": "BUY_CONSIDER",
@@ -189153,10 +189146,10 @@
   },
   {
    "type": "BUY_CONSIDER",
-   "ticker": "btc",
+   "ticker": "eth",
    "priority": 3,
-   "title": "🟦 btc 購入検討 (スコア69)",
-   "detail": "1年レンジ下限圏(0%位置) +25 / 5年レンジ下段(0%位置) +20 / 高値-48%の暴落水準 +20"
+   "title": "🟦 eth 購入検討 (スコア70)",
+   "detail": "1年レンジ下限圏(0%位置) +25 / 5年レンジ下段(0%位置) +20 / 高値-45%の暴落水準 +20"
   },
   {
    "type": "BUY_CONSIDER",
@@ -189166,59 +189159,59 @@
    "detail": "1年レンジ下限圏(0%位置) +25 / 5年レンジ下段(0%位置) +20 / 高値-32%の暴落水準 +20"
   },
   {
-   "type": "BUY_CONSIDER",
+   "type": "BUY_STRONG",
    "ticker": "silver",
    "priority": 3,
-   "title": "🟦 silver 購入検討 (スコア76)",
-   "detail": "1年レンジ下限圏(0%位置) +25 / 5年レンジ下段(0%位置) +20 / 高値-63%の暴落水準 +20"
+   "title": "🔥 silver 強い買い (スコア84) ⏳速報(1/3日) 🩸",
+   "detail": "🩸 底未確認(20日線下または下向き=下落継続の可能性) / 1年レンジ下限圏(0%位置) +25 / 5年レンジ下段(0%位置) +20"
   }
  ],
  "plannerWeights": {
-  "AAPL": 0.88,
-  "MSFT": 0.5,
-  "GOOGL": 2.12,
-  "AMZN": 1.17,
-  "AVGO": 1.81,
-  "NVDA": 2.55,
-  "META": 1.33,
-  "TSLA": 0.72,
-  "AMD": 0.91,
-  "PLTR": 0.77,
-  "IBM": 0.86,
-  "ASML": 2.04,
-  "TSM": 2.12,
-  "MRVL": 1.44,
-  "CLMB": 0.41,
-  "DELL": 0.93,
-  "ADBE": 0.96,
-  "AMAT": 1.82,
-  "LRCX": 1.82,
-  "SNPS": 1.27,
-  "MU": 1.46,
-  "ARM": 1.18,
-  "IONQ": 0.85,
-  "CEVA": 0.89,
-  "SMH": 1.17,
-  "SNDK": 0.93,
-  "DRAM": 0.87,
-  "HOOD": 1.18,
+  "AAPL": 0.9,
+  "MSFT": 0.54,
+  "GOOGL": 2.19,
+  "AMZN": 1.21,
+  "AVGO": 1.84,
+  "NVDA": 2.21,
+  "META": 1.38,
+  "TSLA": 0.75,
+  "AMD": 0.93,
+  "PLTR": 0.79,
+  "IBM": 0.88,
+  "ASML": 2.08,
+  "TSM": 2.17,
+  "MRVL": 1.47,
+  "CLMB": 0.42,
+  "DELL": 0.95,
+  "ADBE": 1.04,
+  "AMAT": 1.58,
+  "LRCX": 1.58,
+  "SNPS": 1.3,
+  "MU": 1.49,
+  "ARM": 1.21,
+  "IONQ": 0.88,
+  "CEVA": 0.92,
+  "SMH": 1.21,
+  "SNDK": 0.96,
+  "DRAM": 0.9,
+  "HOOD": 1.22,
   "XOM": 4.88,
   "CCJ": 3.89,
   "CVX": 1.23,
   "LMT": 0.98,
-  "RKLB": 2.47,
+  "RKLB": 2.48,
   "CACI": 1.0,
   "SPCX": 0.55,
-  "RTX": 1.54,
+  "RTX": 1.53,
   "NOC": 1.73,
   "KTOS": 1.73,
-  "ANET": 1.74,
-  "VRT": 2.15,
-  "TLN": 1.21,
-  "CEG": 1.76,
+  "ANET": 1.73,
+  "VRT": 2.14,
+  "TLN": 1.22,
+  "CEG": 1.77,
   "GEV": 1.5,
   "VST": 0.8,
-  "NEE": 0.84,
+  "NEE": 0.85,
   "IQV": 0.1,
   "MCO": 0.17,
   "ICE": 0.1,
@@ -189228,17 +189221,17 @@
   "FTAI": 0.16,
   "PAYX": 0.07,
   "BUR": 0.06,
-  "XPEL": 0.06,
+  "XPEL": 0.07,
   "GPGI": 0.06,
   "ISRG": 0.23,
   "AEM": 0.12,
   "XERS": 0.06,
   "BSX": 0.11,
   "AXP": 0.12,
-  "SPGI": 0.22,
+  "SPGI": 0.23,
   "BDX": 0.09,
   "MA": 0.14,
-  "HON": 0.1,
+  "HON": 0.09,
   "NKE": 0.06,
   "DE": 0.11,
   "ACN": 0.06,
@@ -189249,14 +189242,14 @@
   "PGR": 0.11,
   "HCA": 0.1,
   "KKR": 0.11,
-  "JXN": 0.06,
+  "JXN": 0.07,
   "FERG": 0.1,
   "BLDR": 0.06,
   "OTIS": 0.06,
   "TSCO": 0.06,
   "MSA": 0.06,
   "PBI": 0.06,
-  "BKTI": 0.08,
+  "BKTI": 0.07,
   "HWKN": 0.06,
   "BMI": 0.06,
   "AXON": 0.17,
@@ -189283,68 +189276,68 @@
   ],
   "sectors": {
    "情報技術": {
-    "rs63": -8.75,
-    "rs21": 2.5,
-    "trend": "inflow"
+    "rs63": -9.07,
+    "rs21": -0.98,
+    "trend": "neutral"
    },
    "コミュニケーション": {
-    "rs63": 6.85,
-    "rs21": 9.72,
+    "rs63": 6.53,
+    "rs21": 6.24,
     "trend": "inflow"
    },
    "一般消費財": {
-    "rs63": 9.99,
-    "rs21": -0.98,
+    "rs63": 9.67,
+    "rs21": -4.47,
     "trend": "outflow"
    },
    "生活必需品": {
-    "rs63": 10.83,
-    "rs21": -5.31,
+    "rs63": 10.51,
+    "rs21": -8.79,
     "trend": "outflow"
    },
    "ヘルスケア": {
-    "rs63": 10.16,
-    "rs21": -2.08,
+    "rs63": 9.84,
+    "rs21": -5.56,
     "trend": "outflow"
    },
    "金融": {
-    "rs63": 5.62,
-    "rs21": -3.55,
+    "rs63": 5.31,
+    "rs21": -7.03,
     "trend": "outflow"
    },
    "資本財": {
-    "rs63": 3.28,
-    "rs21": 0.92,
-    "trend": "neutral"
+    "rs63": 2.97,
+    "rs21": -2.56,
+    "trend": "outflow"
    },
    "エネルギー": {
-    "rs63": 3.36,
-    "rs21": -2.97,
+    "rs63": 3.04,
+    "rs21": -6.46,
     "trend": "outflow"
    },
    "素材": {
-    "rs63": 2.03,
-    "rs21": -3.57,
+    "rs63": 1.71,
+    "rs21": -7.05,
     "trend": "outflow"
    },
    "公益": {
-    "rs63": 11.05,
-    "rs21": -2.81,
+    "rs63": 10.73,
+    "rs21": -6.29,
     "trend": "outflow"
    },
    "AI・半導体/クラウド": {
-    "rs63": -26.44,
-    "rs21": 11.5,
+    "rs63": -26.75,
+    "rs21": 8.02,
     "trend": "inflow"
    },
    "インデックス": {
-    "rs63": -0.3,
-    "rs21": -0.21,
-    "trend": "neutral"
+    "rs63": -0.62,
+    "rs21": -3.7,
+    "trend": "outflow"
    },
    "その他モート": {
-    "rs63": 63.92,
-    "rs21": 12.78,
+    "rs63": 63.6,
+    "rs21": 9.3,
     "trend": "neutral"
    }
   },
@@ -189358,7 +189351,7 @@
    {
     "icon": "🔄",
     "title": "セクターローテーションの兆候",
-    "note": "資金流入の兆候: 情報技術・コミュニケーション・AI・半導体/クラウド / 流出の兆候: 一般消費財・生活必需品・ヘルスケア・金融・エネルギー・素材・公益。→ 流出セクターの高値圏銘柄は部分利確を検討、流入セクターの押し目(Tier65+)を優先検討",
+    "note": "資金流入の兆候: コミュニケーション・AI・半導体/クラウド / 流出の兆候: 一般消費財・生活必需品・ヘルスケア・金融・資本財・エネルギー・素材・公益・インデックス。→ 流出セクターの高値圏銘柄は部分利確を検討、流入セクターの押し目(Tier65+)を優先検討",
     "timing": "目安: この兆候が2〜3週間継続したら本格シフト(1週間だけの動きは追わない)"
    },
    {
@@ -189391,7 +189384,7 @@
    "phaseLabel": "📈 次半減期への先回り期",
    "note": "底打ち後〜次半減期は歴史的に緩やかな回復上昇。積立継続",
    "nextHalvingEst": "2028-04-15",
-   "weeksToNextHalving": 69,
+   "weeksToNextHalving": 68,
    "stats": [
     {
      "cycle": "2012→",
@@ -189419,8 +189412,8 @@
     "peakPrice": 124753,
     "peakDate": "2025-10-06",
     "peakMonths": 17.6,
-    "currentPrice": 45457,
-    "ddFromPeakPct": -63.6
+    "currentPrice": 47328,
+    "ddFromPeakPct": -62.1
    },
    "action": "現在は半減期+32.1ヶ月(📈 次半減期への先回り期)。底打ち後〜次半減期は歴史的に緩やかな回復上昇。積立継続"
   },
@@ -189429,7 +189422,7 @@
     "type": "雇用統計",
     "icon": "👷",
     "date": "2027-01-01",
-    "daysTo": 10,
+    "daysTo": 9,
     "phase": "upcoming",
     "guide": "毎月第1金曜(米東部8:30)。強すぎる雇用=利下げ観測後退=グロース逆風、弱すぎ=景気後退懸念。どちらに転んでもボラが出るため、前日までにtrade銘柄の損切りラインを確認",
     "approx": false
@@ -189438,7 +189431,7 @@
     "type": "CPI",
     "icon": "📊",
     "date": "2027-01-13",
-    "daysTo": 22,
+    "daysTo": 21,
     "phase": "upcoming",
     "guide": "消費者物価(月中旬・目安)。インフレ再加速→金利高止まり→ハイテクPER圧縮の経路に注意。発表前の新規買いは控えめに、Valueの押し目リストを準備(下振れ時は好機になりやすい)",
     "approx": true
@@ -189447,7 +189440,7 @@
     "type": "FOMC",
     "icon": "🏛️",
     "date": "2027-01-27",
-    "daysTo": 36,
+    "daysTo": 35,
     "phase": "upcoming",
     "guide": "政策金利決定+会見。金・BTC・グロース株が最も動くイベント。発表2日前〜当日は新規の大口買いを控える。発表直後30分の値動きはダマシが多く、追いかけない。ドットチャート(金利見通し)が想定よりタカ派ならグロース逆風/ハト派なら追い風",
     "approx": false
@@ -189455,7 +189448,7 @@
   ]
  },
  "modelPortfolio": {
-  "generatedAt": "2026-12-22",
+  "generatedAt": "2026-12-23",
   "assets": {
    "stocks": 60,
    "btc": 10,
@@ -189484,8 +189477,8 @@
     "q": null,
     "tier": "👀監視",
     "sec": "インデックス(コア)",
-    "flow": "neutral",
-    "wPct": 28.6
+    "flow": "outflow",
+    "wPct": 26.6
    },
    {
     "ticker": "XOM",
@@ -189494,16 +189487,7 @@
     "tier": "-",
     "sec": "エネルギー",
     "flow": "outflow",
-    "wPct": 3.7
-   },
-   {
-    "ticker": "NVDA",
-    "conviction": 5,
-    "q": 87,
-    "tier": "🔥強い買い",
-    "sec": "AI・半導体/クラウド",
-    "flow": "inflow",
-    "wPct": 3.2
+    "wPct": 4.3
    },
    {
     "ticker": "CCJ",
@@ -189512,7 +189496,7 @@
     "tier": "🟦購入検討",
     "sec": "エネルギー",
     "flow": "outflow",
-    "wPct": 3.0
+    "wPct": 3.4
    },
    {
     "ticker": "GOOGL",
@@ -189521,6 +189505,15 @@
     "tier": "🟦購入検討",
     "sec": "AI・半導体/クラウド",
     "flow": "inflow",
+    "wPct": 3.2
+   },
+   {
+    "ticker": "NVDA",
+    "conviction": 5,
+    "q": 87,
+    "tier": "🟦購入検討",
+    "sec": "AI・半導体/クラウド",
+    "flow": "neutral",
     "wPct": 2.7
    },
    {
@@ -189529,44 +189522,17 @@
     "q": 100,
     "tier": "🟦購入検討",
     "sec": "AI・半導体/クラウド",
-    "flow": "inflow",
-    "wPct": 2.7
+    "flow": "neutral",
+    "wPct": 2.6
    },
    {
     "ticker": "ASML",
     "conviction": 5,
     "q": 72,
-    "tier": "🟦購入検討",
+    "tier": "👀監視",
     "sec": "AI・半導体/クラウド",
-    "flow": "inflow",
-    "wPct": 2.6
-   },
-   {
-    "ticker": "VRT",
-    "conviction": 5,
-    "q": 72,
-    "tier": "🟦購入検討",
-    "sec": "電力・DCインフラ",
     "flow": "neutral",
-    "wPct": 2.3
-   },
-   {
-    "ticker": "AMAT",
-    "conviction": 4,
-    "q": 83,
-    "tier": "🔥強い買い",
-    "sec": "AI・半導体/クラウド",
-    "flow": "inflow",
-    "wPct": 2.3
-   },
-   {
-    "ticker": "LRCX",
-    "conviction": 4,
-    "q": 81,
-    "tier": "🔥強い買い",
-    "sec": "AI・半導体/クラウド",
-    "flow": "inflow",
-    "wPct": 2.3
+    "wPct": 2.5
    },
    {
     "ticker": "ANET",
@@ -189574,8 +189540,17 @@
     "q": 74,
     "tier": "-",
     "sec": "電力・DCインフラ",
-    "flow": "inflow",
-    "wPct": 2.2
+    "flow": "neutral",
+    "wPct": 2.1
+   },
+   {
+    "ticker": "VRT",
+    "conviction": 5,
+    "q": 72,
+    "tier": "🟦購入検討",
+    "sec": "電力・DCインフラ",
+    "flow": "outflow",
+    "wPct": 2.1
    },
    {
     "ticker": "AVGO",
@@ -189583,26 +189558,8 @@
     "q": 59,
     "tier": "-",
     "sec": "AI・半導体/クラウド",
-    "flow": "inflow",
-    "wPct": 2.1
-   },
-   {
-    "ticker": "RKLB",
-    "conviction": 5,
-    "q": 18,
-    "tier": "-(質↓)",
-    "sec": "宇宙・防衛",
     "flow": "neutral",
     "wPct": 2.0
-   },
-   {
-    "ticker": "MU",
-    "conviction": 4,
-    "q": 100,
-    "tier": "🟦購入検討",
-    "sec": "AI・半導体/クラウド",
-    "flow": "inflow",
-    "wPct": 1.8
    },
    {
     "ticker": "META",
@@ -189611,7 +189568,43 @@
     "tier": "-",
     "sec": "AI・半導体/クラウド",
     "flow": "inflow",
-    "wPct": 1.7
+    "wPct": 2.0
+   },
+   {
+    "ticker": "RKLB",
+    "conviction": 5,
+    "q": 18,
+    "tier": "-",
+    "sec": "宇宙・防衛",
+    "flow": "outflow",
+    "wPct": 1.9
+   },
+   {
+    "ticker": "AMAT",
+    "conviction": 4,
+    "q": 83,
+    "tier": "🟦購入検討",
+    "sec": "AI・半導体/クラウド",
+    "flow": "neutral",
+    "wPct": 1.9
+   },
+   {
+    "ticker": "LRCX",
+    "conviction": 4,
+    "q": 81,
+    "tier": "🟦購入検討",
+    "sec": "AI・半導体/クラウド",
+    "flow": "neutral",
+    "wPct": 1.9
+   },
+   {
+    "ticker": "MU",
+    "conviction": 4,
+    "q": 100,
+    "tier": "👀監視",
+    "sec": "AI・半導体/クラウド",
+    "flow": "neutral",
+    "wPct": 1.8
    }
   ],
   "note": "基準PFにサイクル状況を自動上乗せした現時点の完全版。毎朝再計算。機械的計算値であり保証ではない"
@@ -189620,7 +189613,7 @@
   "windowDays": 750,
   "volPct": {
    "stocks": 20.5,
-   "btc": 44.8,
+   "btc": 44.9,
    "eth": 61.4,
    "gold": 22.5,
    "silver": 46.5
@@ -189675,7 +189668,7 @@
     },
     "volPct": 20.5,
     "maxDDPct": 19.6,
-    "cagrPct": 21.3,
+    "cagrPct": 20.8,
     "riskContribPct": {
      "stocks": 53.0,
      "btc": 16.5,
@@ -189696,9 +189689,9 @@
     },
     "volPct": 16.9,
     "maxDDPct": 15.7,
-    "cagrPct": 23.6,
+    "cagrPct": 23.3,
     "riskContribPct": {
-     "stocks": 68.0,
+     "stocks": 67.9,
      "btc": 11.9,
      "eth": 7.1,
      "gold": 6.0,
@@ -189717,7 +189710,7 @@
     },
     "volPct": 14.8,
     "maxDDPct": 13.4,
-    "cagrPct": 25.1,
+    "cagrPct": 25.0,
     "riskContribPct": {
      "stocks": 78.0,
      "btc": 0.0,
@@ -189738,7 +189731,7 @@
     },
     "volPct": 16.0,
     "maxDDPct": 14.9,
-    "cagrPct": 28.3,
+    "cagrPct": 28.1,
     "riskContribPct": {
      "stocks": 86.1,
      "btc": 0.0,
@@ -189759,7 +189752,7 @@
     },
     "volPct": 22.3,
     "maxDDPct": 31.5,
-    "cagrPct": 18.8,
+    "cagrPct": 18.0,
     "riskContribPct": {
      "stocks": 19.3,
      "btc": 22.4,
@@ -189780,7 +189773,7 @@
     },
     "volPct": 22.1,
     "maxDDPct": 20.6,
-    "cagrPct": 24.9,
+    "cagrPct": 24.5,
     "riskContribPct": {
      "stocks": 58.9,
      "btc": 18.0,
@@ -190870,8 +190863,8 @@
    "c": 161.496
   },
   {
-   "d": "2026-12-22",
-   "c": 161.731
+   "d": "2026-12-23",
+   "c": 161.621
   }
  ],
  "discovery": [

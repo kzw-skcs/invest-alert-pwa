@@ -1,24 +1,6 @@
 {
  "open": [
   {
-   "id": "VRT-value80-2026-12-04",
-   "ticker": "VRT",
-   "strat": "value80",
-   "arm": "champion",
-   "startDate": "2026-12-04",
-   "startPrice": 205.77,
-   "startScore": 84,
-   "startStreak": 1,
-   "maxScore": 94,
-   "q": 72,
-   "regime": "neutral",
-   "riskOff": 20,
-   "rotSector": "資本財",
-   "sectorTrend": "inflow",
-   "confirmDate": "2026-12-08",
-   "confirmPrice": 174.77
-  },
-  {
    "id": "HOOD-value80-2026-12-09",
    "ticker": "HOOD",
    "strat": "value80",
@@ -173,6 +155,38 @@
    "riskOff": 20,
    "rotSector": "資本財",
    "sectorTrend": "neutral"
+  },
+  {
+   "id": "ADBE-value80-2026-12-23",
+   "ticker": "ADBE",
+   "strat": "value80",
+   "arm": "champion",
+   "startDate": "2026-12-23",
+   "startPrice": 202.61,
+   "startScore": 83,
+   "startStreak": 1,
+   "maxScore": 83,
+   "q": 93,
+   "regime": "neutral",
+   "riskOff": 20,
+   "rotSector": "情報技術",
+   "sectorTrend": "neutral"
+  },
+  {
+   "id": "silver-value80-2026-12-23",
+   "ticker": "silver",
+   "strat": "value80",
+   "arm": "champion",
+   "startDate": "2026-12-23",
+   "startPrice": 41.74,
+   "startScore": 84,
+   "startStreak": 1,
+   "maxScore": 84,
+   "q": null,
+   "regime": "neutral",
+   "riskOff": 20,
+   "rotSector": null,
+   "sectorTrend": null
   }
  ],
  "closed": [
@@ -12128,6 +12142,27 @@
    "endDate": "2026-12-22",
    "endPrice": 202.61,
    "endReason": "tierExit"
+  },
+  {
+   "id": "VRT-value80-2026-12-04",
+   "ticker": "VRT",
+   "strat": "value80",
+   "arm": "champion",
+   "startDate": "2026-12-04",
+   "startPrice": 205.77,
+   "startScore": 84,
+   "startStreak": 1,
+   "maxScore": 94,
+   "q": 72,
+   "regime": "neutral",
+   "riskOff": 20,
+   "rotSector": "資本財",
+   "sectorTrend": "inflow",
+   "confirmDate": "2026-12-08",
+   "confirmPrice": 174.77,
+   "endDate": "2026-12-23",
+   "endPrice": 195.08,
+   "endReason": "tierExit"
   }
  ],
  "chalStreaks": {
@@ -12599,22 +12634,22 @@
   "btc": {
    "80": 0,
    "90": 0,
-   "_bar": "2026-12-22"
+   "_bar": "2026-12-23"
   },
   "eth": {
    "80": 0,
    "90": 0,
-   "_bar": "2026-12-22"
+   "_bar": "2026-12-23"
   },
   "gold": {
    "80": 0,
    "90": 0,
-   "_bar": "2026-12-22"
+   "_bar": "2026-12-23"
   },
   "silver": {
    "80": 0,
    "90": 0,
-   "_bar": "2026-12-22"
+   "_bar": "2026-12-23"
   },
   "CEVA": {
    "80": 0,
